@@ -152,7 +152,6 @@ def main():
         "deep_researched": (db.get("progress") or {}).get("deep_researched"),
         "online_url": publish.get("online_url"),
         "release_id": (publish.get("last_publish") or {}).get("release_id"),
-        "generated_at": datetime.now(CST).isoformat(timespec="seconds"),
         "files": copied,
     }
     (target / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -175,7 +174,7 @@ def main():
         "path": f"daily-monitor/{date}/",
     })
     entries.sort(key=lambda e: e.get("scan_date", ""), reverse=True)
-    idx_path.write_text(json.dumps({"updated_at": datetime.now(CST).isoformat(timespec="seconds"), "days": entries}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    idx_path.write_text(json.dumps({"days": entries}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     # 只提交归档目录和索引，不碰仓库内其他文件
     run(["git", "add", f"daily-monitor/{date}", "daily-monitor/index.json"], cwd=repo)
