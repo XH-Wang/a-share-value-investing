@@ -1,0 +1,244 @@
+{
+ "date": "2026-12-25",
+ "market_as_of": "2026-12-24",
+ "quotes_fetched_at": "2026-12-25 00:27:47",
+ "roster": {
+  "all_codes": 5825,
+  "a_share_roster": 5582,
+  "non_a": 243,
+  "status_counts": {
+   "正常交易": 5569,
+   "非A股证券": 230,
+   "退市/老三板": 13,
+   "新上市/次新股": 13
+  },
+  "a_share_quoted": 5582,
+  "a_share_normal": 5569,
+  "a_share_new_listing": 13,
+  "a_share_suspended": 0,
+  "a_share_data_missing": 0
+ },
+ "coverage": {
+  "a_share_quote_coverage_pct": 100.0,
+  "a_share_2025_financial_count": 5582,
+  "a_share_2025_financial_pct": 100.0,
+  "a_share_latest_financial_count": 5582,
+  "a_share_latest_financial_pct": 100.0,
+  "a_share_5y_financial_count": 5479,
+  "a_share_5y_financial_pct": 98.15,
+  "a_share_10y_financial_count": 4524,
+  "a_share_10y_financial_pct": 81.05,
+  "scan_scope": 5757,
+  "screened": 5517,
+  "screen_coverage_pct": 95.83,
+  "valued": 3408,
+  "valuation_coverage_pct": 59.2,
+  "deep_researched": 295,
+  "deep_coverage_pct": 5.12,
+  "note": "行情覆盖率分母为 A 股名册 5,582；财务覆盖率分母为 A 股名册；扫描/估值/深度覆盖率分母为扫描范围 5,757（全A 5,825 − 不看级别 68）。"
+ },
+ "financial_periods": {
+  "2016": {
+   "income": 4604,
+   "balance": 4588,
+   "cashflow": 4604,
+   "all_three": 4588
+  },
+  "2017": {
+   "income": 4935,
+   "balance": 4922,
+   "cashflow": 4935,
+   "all_three": 4921
+  },
+  "2018": {
+   "income": 5236,
+   "balance": 5223,
+   "cashflow": 5237,
+   "all_three": 5222
+  },
+  "2019": {
+   "income": 5404,
+   "balance": 5388,
+   "cashflow": 5404,
+   "all_three": 5388
+  },
+  "2020": {
+   "income": 5457,
+   "balance": 5441,
+   "cashflow": 5457,
+   "all_three": 5441
+  },
+  "2021": {
+   "income": 5487,
+   "balance": 5471,
+   "cashflow": 5487,
+   "all_three": 5471
+  },
+  "2022": {
+   "income": 5582,
+   "balance": 5566,
+   "cashflow": 5582,
+   "all_three": 5566
+  },
+  "2023": {
+   "income": 5582,
+   "balance": 5567,
+   "cashflow": 5582,
+   "all_three": 5567
+  },
+  "2024": {
+   "income": 5582,
+   "balance": 5582,
+   "cashflow": 5582,
+   "all_three": 5582
+  },
+  "2025": {
+   "income": 5582,
+   "balance": 5582,
+   "cashflow": 5582,
+   "all_three": 5582
+  },
+  "latest": {
+   "income": 5582,
+   "balance": 5582,
+   "cashflow": 5582,
+   "all_three": 5582
+  }
+ },
+ "financial_layers": {
+  "annual_years": [
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025"
+  ],
+  "latest_report": "2026-09-30",
+  "revisions_logged": 0,
+  "duplicate_statements": [],
+  "period_mismatch_count": 0,
+  "period_mismatch_sample": [],
+  "abnormal_value_count": 53,
+  "abnormal_value_sample": [
+   {
+    "period": "2016",
+    "code": "688012",
+    "field": "TOTAL_LIABILITIES",
+    "value": 1949371002.79,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2016",
+    "code": "689009",
+    "field": "TOTAL_LIABILITIES",
+    "value": 2003067707.88,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2017",
+    "code": "688553",
+    "field": "TOTAL_LIABILITIES",
+    "value": 421936911.71,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2017",
+    "code": "689009",
+    "field": "TOTAL_LIABILITIES",
+    "value": 3217916243.75,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2017",
+    "code": "920575",
+    "field": "TOTAL_LIABILITIES",
+    "value": 34373221.69,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2018",
+    "code": "000953",
+    "field": "TOTAL_LIABILITIES",
+    "value": 636985564.83,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2018",
+    "code": "000995",
+    "field": "TOTAL_LIABILITIES",
+    "value": 465684344.2,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2018",
+    "code": "002188",
+    "field": "TOTAL_LIABILITIES",
+    "value": 807874418.33,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2018",
+    "code": "600610",
+    "field": "TOTAL_LIABILITIES",
+    "value": 499078369.82,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2018",
+    "code": "688084",
+    "field": "TOTAL_LIABILITIES",
+    "value": 141208945.19,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   }
+  ],
+  "missing_policy": "缺失值统一为 null，不以 0、空字符串或模拟值填补；无数据/接口失败在 manifest 与 data_quality 中记录。",
+  "known_gaps": [
+   "银行/金融专用指标：东方财富 RPT_F10_FINANCE_MAINFINADATA 本次抓取时多次返回“服务器繁忙”，已保留已有 V4 raw bank_metrics.csv（42 家银行，2023-12-31 至 2026-09-30 共 12 期）；2016–2022 银行专项指标待接口恢复后补采。",
+   "原始公告 PDF 链接：当前保留数据源页面与公告日期（notice_date），未批量解析 5500 家公司全部历史定期报告 PDF；后续按需用巨潮公告接口补链接。",
+   "回购注销：回购方案/进度/用途/数量/金额已收录；是否完成注销需以公司公告为准，当前未逐条解析注销公告。",
+   "股权激励：2022-2026 公告标题级记录；授予数量/行权条件需解析公告 PDF，当前未逐条结构化。",
+   "2016-2019 年股权变动与股权激励尚未全量补采（当前股权变动 2020-2026、股权激励 2022-2026，均满足至少近五年）。"
+  ]
+ },
+ "duplicates": {
+  "quotes": [],
+  "quotes_count": 0,
+  "screen": [],
+  "screen_count": 0,
+  "dcf": [],
+  "dcf_count": 0
+ },
+ "issues": [
+  {
+   "type": "non_a_codes",
+   "count": 243,
+   "detail": "B股/新三板/老三板 保留在总代码清单，但不计入 A 股行情与财务覆盖率。"
+  },
+  {
+   "type": "new_listing_or_short_history",
+   "count": 13,
+   "detail": "可核验完整年报不足 3 个年度，按新上市/次新股标记，不以缺失财务数据判为不合格。"
+  },
+  {
+   "type": "statement_period_mismatch",
+   "count": 0,
+   "detail": "原始财务记录的报告期与文件周期不一致，需要抽查；详见 financial_layers.period_mismatch_sample。"
+  }
+ ],
+ "fixes": [
+  "原始财务重复行已按联合主键和 update_date 去重，累计写入修订日志 0 条。",
+  "缺失值统一保留 null，未用 0 或估值值填补。",
+  "行情、初筛、估值重复检查结果写入 duplicates 字段。"
+ ],
+ "follow_up": [
+  "下一财报季按新增报告期增量抓取三表与分红，保留修订日志。",
+  "待东财主要指标接口恢复后补采 2016–2022 银行专项指标（当前已有 2023–2026 共 12 期）。",
+  "补采 2016-2019 股权变动与股权激励年度分片。",
+  "按需解析回购注销公告与定期报告 PDF 原文链接。"
+ ]
+}

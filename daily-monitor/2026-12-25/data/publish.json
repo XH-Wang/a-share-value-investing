@@ -1,0 +1,485 @@
+{
+ "app_id": "app_17k1pmcyf4p",
+ "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p",
+ "created_at": "2026-11-30 13:14:01",
+ "note": "固定应用，复发带 --app-id 覆盖同一链接",
+ "last_publish": {
+  "at": "2026-12-25 00:45:29",
+  "release_id": "7722912317607857373",
+  "status": "finished",
+  "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p",
+  "deploy_mode": "dir",
+  "file_count": 5661,
+  "html_bytes": 6645125,
+  "public_api": {
+   "docs_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p/data.html",
+   "api_base": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p/api/v1",
+   "market_as_of": "2026-12-24",
+   "coverage": {
+    "universe_total": 5514,
+    "database_scan_scope": 5757,
+    "excluded_non_a": 243,
+    "excluded_non_a_breakdown": {
+     "B股": 77,
+     "老三板": 13,
+     "新三板": 153
+    },
+    "market_quoted": 5514,
+    "unquoted": 0,
+    "screened": 5514,
+    "valued": 3336,
+    "dcf_records": 3408,
+    "valuation_unavailable": 2178,
+    "deep_researched": 295,
+    "research_records": 295,
+    "industry_count": 127,
+    "per_stock_endpoints": 5514
+   },
+   "files": {
+    "stocks_json": 19469398,
+    "stocks_csv": 3884282,
+    "research_json": 2826940,
+    "research_csv": 1094108,
+    "per_stock_files": 5514,
+    "industry_files": 127
+   }
+  }
+ },
+ "history": [
+  {
+   "at": "2026-12-11 20:22:45",
+   "release_id": "7718020720555461652",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p",
+   "note": "V3.3 定版（含系统档案冻结标识）"
+  },
+  {
+   "at": "2026-12-11 20:22:19",
+   "release_id": "7718020537310121162",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p",
+   "note": "V3.3 定版：三口径覆盖率、门1 文件级证据、B 池 9 家"
+  },
+  {
+   "at": "2026-12-11 17:12:03",
+   "release_id": "7717971591825247164",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p",
+   "html_bytes": 2381115,
+   "note": "2026-12-11 每日扫描（68 家深研）"
+  },
+  {
+   "at": "2026-12-11 15:36:53",
+   "release_id": "7717947146468871404",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p",
+   "html_bytes": 2345000,
+   "note": "V3.2 六页重构（含发布记录页）"
+  },
+  {
+   "at": "2026-12-11 15:36:53",
+   "release_id": "7717947060376816942",
+   "status": "superseded",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p",
+   "html_bytes": 2345000,
+   "note": "V3.2 六页重构（最终）"
+  },
+  {
+   "at": "2026-12-11 15:35:55",
+   "release_id": "7717946796857429025",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p",
+   "html_bytes": 2344891,
+   "note": "V3.2 六页重构"
+  },
+  {
+   "at": "2026-11-30 13:14:01",
+   "release_id": "7713828312083287295",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-11-30 13:14:19",
+   "status": "failed",
+   "error": "p_17k1pmcyf4p --release-id 7713828364439719157\",\n    \"release_id\": \"7713828364439719157\",\n    \"status\": \"publishing\",\n    \"zip_size_bytes\": 380229\n  }\n}\npublishing to app app_17k1pmcyf4p (from --app-id)\nrelease 7713828364439719157 accepted (status publishing); poll with `lark-cli apps +release-get`\n"
+  },
+  {
+   "at": "2026-11-30 13:14:39",
+   "release_id": "7713828417183190289",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-11-30 13:15:27",
+   "release_id": "7713828680866728972",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-11-30 13:18:40",
+   "release_id": "7713829468599340053",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-11-30 20:42:26",
+   "release_id": "7713943878794284232",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-11-30 20:47:16",
+   "release_id": "7713945055468407833",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-01 20:37:36",
+   "release_id": "7714313730348370971",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-01 20:41:38",
+   "release_id": "7714314731587276021",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-01 20:42:51",
+   "release_id": "7714315073246399503",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-02 20:43:49",
+   "release_id": "7714686365981412612",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-03 20:44:15",
+   "release_id": "7715057613763759039",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-04 20:40:19",
+   "release_id": "7715427672621583375",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-05 20:37:01",
+   "release_id": "7715797829831723961",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-05 21:07:14",
+   "release_id": "7715805685061438497",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-05 21:37:21",
+   "release_id": "7715813440552717505",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-05 23:34:56",
+   "release_id": "7715843726891895994",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-05 23:37:56",
+   "release_id": "7715844535515220932",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-05 23:53:39",
+   "release_id": "7715848569513462726",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-06 00:04:10",
+   "release_id": "7715851274476178710",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-06 00:13:32",
+   "release_id": "7715853637431446545",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-06 00:14:05",
+   "release_id": "7715853838095436820",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-06 00:20:59",
+   "release_id": "7715855604044205336",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-06 00:22:59",
+   "release_id": "7715856103436340493",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-06 01:04:01",
+   "release_id": "7715866660531948802",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-06 12:54:48",
+   "release_id": "7716049887766662433",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-09 01:49:26",
+   "release_id": "7716991350293892278",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-09 19:31:19",
+   "release_id": "7717265311158848537",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-09 19:32:11",
+   "release_id": "7717265524006718466",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-10 02:17:25",
+   "release_id": "7717369615240531122",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-10 02:23:38",
+   "release_id": "7717371191400385738",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-10 12:24:15",
+   "release_id": "7717526339888303107",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-10 17:11:29",
+   "release_id": "7717600366598949838",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-10 17:14:12",
+   "release_id": "7717601074073570490",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-10 17:16:57",
+   "release_id": "7717601796609428680",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-11 14:52:50",
+   "release_id": "7717935727535066360",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-11 15:21:10",
+   "release_id": "7717943033702943686",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-11 15:25:29",
+   "release_id": "7717944144215591960",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-12 17:28:19",
+   "release_id": "7718346871400876998",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-12 17:29:38",
+   "release_id": "7718347198346317054",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-13 17:34:20",
+   "release_id": "7718719518747331819",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-14 17:18:31",
+   "release_id": "7719086530517961965",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-14 17:18:59",
+   "release_id": "7719086642230201529",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-15 17:30:13",
+   "release_id": "7719460640746360045",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-16 17:31:47",
+   "release_id": "7719832096269061121",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-16 17:32:19",
+   "release_id": "7719832203057122552",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-16 17:32:50",
+   "release_id": "7719832354030980290",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-17 17:39:10",
+   "release_id": "7720205011133533378",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-18 17:29:09",
+   "release_id": "7720573609072266532",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-19 17:29:40",
+   "release_id": "7720944806298504120",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-19 17:30:21",
+   "release_id": "7720944946601167866",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-20 17:53:32",
+   "release_id": "7721322008181443892",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-20 17:54:18",
+   "release_id": "7721322150187895738",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-20 17:55:51",
+   "release_id": "7721322576124054760",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-21 00:38:07",
+   "release_id": "7721426093550783767",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-21 00:38:54",
+   "release_id": "7721426261998570425",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-21 17:35:21",
+   "release_id": "7721688381235121101",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-22 01:51:02",
+   "release_id": "7721815723192454369",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-22 01:59:10",
+   "release_id": "7721817568427822020",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-22 02:09:12",
+   "release_id": "7721820320692423929",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-22 02:14:44",
+   "release_id": "7721822053179264242",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-22 17:31:55",
+   "release_id": "7722058499841395929",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-23 17:42:22",
+   "release_id": "7722432318975413193",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-24 17:29:55",
+   "release_id": "7722800180068748223",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  },
+  {
+   "at": "2026-12-25 00:45:29",
+   "release_id": "7722912317607857373",
+   "status": "finished",
+   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p"
+  }
+ ]
+}

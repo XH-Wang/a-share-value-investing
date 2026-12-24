@@ -1,0 +1,795 @@
+{
+ "generated_at": "2026-12-24 17:25:40",
+ "window": {
+  "start": null,
+  "end": null
+ },
+ "period": "20260930",
+ "period_end": "2026-09-30",
+ "prev_period": "20260630",
+ "summary": {
+  "大基金": {
+   "stocks": 30,
+   "holders": 34,
+   "mv_yi": 1547.93,
+   "shares_wan": 184957.49
+  },
+  "汇金": {
+   "stocks": 21,
+   "holders": 26,
+   "mv_yi": 51343.35,
+   "shares_wan": 61340721.64
+  },
+  "社保": {
+   "stocks": 605,
+   "holders": 754,
+   "mv_yi": 6225.01,
+   "shares_wan": 6798986.34
+  },
+  "证金": {
+   "stocks": 23,
+   "holders": 23,
+   "mv_yi": 2171.07,
+   "shares_wan": 2167052.65
+  }
+ },
+ "changes": {
+  "大基金": {
+   "increase_stocks": 0,
+   "increase_shares_wan": 0.0,
+   "decrease_stocks": 12,
+   "decrease_shares_wan": -2982.61,
+   "new_entries": 1,
+   "exits": 1
+  },
+  "汇金": {
+   "increase_stocks": 0,
+   "increase_shares_wan": 0.0,
+   "decrease_stocks": 0,
+   "decrease_shares_wan": 0.0,
+   "new_entries": 0,
+   "exits": 0
+  },
+  "社保": {
+   "increase_stocks": 169,
+   "increase_shares_wan": 63906.46,
+   "decrease_stocks": 116,
+   "decrease_shares_wan": -42257.47,
+   "new_entries": 145,
+   "exits": 160
+  },
+  "证金": {
+   "increase_stocks": 0,
+   "increase_shares_wan": 0.0,
+   "decrease_stocks": 0,
+   "decrease_shares_wan": 0.0,
+   "new_entries": 0,
+   "exits": 0
+  }
+ },
+ "top_increase": [
+  {
+   "entity": "社保",
+   "code": "601058",
+   "name": "赛轮轮胎",
+   "shares": 127998380.0,
+   "shares_chg": 51935000.0,
+   "mv_yi": 16.95,
+   "holders": "全国社保基金一一一组合；全国社保基金一一三组合",
+   "chg_pct": 68.28,
+   "chg_mv_yi": 6.88
+  },
+  {
+   "entity": "社保",
+   "code": "000629",
+   "name": "钒钛股份",
+   "shares": 173000087.0,
+   "shares_chg": 41000087.0,
+   "mv_yi": 4.9,
+   "holders": "全国社保基金五零三组合",
+   "chg_pct": 31.06,
+   "chg_mv_yi": 1.16
+  },
+  {
+   "entity": "社保",
+   "code": "000415",
+   "name": "渤海租赁",
+   "shares": 197024386.0,
+   "shares_chg": 34766300.0,
+   "mv_yi": 8.14,
+   "holders": "全国社保基金一零一组合；全国社保基金四零一组合",
+   "chg_pct": 21.43,
+   "chg_mv_yi": 1.44
+  },
+  {
+   "entity": "社保",
+   "code": "600048",
+   "name": "保利发展",
+   "shares": 172918866.0,
+   "shares_chg": 24483500.0,
+   "mv_yi": 9.98,
+   "holders": "全国社保基金一零六组合；全国社保基金四一三组合",
+   "chg_pct": 16.49,
+   "chg_mv_yi": 1.41
+  },
+  {
+   "entity": "社保",
+   "code": "600352",
+   "name": "浙江龙盛",
+   "shares": 105432140.0,
+   "shares_chg": 23321297.0,
+   "mv_yi": 13.27,
+   "holders": "全国社保基金一一三组合",
+   "chg_pct": 28.4,
+   "chg_mv_yi": 2.94
+  },
+  {
+   "entity": "社保",
+   "code": "600500",
+   "name": "中化国际",
+   "shares": 49415051.0,
+   "shares_chg": 22199900.0,
+   "mv_yi": 2.51,
+   "holders": "汇添富基金管理股份有限公司-社保基金17022组合；汇添富基金管理股份有限公司-社保基金四二三组合",
+   "chg_pct": 81.57,
+   "chg_mv_yi": 1.13
+  },
+  {
+   "entity": "社保",
+   "code": "300115",
+   "name": "长盈精密",
+   "shares": 21177040.0,
+   "shares_chg": 17631332.0,
+   "mv_yi": 4.76,
+   "holders": "全国社保基金一零四组合",
+   "chg_pct": 497.26,
+   "chg_mv_yi": 3.96
+  },
+  {
+   "entity": "社保",
+   "code": "300277",
+   "name": "汽轮科技",
+   "shares": 37920002.0,
+   "shares_chg": 17161470.0,
+   "mv_yi": 4.84,
+   "holders": "汇添富基金管理股份有限公司-社保基金17022组合；汇添富基金管理股份有限公司-社保基金2105组合；汇添富基金管理股份有限公司-社保基金四二三组合",
+   "chg_pct": 82.67,
+   "chg_mv_yi": 2.19
+  },
+  {
+   "entity": "社保",
+   "code": "002180",
+   "name": "奔图科技",
+   "shares": 71191561.0,
+   "shares_chg": 16156411.0,
+   "mv_yi": 11.49,
+   "holders": "全国社保基金一一八组合；易方达基金管理有限公司-社保基金17042组合",
+   "chg_pct": 29.36,
+   "chg_mv_yi": 2.61
+  },
+  {
+   "entity": "社保",
+   "code": "600426",
+   "name": "华鲁恒升",
+   "shares": 69152145.0,
+   "shares_chg": 15958187.0,
+   "mv_yi": 13.44,
+   "holders": "全国社保基金一零六组合",
+   "chg_pct": 30.0,
+   "chg_mv_yi": 3.1
+  }
+ ],
+ "top_decrease": [
+  {
+   "entity": "社保",
+   "code": "601901",
+   "name": "方正证券",
+   "shares": 1126057589.0,
+   "shares_chg": -35050800.0,
+   "mv_yi": 75.56,
+   "holders": "全国社会保障基金理事会；全国社保基金一一八组合",
+   "chg_pct": -3.02,
+   "chg_mv_yi": -2.35
+  },
+  {
+   "entity": "社保",
+   "code": "600315",
+   "name": "上海家化",
+   "shares": 12490730.0,
+   "shares_chg": -21483883.0,
+   "mv_yi": 2.29,
+   "holders": "全国社保基金一一二组合；全国社保基金一一四组合",
+   "chg_pct": -63.24,
+   "chg_mv_yi": -3.94
+  },
+  {
+   "entity": "社保",
+   "code": "002410",
+   "name": "广联达",
+   "shares": 17785533.0,
+   "shares_chg": -19603700.0,
+   "mv_yi": 1.52,
+   "holders": "全国社保基金一零二组合",
+   "chg_pct": -52.43,
+   "chg_mv_yi": -1.68
+  },
+  {
+   "entity": "社保",
+   "code": "603599",
+   "name": "广信股份",
+   "shares": 44180913.0,
+   "shares_chg": -17731599.0,
+   "mv_yi": 4.56,
+   "holders": "全国社保基金六零四组合；华夏基金管理有限公司-社保基金四二二组合",
+   "chg_pct": -28.64,
+   "chg_mv_yi": -1.83
+  },
+  {
+   "entity": "社保",
+   "code": "002442",
+   "name": "龙星科技",
+   "shares": 3381944.0,
+   "shares_chg": -17202456.0,
+   "mv_yi": 0.18,
+   "holders": "汇添富基金管理股份有限公司-社保基金17022组合",
+   "chg_pct": -83.57,
+   "chg_mv_yi": -0.92
+  },
+  {
+   "entity": "社保",
+   "code": "600066",
+   "name": "宇通客车",
+   "shares": 18972078.0,
+   "shares_chg": -15867900.0,
+   "mv_yi": 5.07,
+   "holders": "全国社保基金一零一组合",
+   "chg_pct": -45.55,
+   "chg_mv_yi": -4.24
+  },
+  {
+   "entity": "社保",
+   "code": "601872",
+   "name": "招商轮船",
+   "shares": 49699337.0,
+   "shares_chg": -14821300.0,
+   "mv_yi": 10.02,
+   "holders": "全国社保基金四一四组合；全国社保基金四零一组合",
+   "chg_pct": -22.97,
+   "chg_mv_yi": -2.99
+  },
+  {
+   "entity": "社保",
+   "code": "002459",
+   "name": "晶澳科技",
+   "shares": 17388818.0,
+   "shares_chg": -14104570.0,
+   "mv_yi": 1.17,
+   "holders": "全国社保基金一一八组合",
+   "chg_pct": -44.79,
+   "chg_mv_yi": -0.95
+  },
+  {
+   "entity": "社保",
+   "code": "000776",
+   "name": "广发证券",
+   "shares": 80000089.0,
+   "shares_chg": -12586900.0,
+   "mv_yi": 15.9,
+   "holders": "全国社保基金一一三组合",
+   "chg_pct": -13.59,
+   "chg_mv_yi": -2.5
+  },
+  {
+   "entity": "社保",
+   "code": "000690",
+   "name": "宝新能源",
+   "shares": 28630400.0,
+   "shares_chg": -12059000.0,
+   "mv_yi": 1.49,
+   "holders": "华夏基金管理有限公司-社保基金四二二组合",
+   "chg_pct": -29.64,
+   "chg_mv_yi": -0.63
+  }
+ ],
+ "new_entries": [
+  {
+   "entity": "大基金",
+   "code": "688549",
+   "name": "中巨芯",
+   "shares": 390000000.0,
+   "mv_yi": 81.55,
+   "announce_date": "2026-10-23"
+  },
+  {
+   "entity": "社保",
+   "code": "002714",
+   "name": "牧原股份",
+   "shares": 31868817.0,
+   "mv_yi": 13.53,
+   "announce_date": "2026-10-30"
+  },
+  {
+   "entity": "社保",
+   "code": "603268",
+   "name": "松发股份",
+   "shares": 5372140.0,
+   "mv_yi": 11.48,
+   "announce_date": "2026-10-29"
+  },
+  {
+   "entity": "社保",
+   "code": "002028",
+   "name": "思源电气",
+   "shares": 8267148.0,
+   "mv_yi": 9.96,
+   "announce_date": "2026-10-24"
+  },
+  {
+   "entity": "社保",
+   "code": "600958",
+   "name": "东方证券",
+   "shares": 115112670.0,
+   "mv_yi": 9.96,
+   "announce_date": "2026-10-31"
+  },
+  {
+   "entity": "社保",
+   "code": "603993",
+   "name": "洛阳钼业",
+   "shares": 57000000.0,
+   "mv_yi": 9.62,
+   "announce_date": "2026-10-24"
+  },
+  {
+   "entity": "社保",
+   "code": "603175",
+   "name": "超颖电子",
+   "shares": 9106815.0,
+   "mv_yi": 9.51,
+   "announce_date": "2026-10-31"
+  },
+  {
+   "entity": "社保",
+   "code": "000725",
+   "name": "京东方A",
+   "shares": 155098200.0,
+   "mv_yi": 8.87,
+   "announce_date": "2026-10-31"
+  },
+  {
+   "entity": "社保",
+   "code": "300814",
+   "name": "中富电路",
+   "shares": 6610356.0,
+   "mv_yi": 8.06,
+   "announce_date": "2026-10-23"
+  },
+  {
+   "entity": "社保",
+   "code": "002050",
+   "name": "三花智控",
+   "shares": 21007530.0,
+   "mv_yi": 7.5,
+   "announce_date": "2026-10-29"
+  }
+ ],
+ "exits": [
+  {
+   "entity": "社保",
+   "code": "600176",
+   "name": "中国巨石",
+   "prev_shares": 103232895.0,
+   "prev_mv_yi": 75.24
+  },
+  {
+   "entity": "社保",
+   "code": "600183",
+   "name": "生益科技",
+   "prev_shares": 9544918.0,
+   "prev_mv_yi": 16.55
+  },
+  {
+   "entity": "社保",
+   "code": "688548",
+   "name": "广钢气体",
+   "prev_shares": 30428310.0,
+   "prev_mv_yi": 15.85
+  },
+  {
+   "entity": "社保",
+   "code": "300408",
+   "name": "三环集团",
+   "prev_shares": 9334476.0,
+   "prev_mv_yi": 15.58
+  },
+  {
+   "entity": "社保",
+   "code": "600690",
+   "name": "海尔智家",
+   "prev_shares": 60096892.0,
+   "prev_mv_yi": 12.27
+  },
+  {
+   "entity": "社保",
+   "code": "300223",
+   "name": "君正股份",
+   "prev_shares": 4918478.0,
+   "prev_mv_yi": 12.24
+  },
+  {
+   "entity": "社保",
+   "code": "000988",
+   "name": "华工科技",
+   "prev_shares": 4964255.0,
+   "prev_mv_yi": 9.16
+  },
+  {
+   "entity": "社保",
+   "code": "600019",
+   "name": "宝钢股份",
+   "prev_shares": 164925252.0,
+   "prev_mv_yi": 8.96
+  },
+  {
+   "entity": "社保",
+   "code": "688187",
+   "name": "时代电气",
+   "prev_shares": 12324522.0,
+   "prev_mv_yi": 8.46
+  },
+  {
+   "entity": "社保",
+   "code": "600522",
+   "name": "中天科技",
+   "prev_shares": 13306359.0,
+   "prev_mv_yi": 8.07
+  }
+ ],
+ "holdings_top": {
+  "大基金": [
+   {
+    "entity": "大基金",
+    "code": "688072",
+    "name": "拓荆科技",
+    "shares": 46591776.0,
+    "shares_chg": 0.0,
+    "mv_yi": 298.19,
+    "holders": "国家集成电路产业投资基金股份有限公司"
+   },
+   {
+    "entity": "大基金",
+    "code": "002371",
+    "name": "北方华创",
+    "shares": 35691121.0,
+    "shares_chg": 0.0,
+    "mv_yi": 219.85,
+    "holders": "华芯投资管理有限责任公司-国家集成电路产业投资基金二期股份有限公司；国家集成电路产业投资基金股份有限公司"
+   },
+   {
+    "entity": "大基金",
+    "code": "688981",
+    "name": "中芯国际",
+    "shares": 118897315.0,
+    "shares_chg": -8560805.0,
+    "mv_yi": 133.15,
+    "holders": "华芯投资管理有限责任公司-国家集成电路产业投资基金二期股份有限公司"
+   },
+   {
+    "entity": "大基金",
+    "code": "688702",
+    "name": "盛科通信",
+    "shares": 40485521.0,
+    "shares_chg": -4614679.0,
+    "mv_yi": 115.35,
+    "holders": "国家集成电路产业投资基金股份有限公司"
+   },
+   {
+    "entity": "大基金",
+    "code": "688126",
+    "name": "沪硅产业",
+    "shares": 484917278.0,
+    "shares_chg": 0.0,
+    "mv_yi": 113.38,
+    "holders": "华芯投资管理有限责任公司-国家集成电路产业投资基金二期股份有限公司；国家集成电路产业投资基金股份有限公司"
+   },
+   {
+    "entity": "大基金",
+    "code": "688347",
+    "name": "华虹宏力",
+    "shares": 48334249.0,
+    "shares_chg": 0.0,
+    "mv_yi": 100.5,
+    "holders": "华芯投资管理有限责任公司-国家集成电路产业投资基金二期股份有限公司"
+   }
+  ],
+  "汇金": [
+   {
+    "entity": "汇金",
+    "code": "601939",
+    "name": "建设银行",
+    "shares": 143354527395.0,
+    "shares_chg": 0.0,
+    "mv_yi": 15855.01,
+    "holders": "中央汇金投资有限责任公司；中央汇金资产管理有限责任公司"
+   },
+   {
+    "entity": "汇金",
+    "code": "601988",
+    "name": "中国银行",
+    "shares": 190601931033.0,
+    "shares_chg": 0.0,
+    "mv_yi": 12827.51,
+    "holders": "中央汇金投资有限责任公司；中央汇金资产管理有限责任公司"
+   },
+   {
+    "entity": "汇金",
+    "code": "601398",
+    "name": "工商银行",
+    "shares": 125018582640.0,
+    "shares_chg": 0.0,
+    "mv_yi": 10351.54,
+    "holders": "中央汇金投资有限责任公司；中央汇金资产管理有限责任公司"
+   },
+   {
+    "entity": "汇金",
+    "code": "601288",
+    "name": "农业银行",
+    "shares": 141744244351.0,
+    "shares_chg": 0.0,
+    "mv_yi": 9879.57,
+    "holders": "中央汇金投资有限责任公司；中央汇金资产管理有限责任公司"
+   },
+   {
+    "entity": "汇金",
+    "code": "601995",
+    "name": "中金公司",
+    "shares": 1936155680.0,
+    "shares_chg": 0.0,
+    "mv_yi": 593.04,
+    "holders": "中央汇金投资有限责任公司"
+   },
+   {
+    "entity": "汇金",
+    "code": "601336",
+    "name": "新华保险",
+    "shares": 1005779734.0,
+    "shares_chg": 0.0,
+    "mv_yi": 566.76,
+    "holders": "中央汇金投资有限责任公司；中央汇金资产管理有限责任公司"
+   }
+  ],
+  "社保": [
+   {
+    "entity": "社保",
+    "code": "601288",
+    "name": "农业银行",
+    "shares": 23520968297.0,
+    "shares_chg": 0.0,
+    "mv_yi": 1639.41,
+    "holders": "全国社会保障基金理事会"
+   },
+   {
+    "entity": "社保",
+    "code": "601398",
+    "name": "工商银行",
+    "shares": 12331645186.0,
+    "shares_chg": 0.0,
+    "mv_yi": 1021.06,
+    "holders": "全国社会保障基金理事会"
+   },
+   {
+    "entity": "社保",
+    "code": "601328",
+    "name": "交通银行",
+    "shares": 11538488900.0,
+    "shares_chg": 0.0,
+    "mv_yi": 894.23,
+    "holders": "全国社会保障基金理事会"
+   },
+   {
+    "entity": "社保",
+    "code": "601319",
+    "name": "中国人保",
+    "shares": 5605582779.0,
+    "shares_chg": 0.0,
+    "mv_yi": 447.33,
+    "holders": "全国社会保障基金理事会"
+   },
+   {
+    "entity": "社保",
+    "code": "601816",
+    "name": "京沪高铁",
+    "shares": 3062225309.0,
+    "shares_chg": 0.0,
+    "mv_yi": 145.76,
+    "holders": "全国社会保障基金理事会"
+   },
+   {
+    "entity": "社保",
+    "code": "601901",
+    "name": "方正证券",
+    "shares": 1126057589.0,
+    "shares_chg": -35050800.0,
+    "mv_yi": 75.56,
+    "holders": "全国社会保障基金理事会；全国社保基金一一八组合"
+   }
+  ],
+  "证金": [
+   {
+    "entity": "证金",
+    "code": "601988",
+    "name": "中国银行",
+    "shares": 7941164885.0,
+    "shares_chg": 0.0,
+    "mv_yi": 534.44,
+    "holders": "中国证券金融股份有限公司"
+   },
+   {
+    "entity": "证金",
+    "code": "601939",
+    "name": "建设银行",
+    "shares": 2189259672.0,
+    "shares_chg": 0.0,
+    "mv_yi": 242.13,
+    "holders": "中国证券金融股份有限公司"
+   },
+   {
+    "entity": "证金",
+    "code": "601088",
+    "name": "中国神华",
+    "shares": 436687905.0,
+    "shares_chg": 0.0,
+    "mv_yi": 208.74,
+    "holders": "中国证券金融股份有限公司"
+   },
+   {
+    "entity": "证金",
+    "code": "601398",
+    "name": "工商银行",
+    "shares": 2416131540.0,
+    "shares_chg": 0.0,
+    "mv_yi": 200.06,
+    "holders": "中国证券金融股份有限公司"
+   },
+   {
+    "entity": "证金",
+    "code": "601628",
+    "name": "中国人寿",
+    "shares": 507082766.0,
+    "shares_chg": 0.0,
+    "mv_yi": 186.1,
+    "holders": "中国证券金融股份有限公司"
+   },
+   {
+    "entity": "证金",
+    "code": "601328",
+    "name": "交通银行",
+    "shares": 1891651202.0,
+    "shares_chg": 0.0,
+    "mv_yi": 146.6,
+    "holders": "中国证券金融股份有限公司"
+   }
+  ]
+ },
+ "disclosed_this_week": [],
+ "board_mix": {
+  "创业板": {
+   "大基金": 5,
+   "汇金": 0,
+   "社保": 114,
+   "证金": 0
+  },
+  "沪主板": {
+   "大基金": 2,
+   "汇金": 17,
+   "社保": 225,
+   "证金": 17
+  },
+  "深主板": {
+   "大基金": 6,
+   "汇金": 4,
+   "社保": 191,
+   "证金": 6
+  },
+  "科创板": {
+   "大基金": 17,
+   "汇金": 0,
+   "社保": 75,
+   "证金": 0
+  }
+ },
+ "total_mv_yi": 61287.36,
+ "total_stocks": 661,
+ "notes": [
+  "口径：上市公司十大流通股东中披露的国家队持仓，仅覆盖进入前十大流通股东的份额，不等于全部持仓。",
+  "「退出」按主体×股票集合比较，可能因减仓跌出前十，不能断言清仓。",
+  "本周新增披露按公告日切分；季报集中披露期外多数周无新增。"
+ ],
+ "brief_line": "国家队数据无新增披露（报告期 20260930）；关注/深度名单 295 家中 72 家有持仓：五粮液（证金·不变）、格力电器（证金·不变）、紫金矿业（社保·新进）",
+ "brief_cross": {
+  "watch_total": 295,
+  "hit_total": 72,
+  "top": [
+   {
+    "code": "000858",
+    "name": "五粮液",
+    "entity": "证金",
+    "direction": "不变",
+    "shares": 62460815.0,
+    "mv_yi": 43.76
+   },
+   {
+    "code": "000651",
+    "name": "格力电器",
+    "entity": "证金",
+    "direction": "不变",
+    "shares": 71748207.0,
+    "mv_yi": 27.47
+   },
+   {
+    "code": "601899",
+    "name": "紫金矿业",
+    "entity": "社保",
+    "direction": "新进",
+    "shares": 85798682.0,
+    "mv_yi": 25.56
+   },
+   {
+    "code": "300628",
+    "name": "亿联网络",
+    "entity": "社保",
+    "direction": "混合",
+    "shares": 50057410.0,
+    "mv_yi": 19.77
+   },
+   {
+    "code": "000568",
+    "name": "泸州老窖",
+    "entity": "证金",
+    "direction": "不变",
+    "shares": 22224821.0,
+    "mv_yi": 16.06
+   },
+   {
+    "code": "000408",
+    "name": "藏格矿业",
+    "entity": "社保",
+    "direction": "减少",
+    "shares": 21000000.0,
+    "mv_yi": 14.84
+   },
+   {
+    "code": "002027",
+    "name": "分众传媒",
+    "entity": "社保",
+    "direction": "混合",
+    "shares": 303986001.0,
+    "mv_yi": 14.38
+   },
+   {
+    "code": "688019",
+    "name": "安集科技",
+    "entity": "社保",
+    "direction": "增加",
+    "shares": 6315133.0,
+    "mv_yi": 13.32
+   },
+   {
+    "code": "002001",
+    "name": "新和成",
+    "entity": "社保",
+    "direction": "混合",
+    "shares": 48302253.0,
+    "mv_yi": 12.52
+   },
+   {
+    "code": "002262",
+    "name": "恩华药业",
+    "entity": "社保",
+    "direction": "增加",
+    "shares": 50540351.0,
+    "mv_yi": 11.49
+   }
+  ]
+ }
+}

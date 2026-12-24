@@ -1,0 +1,404 @@
+{
+  "schema_version": "raw-financial-v1",
+  "generated_at": "2026-12-25 00:47:56",
+  "data_date": "2026-12-25",
+  "as_of_latest_report": "2026-09-30",
+  "annual_years": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+  ],
+  "a_share_roster": 5582,
+  "unit": "金额字段单位：元；比率/每股字段按源表原始口径；详见 data_dictionary.md",
+  "coverage_codes": {
+    "2016": {
+      "income": 4604,
+      "balance": 4588,
+      "cashflow": 4604
+    },
+    "2017": {
+      "income": 4935,
+      "balance": 4922,
+      "cashflow": 4935
+    },
+    "2018": {
+      "income": 5236,
+      "balance": 5223,
+      "cashflow": 5237
+    },
+    "2019": {
+      "income": 5404,
+      "balance": 5388,
+      "cashflow": 5404
+    },
+    "2020": {
+      "income": 5457,
+      "balance": 5441,
+      "cashflow": 5457
+    },
+    "2021": {
+      "income": 5487,
+      "balance": 5471,
+      "cashflow": 5487
+    },
+    "2022": {
+      "income": 5582,
+      "balance": 5566,
+      "cashflow": 5582
+    },
+    "2023": {
+      "income": 5582,
+      "balance": 5567,
+      "cashflow": 5582
+    },
+    "2024": {
+      "income": 5582,
+      "balance": 5582,
+      "cashflow": 5582
+    },
+    "2025": {
+      "income": 5582,
+      "balance": 5582,
+      "cashflow": 5582
+    },
+    "latest": {
+      "income": 5582,
+      "balance": 5582,
+      "cashflow": 5582
+    }
+  },
+  "known_gaps": [
+    "银行/金融专用指标：东方财富 RPT_F10_FINANCE_MAINFINADATA 本次抓取时多次返回“服务器繁忙”，已保留已有 V4 raw bank_metrics.csv（42 家银行，2023-12-31 至 2026-09-30 共 12 期）；2016–2022 银行专项指标待接口恢复后补采。",
+    "原始公告 PDF 链接：当前保留数据源页面与公告日期（notice_date），未批量解析 5500 家公司全部历史定期报告 PDF；后续按需用巨潮公告接口补链接。",
+    "回购注销：回购方案/进度/用途/数量/金额已收录；是否完成注销需以公司公告为准，当前未逐条解析注销公告。",
+    "股权激励：2022-2026 公告标题级记录；授予数量/行权条件需解析公告 PDF，当前未逐条结构化。",
+    "2016-2019 年股权变动与股权激励尚未全量补采（当前股权变动 2020-2026、股权激励 2022-2026，均满足至少近五年）。"
+  ],
+  "missing_policy": "缺失值统一为 null，不以 0、空字符串或模拟值填补；无数据/接口失败在 manifest 与 data_quality 中记录。",
+  "source_manifest": "raw-financial/raw_financial_manifest.json",
+  "data_dictionary": "raw-financial/data_dictionary.md",
+  "data_dictionary_json": "raw-financial/data_dictionary.json",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 971,
+      "sha256": "69ed203933afad26c19bfbfd1652cea23be937ca2376cc27bcffe9b3298a6c11"
+    },
+    {
+      "path": "bank_metrics.json.gz",
+      "bytes": 334225,
+      "sha256": "ed3c4a16c1046f965713cf8f1bb66c0a3a0c208204d35190b7463a6073a3d490"
+    },
+    {
+      "path": "corporate_actions/buybacks.json.gz",
+      "bytes": 585828,
+      "sha256": "d485cd68489a948172d98c40f90913daf44dea964fde15cfb57d87bafc833319"
+    },
+    {
+      "path": "corporate_actions/dividends/2016.json.gz",
+      "bytes": 107453,
+      "sha256": "2a0f5acab832a9c44e2d7c4bdda2b2281ad921a4ab6051bff733be311f5a3ac4"
+    },
+    {
+      "path": "corporate_actions/dividends/2017.json.gz",
+      "bytes": 124819,
+      "sha256": "22ba33924ce2683fbaf33cad2de5a35eb73739a2bf8ea0450eddf353b7940cf4"
+    },
+    {
+      "path": "corporate_actions/dividends/2018.json.gz",
+      "bytes": 119253,
+      "sha256": "185316c4bb75768b6255c3ddd9052ea6aac8b51e0cdf79e916c681f784a30c2d"
+    },
+    {
+      "path": "corporate_actions/dividends/2019.json.gz",
+      "bytes": 122772,
+      "sha256": "dcc62e3e6bbbec30b87b6bc138e13326118bc5271858d087e4b022b7d82fee1c"
+    },
+    {
+      "path": "corporate_actions/dividends/2020.json.gz",
+      "bytes": 137885,
+      "sha256": "ba74263ec0f19a335aae0dbc7dcae20cc8dc8fe742456c091d75763d4b939b8f"
+    },
+    {
+      "path": "corporate_actions/dividends/2021.json.gz",
+      "bytes": 149678,
+      "sha256": "0552956b2ad05b961c9bb9f2ae25add03e887aed6c28c627f99f0fc09592356d"
+    },
+    {
+      "path": "corporate_actions/dividends/2022.json.gz",
+      "bytes": 153012,
+      "sha256": "065a6de85faadb277800aa36363811ba312a09f2eee4a9453dc23524c43e36f3"
+    },
+    {
+      "path": "corporate_actions/dividends/2023.json.gz",
+      "bytes": 168819,
+      "sha256": "80b2e85e5a3bd25e81c43d1fe79b7036e5e5a1f5455378b2c96f412da534f497"
+    },
+    {
+      "path": "corporate_actions/dividends/2024.json.gz",
+      "bytes": 160046,
+      "sha256": "5077e974eab7935b672a72be7935a7543f573481dfdfddcb32d611cde7cc3d3f"
+    },
+    {
+      "path": "corporate_actions/dividends/2025.json.gz",
+      "bytes": 160213,
+      "sha256": "35c8335c3cbd80fa68efebb6ba4f52703bd37f94501dbc3a2539aaf85f6c06cc"
+    },
+    {
+      "path": "corporate_actions/equity_changes/2020.json.gz",
+      "bytes": 11798,
+      "sha256": "4f7cf43c5fa61cf0377ff4f7d2846afaec84897b18b81bc74a9eba2c8ce5aaa6"
+    },
+    {
+      "path": "corporate_actions/equity_changes/2021.json.gz",
+      "bytes": 411773,
+      "sha256": "743e909f2641e207f2685babb5725ddaf38546a3cf5eae30ba43b9ffac0107c9"
+    },
+    {
+      "path": "corporate_actions/equity_changes/2022.json.gz",
+      "bytes": 467173,
+      "sha256": "66b5cffe4efcbb3fed935601f7a2d1e894355dfcc4bb9bd8bd902834f62e8fc3"
+    },
+    {
+      "path": "corporate_actions/equity_changes/2023.json.gz",
+      "bytes": 469400,
+      "sha256": "074ecfed357ff8884085882582e937cd11b45343def894e8678e53fbbd059034"
+    },
+    {
+      "path": "corporate_actions/equity_changes/2024.json.gz",
+      "bytes": 456344,
+      "sha256": "cf04378983d4dddca661c0992779913da6653fa210c11353e0ffc8b082dd50a5"
+    },
+    {
+      "path": "corporate_actions/equity_changes/2025.json.gz",
+      "bytes": 431964,
+      "sha256": "ced32ba65148499cf2fd703c521849faa63d30c71c190b035f0b9e6ab927b3e4"
+    },
+    {
+      "path": "corporate_actions/equity_changes/2026.json.gz",
+      "bytes": 381543,
+      "sha256": "c591ebd0b4a9f27c525befc3adcbef97115448ed6a4e5a3c1e28722dcb9b7665"
+    },
+    {
+      "path": "corporate_actions/equity_incentives/2022.json.gz",
+      "bytes": 102044,
+      "sha256": "5cdf7377ba20f8bfa39f6ee982895364fa82077b6895210d7a06271f22a95f33"
+    },
+    {
+      "path": "corporate_actions/equity_incentives/2023.json.gz",
+      "bytes": 98480,
+      "sha256": "94fa56d05ce0baa792d39e8d1d5a000c4f09e1b263851fa906042d604fa43259"
+    },
+    {
+      "path": "corporate_actions/equity_incentives/2024.json.gz",
+      "bytes": 101024,
+      "sha256": "1421653a57ae17d90544aee35cb5acc0405cd27d268f71af8b64b7acb0bfcbcb"
+    },
+    {
+      "path": "corporate_actions/equity_incentives/2025.json.gz",
+      "bytes": 97381,
+      "sha256": "ad6166b9022f332430307f3f5742f527f52fa8ca82765bc4650ad78aa78f87f5"
+    },
+    {
+      "path": "corporate_actions/equity_incentives/2026.json.gz",
+      "bytes": 103255,
+      "sha256": "9060e8be934032ce7924201ec32c04dc64ffb272f3ca76ab6a39aa41d412e597"
+    },
+    {
+      "path": "data_dictionary.json",
+      "bytes": 15371,
+      "sha256": "231cc3575fc9c6688cbdfabb8afe656a2a600631ed430fd81df699a47118285d"
+    },
+    {
+      "path": "data_dictionary.md",
+      "bytes": 12457,
+      "sha256": "ea24f377be99fbbe20190d8eb9ff9af18d6310e97bd5d46e57bf0f826c1fe9ac"
+    },
+    {
+      "path": "raw_financial_manifest.json",
+      "bytes": 8778,
+      "sha256": "007da6123789597ba3d474307f5309ff894ad97dce9bd3d9bdec4229c0158194"
+    },
+    {
+      "path": "revisions.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "statements/2016/balance.json.gz",
+      "bytes": 1531356,
+      "sha256": "9fa96f375012d0e03eae9c3139c3c04e2f24d61a292b29bc628e2b2e941868b5"
+    },
+    {
+      "path": "statements/2016/cashflow.json.gz",
+      "bytes": 976197,
+      "sha256": "f568eba80d2d250bc7185a21e5545e7bd91bb231bffbe7a89a8faa5ca8fa7e24"
+    },
+    {
+      "path": "statements/2016/income.json.gz",
+      "bytes": 845146,
+      "sha256": "586bca147d985b71babc307c41f2092c2eb1af90f51e95f2e87649ecd25a308c"
+    },
+    {
+      "path": "statements/2017/balance.json.gz",
+      "bytes": 1647089,
+      "sha256": "5702322316a48519cd1c07f320f9bc67c6857f2e8c489a427f2f713de19aa410"
+    },
+    {
+      "path": "statements/2017/cashflow.json.gz",
+      "bytes": 1063887,
+      "sha256": "d0ffbcf012b723fd3c2daaa23cab683c76ca8f568996892bb796abd500a39012"
+    },
+    {
+      "path": "statements/2017/income.json.gz",
+      "bytes": 1027041,
+      "sha256": "6f45a4f26361e7b149deec16f346bd376f3419a3f0cd2a3144919150213b9df7"
+    },
+    {
+      "path": "statements/2018/balance.json.gz",
+      "bytes": 1706843,
+      "sha256": "1b0085d4e61e5084c8e63ab9ce8563c90aab3bfe83b825303900977760cae343"
+    },
+    {
+      "path": "statements/2018/cashflow.json.gz",
+      "bytes": 1127981,
+      "sha256": "5b1e377d80e83a37e78dc913a347b83d29516c2ca207d254dd4e4d9f9d61a928"
+    },
+    {
+      "path": "statements/2018/income.json.gz",
+      "bytes": 1067034,
+      "sha256": "653bc5b999b5e3b99e5fabf5931c22e6bc333c3b1ad6ece8af2528b01387286b"
+    },
+    {
+      "path": "statements/2019/balance.json.gz",
+      "bytes": 1789549,
+      "sha256": "0d3a1e1cfe17b2bd98f681246b1834fa794b4b2245e4c6f6d893948bef2a2ad4"
+    },
+    {
+      "path": "statements/2019/cashflow.json.gz",
+      "bytes": 1175516,
+      "sha256": "09631485471edc08e25d7cd0e6820facbf45cafb9bb459c5249f224832dd6719"
+    },
+    {
+      "path": "statements/2019/income.json.gz",
+      "bytes": 1114564,
+      "sha256": "8c22683a211bafcde88729e156c3fe140b8ea328f748a77afc2f4b8682ac3ce6"
+    },
+    {
+      "path": "statements/2020/balance.json.gz",
+      "bytes": 1859177,
+      "sha256": "687ffdccce33083403c4947a9980a88863059accebf29bc678fab6aa0a51fb2e"
+    },
+    {
+      "path": "statements/2020/cashflow.json.gz",
+      "bytes": 1204731,
+      "sha256": "ae08084bdb0c8a5c4d265e9cc410367f00dac06dd1259db72781261396d42040"
+    },
+    {
+      "path": "statements/2020/income.json.gz",
+      "bytes": 1136423,
+      "sha256": "a754378beca72d6fb0002eee634a4a1d7c204142426c527a0b2984ae9eaa7e64"
+    },
+    {
+      "path": "statements/2021/balance.json.gz",
+      "bytes": 1970288,
+      "sha256": "757f67394612e0a8413aa9dc2ecadf3d498a25d2b7999e5515988db3618f729d"
+    },
+    {
+      "path": "statements/2021/cashflow.json.gz",
+      "bytes": 1257202,
+      "sha256": "4728a21a219ce23f53c70abf0126ec2c53263f79d7e0d8de6c86c281bf729e01"
+    },
+    {
+      "path": "statements/2021/income.json.gz",
+      "bytes": 1154013,
+      "sha256": "6dd8ed9c9cd4c8cfa1f7e988e9d14fe800bded2d844a2db4dad2cadba3cae77a"
+    },
+    {
+      "path": "statements/2022/balance.json.gz",
+      "bytes": 2031449,
+      "sha256": "21fda7ba3f52c67e4682a85dc3f0f1d3b5f63d0b828a13b38151b6ee25a01943"
+    },
+    {
+      "path": "statements/2022/cashflow.json.gz",
+      "bytes": 1285912,
+      "sha256": "7d190dc965ee0f0abd44ee9bda7464f6fc35b9db99ca653461b3421447640fb8"
+    },
+    {
+      "path": "statements/2022/income.json.gz",
+      "bytes": 1180900,
+      "sha256": "4cfeeb5a9364c514efa48c23bcd29bf6d173652633dd1359144134ca1de46a1d"
+    },
+    {
+      "path": "statements/2023/balance.json.gz",
+      "bytes": 2046884,
+      "sha256": "1d2bcb0271b493302259ea7a8407ce12d87287caf5bee1baa90dbcb8d86b7339"
+    },
+    {
+      "path": "statements/2023/cashflow.json.gz",
+      "bytes": 1289008,
+      "sha256": "bc0facfce1be4204d3391bb687b4841ded77eb48ae2044bebe9ed941fae66cc6"
+    },
+    {
+      "path": "statements/2023/income.json.gz",
+      "bytes": 1183950,
+      "sha256": "2edc491898e74e1677b5e4fd4e6cc503cd5adf1fe100bc6ac4d9cde1f1f58a51"
+    },
+    {
+      "path": "statements/2024/balance.json.gz",
+      "bytes": 2065858,
+      "sha256": "6a31ff592388035fd643b7ff22d0bbd35a4ceb33365e89d7fdd78793604b1484"
+    },
+    {
+      "path": "statements/2024/cashflow.json.gz",
+      "bytes": 1291820,
+      "sha256": "ccf06169b90e1e1a5855a900dd4b155ac8009d228a44bc0382bdf42c7116fd63"
+    },
+    {
+      "path": "statements/2024/income.json.gz",
+      "bytes": 1187508,
+      "sha256": "09b26268634c10276a6f1bd8c3f3cd3dbaf5df7fc1999d56dd6f82e700f7c39e"
+    },
+    {
+      "path": "statements/2025/balance.json.gz",
+      "bytes": 2070190,
+      "sha256": "befb48144032320853f8f16a17a5310341b6702f34bb494054e8542835c09dec"
+    },
+    {
+      "path": "statements/2025/cashflow.json.gz",
+      "bytes": 1293435,
+      "sha256": "1132a731f752d543e0f7411d6fd2f45f2e6861b1ec4f0b0519d667c6c65257c7"
+    },
+    {
+      "path": "statements/2025/income.json.gz",
+      "bytes": 1185664,
+      "sha256": "b6ba5af79be9a81337f1d25eba0b385549c8fc5faf700465002bc90ed01a1792"
+    },
+    {
+      "path": "statements/latest/balance.json.gz",
+      "bytes": 2059599,
+      "sha256": "77558f7ee97205ebd8e2b73f3d05d49cbb1abfeed47a1cad5c77ff3ca91fd64d"
+    },
+    {
+      "path": "statements/latest/cashflow.json.gz",
+      "bytes": 622141,
+      "sha256": "07b920d0dbd0e3912381024f722fb5f848bb6e828249d549663d2f7b36094a25"
+    },
+    {
+      "path": "statements/latest/income.json.gz",
+      "bytes": 1159009,
+      "sha256": "be93be4df3fa23c045f0c2e5d3b939728200455b705c73b04a0964f758dcf8f7"
+    }
+  ],
+  "file_count": 62,
+  "total_bytes": 51101123,
+  "sha256_policy": "files[].sha256 为各自文件内容 SHA256；index.json 记录本 manifest 的 SHA256。",
+  "sensitive_policy": "仅同步公开市场与原始财务数据，不包含账号、密钥、Token 或个人持仓。"
+}

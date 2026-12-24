@@ -1,0 +1,198 @@
+{
+  "scan_date": "2026-12-25",
+  "market_as_of": "2026-12-24",
+  "quotes_fetched_at": "2026-12-25 00:27:47",
+  "rule_version": "V3.4-FCFE",
+  "new_deep": 0,
+  "screened": 5517,
+  "deep_researched": 295,
+  "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p",
+  "release_id": "7722912317607857373",
+  "data_quality": {
+    "coverage": {
+      "a_share_quote_coverage_pct": 100.0,
+      "a_share_2025_financial_count": 5582,
+      "a_share_2025_financial_pct": 100.0,
+      "a_share_latest_financial_count": 5582,
+      "a_share_latest_financial_pct": 100.0,
+      "a_share_5y_financial_count": 5479,
+      "a_share_5y_financial_pct": 98.15,
+      "a_share_10y_financial_count": 4524,
+      "a_share_10y_financial_pct": 81.05,
+      "scan_scope": 5757,
+      "screened": 5517,
+      "screen_coverage_pct": 95.83,
+      "valued": 3408,
+      "valuation_coverage_pct": 59.2,
+      "deep_researched": 295,
+      "deep_coverage_pct": 5.12,
+      "note": "行情覆盖率分母为 A 股名册 5,582；财务覆盖率分母为 A 股名册；扫描/估值/深度覆盖率分母为扫描范围 5,757（全A 5,825 − 不看级别 68）。"
+    },
+    "roster": {
+      "all_codes": 5825,
+      "a_share_roster": 5582,
+      "non_a": 243,
+      "status_counts": {
+        "正常交易": 5569,
+        "非A股证券": 230,
+        "退市/老三板": 13,
+        "新上市/次新股": 13
+      },
+      "a_share_quoted": 5582,
+      "a_share_normal": 5569,
+      "a_share_new_listing": 13,
+      "a_share_suspended": 0,
+      "a_share_data_missing": 0
+    }
+  },
+  "raw_financial": {
+    "path": "raw-financial/",
+    "index": "raw-financial/index.json",
+    "data_date": "2026-12-25 00:33:45",
+    "as_of_latest_report": "2026-09-30",
+    "version": "raw-financial-v1"
+  },
+  "files": [
+    {
+      "path": "report.md",
+      "bytes": 5671,
+      "sha256": "d65a548f532b31d90744342ba88fd1b8bca4a63cc877bdfb5b59281bb083946e"
+    },
+    {
+      "path": "data/research_db.json",
+      "bytes": 4515903,
+      "sha256": "02c93483e053f7c7f2d40d5ca4aca96210998655557c6f91875f8b19844d3074"
+    },
+    {
+      "path": "data/records.json",
+      "bytes": 2603076,
+      "sha256": "7f2e6a6e0afdf22e510cf2e49b633f0d8eb59690fc7776a75ad4b34265c77791"
+    },
+    {
+      "path": "data/screen_result.csv",
+      "bytes": 4495685,
+      "sha256": "3c246f08892ef1ceafc71f1f983d5a9a97c32cd65ebcf280083ce48a06ed03b0"
+    },
+    {
+      "path": "data/dcf_result.csv",
+      "bytes": 6064958,
+      "sha256": "77a42b05d90a978cd8dd80cea03bd997198ea050dde59b4f51c44b1044a6f7e3"
+    },
+    {
+      "path": "data/operating_health.json",
+      "bytes": 9453596,
+      "sha256": "eed679db41a6e20af2b62dbaccddba1b2646f6aa5afcc7789bbb87dd00e82386"
+    },
+    {
+      "path": "data/research_queue.json",
+      "bytes": 11452,
+      "sha256": "87c0949a7b1e3e9b250225a0fecfe48cd249eb3ccac607f2e11129286c9019a8"
+    },
+    {
+      "path": "data/funnel.json",
+      "bytes": 12049,
+      "sha256": "ae3a3c6f3d7b6b0f360e3274be4e9a5c9cfefba9ebd9a7427c522dc38ec21d3e"
+    },
+    {
+      "path": "data/publish.json",
+      "bytes": 14732,
+      "sha256": "dd3f3615e690b563e95c51688e456ef0d52f59dfec6032b25bb411de15586d7f"
+    },
+    {
+      "path": "data/not_scanned.json",
+      "bytes": 13848,
+      "sha256": "0fc243864a49ac7a45294dc6b577b6efe6dea97f1816b7ae0e84c328a3a014d1"
+    },
+    {
+      "path": "data/rating_policy.json",
+      "bytes": 706,
+      "sha256": "9c76e39337c31e14ffac8c5137feba60c375bc1ab06934c18587337b88212873"
+    },
+    {
+      "path": "data/announcements.json",
+      "bytes": 3753079,
+      "sha256": "0d4f873645c1c9e089580923556bcfc1a6558d35bf63938b04e68d8242be244a"
+    },
+    {
+      "path": "data/gate1_evidence.json",
+      "bytes": 127400,
+      "sha256": "00c42433975130808e85a3d415a2f4cc46e552c866266b77d0b01580d439d77b"
+    },
+    {
+      "path": "data/concessions.json",
+      "bytes": 987,
+      "sha256": "c495891ae6ae15668cdeea9cfb01720675f41b762640b7b4c0d5029eeb27f2b7"
+    },
+    {
+      "path": "data/raw/quotes.csv",
+      "bytes": 364289,
+      "sha256": "4794fe0a8c805c7adc1e327c21530903bd974c700c452f8b33661df5fc52af51"
+    },
+    {
+      "path": "data/raw/quotes_meta.json",
+      "bytes": 298,
+      "sha256": "6f5541d057e1b8164dc257d9a6a8d4e818ddfc5fc84e89a295884348c58eec54"
+    },
+    {
+      "path": "data/national_team/report_data.json",
+      "bytes": 18385,
+      "sha256": "676f2d0fe3ca4c3c93f0d7792b2ea39c721837fd83a9ad29299a5fc7939d299a"
+    },
+    {
+      "path": "data/national_team/priority_codes.json",
+      "bytes": 179692,
+      "sha256": "4b81183dd5deb23d04ed4d018f19bd622ba8befe71f509dadd3dc0895b34f601"
+    },
+    {
+      "path": "data/national_team/holdings_agg_20260930.csv",
+      "bytes": 96036,
+      "sha256": "c9503c6998f525994e9c84fc9bc91abac9860381acf0634e0b7b1911dd7329e3"
+    },
+    {
+      "path": "data/data_quality.json",
+      "bytes": 7040,
+      "sha256": "a9ae2b785dc51e436a5994db5fb008490b37b8b8e1817700f9a38e294a78168d"
+    },
+    {
+      "path": "data/data_quality_report.md",
+      "bytes": 910,
+      "sha256": "c21c989d0a905c384f5b2a750f7d727ed11bff3a1369b425de88e6a9685dd594"
+    },
+    {
+      "path": "data/securities_master.csv",
+      "bytes": 733929,
+      "sha256": "099a61005541278e647eee31772af121ff7f955a08d617922701eda35b81ed8d"
+    },
+    {
+      "path": "data/valuation_audit.json",
+      "bytes": 440464,
+      "sha256": "2a95cf3258893728282c41bb0a0dc53b5658dba8fd77513e33607b52ea3505f2"
+    },
+    {
+      "path": "data/conclusion_changes_summary.json",
+      "bytes": 15551,
+      "sha256": "43bd12c07129afc7e1c11271fc0d1442ac45096bddc6c192ece2794b4284868b"
+    },
+    {
+      "path": "data/model_change_log.jsonl",
+      "bytes": 445,
+      "sha256": "f3d53094e373e5e738feddcf002918e73f1bfc6ac04eead230762e79d9460c3a"
+    },
+    {
+      "path": "data/raw_financial/raw_financial_manifest.json",
+      "bytes": 8778,
+      "sha256": "007da6123789597ba3d474307f5309ff894ad97dce9bd3d9bdec4229c0158194"
+    },
+    {
+      "path": "data/raw_financial/data_dictionary.md",
+      "bytes": 12457,
+      "sha256": "ea24f377be99fbbe20190d8eb9ff9af18d6310e97bd5d46e57bf0f826c1fe9ac"
+    },
+    {
+      "path": "data/raw_financial/data_dictionary.json",
+      "bytes": 15371,
+      "sha256": "231cc3575fc9c6688cbdfabb8afe656a2a600631ed430fd81df699a47118285d"
+    }
+  ],
+  "archive_compat": "保留原 daily-monitor/YYYY-MM-DD/ 路径与核心文件名；新增文件为向后兼容扩展。"
+}
