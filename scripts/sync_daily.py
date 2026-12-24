@@ -95,23 +95,33 @@ def validate_gz_tree(root):
 
 
 def sync_raw_financial(raw_src, repo, data_date):
-    """同步独立原始财务层到 repo/raw-financial/，全部校验通过后才写 index.json。"""
+    """同步独立原始财务层到 repo/raw-financial/。
+
+    V3.5.1：先在临时目录完整复制并校验 gzip/大小/SHA256，全部通过后再替换正式目录；
+    任一步失败都保留上一有效 raw-financial，不更新 index.json，不破坏旧版本。
+    """
     if not raw_src.exists() or not (raw_src / "raw_financial_manifest.json").exists():
         print("未发现 data/raw_financial，跳过原始财务层同步")
         return None
     dst = repo / "raw-financial"
-    dst.mkdir(parents=True, exist_ok=True)
-    # 复制所有原始层文件（不含旧的 manifest/index/README，稍后重写）
-    for src in raw_src.rglob("*"):
-        if not src.is_file():
-            continue
-        rel = src.relative_to(raw_src)
-        if rel.name in ("index.json", "manifest.json", "README.md") and len(rel.parts) == 1:
-            continue
-        copy_file(src, dst / rel)
+    tmp = repo / ".raw-financial-sync-tmp"
+    bak = repo / ".raw-financial-old-tmp"
+    for p in (tmp, bak):
+        if p.exists():
+            shutil.rmtree(p)
+    tmp.mkdir(parents=True, exist_ok=True)
+    try:
+        # 复制所有原始层文件（不含旧的 manifest/index/README，稍后重写）
+        for src in raw_src.rglob("*"):
+            if not src.is_file():
+                continue
+            rel = src.relative_to(raw_src)
+            if rel.name in ("index.json", "manifest.json", "README.md") and len(rel.parts) == 1:
+                continue
+            copy_file(src, tmp / rel)
 
-    src_manifest = load_json(raw_src / "raw_financial_manifest.json")
-    readme = """# 原始财务数据层（raw-financial）
+        src_manifest = load_json(raw_src / "raw_financial_manifest.json")
+        readme = """# 原始财务数据层（raw-financial）
 
 本目录由 `bamang-value-research` 技能自动同步，供不同投资研究系统独立读取和复算。
 
@@ -120,63 +130,82 @@ def sync_raw_financial(raw_src, repo, data_date):
 - **缺失值**：统一为 `null`，不以 0 或模拟值填补。
 - **分片**：按报告期年份和报表分片（`statements/<year>/<table>.json.gz`），公司行动按年份分片。
 - **最新索引**：只有全部文件通过大小、SHA256 与 gzip 可读性校验后才更新 `index.json`；同步失败时保留上一有效版本。
+- **版本标识**：`index.json` 记录 `version_id`（`raw-financial-v1:<manifest_sha256>`）；每日归档 `manifest.json` 同时记录 `raw_financial.version_id`、`manifest_sha256` 与该快照对应的 `git_commit`。
 - **字段说明**：见 `data_dictionary.md` 与 `data_dictionary.json`。
 - **修订记录**：`revisions.jsonl`。
 
 注意：本目录不包含账号、密钥、Token 或个人持仓等敏感信息；两个投资研究系统可独立计算，不要求判断一致。
 """
-    (dst / "README.md").write_text(readme, encoding="utf-8")
+        (tmp / "README.md").write_text(readme, encoding="utf-8")
 
-    validate_gz_tree(dst)
+        validate_gz_tree(tmp)
 
-    files = []
-    for p in sorted(dst.rglob("*")):
-        if not p.is_file():
-            continue
-        rel = p.relative_to(dst).as_posix()
-        if rel in ("manifest.json", "index.json"):
-            continue
-        files.append({"path": rel, "bytes": p.stat().st_size, "sha256": file_sha256(p)})
-    manifest = {
-        "schema_version": "raw-financial-v1",
-        "generated_at": datetime.now(CST).strftime("%Y-%m-%d %H:%M:%S"),
-        "data_date": data_date,
-        "as_of_latest_report": src_manifest.get("as_of_latest_report"),
-        "annual_years": src_manifest.get("annual_years"),
-        "a_share_roster": src_manifest.get("a_share_roster"),
-        "unit": src_manifest.get("unit"),
-        "coverage_codes": src_manifest.get("coverage_codes"),
-        "known_gaps": src_manifest.get("known_gaps"),
-        "missing_policy": src_manifest.get("missing_policy"),
-        "source_manifest": "raw-financial/raw_financial_manifest.json",
-        "data_dictionary": "raw-financial/data_dictionary.md",
-        "data_dictionary_json": "raw-financial/data_dictionary.json",
-        "files": files,
-        "file_count": len(files),
-        "total_bytes": sum(x["bytes"] for x in files),
-        "sha256_policy": "files[].sha256 为各自文件内容 SHA256；index.json 记录本 manifest 的 SHA256。",
-        "sensitive_policy": "仅同步公开市场与原始财务数据，不包含账号、密钥、Token 或个人持仓。",
-    }
-    (dst / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    validate_manifest_files(dst, manifest)
-    # 所有文件校验通过后才更新最新索引
-    index = {
-        "schema_version": "raw-financial-v1",
-        "status": "valid",
-        "data_date": data_date,
-        "as_of_latest_report": src_manifest.get("as_of_latest_report"),
-        "annual_years": src_manifest.get("annual_years"),
-        "manifest_path": "raw-financial/manifest.json",
-        "manifest_sha256": file_sha256(dst / "manifest.json"),
-        "dictionary_path": "raw-financial/data_dictionary.md",
-        "dictionary_sha256": file_sha256(dst / "data_dictionary.md") if (dst / "data_dictionary.md").exists() else None,
-        "file_count": len(files),
-        "total_bytes": manifest["total_bytes"],
-        "updated_at": manifest["generated_at"],
-    }
-    (dst / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"原始财务层已校验并写索引：{len(files)} 个文件，{manifest['total_bytes']/1024/1024:.1f} MB，data_date={data_date}")
-    return manifest
+        files = []
+        for p in sorted(tmp.rglob("*")):
+            if not p.is_file():
+                continue
+            rel = p.relative_to(tmp).as_posix()
+            if rel in ("manifest.json", "index.json"):
+                continue
+            files.append({"path": rel, "bytes": p.stat().st_size, "sha256": file_sha256(p)})
+        # generated_at 取源 manifest 的生成时间，保证同日同内容重跑幂等、版本可复现
+        generated_at = src_manifest.get("generated_at") or datetime.now(CST).strftime("%Y-%m-%d %H:%M:%S")
+        manifest = {
+            "schema_version": "raw-financial-v1",
+            "generated_at": generated_at,
+            "data_date": data_date,
+            "as_of_latest_report": src_manifest.get("as_of_latest_report"),
+            "annual_years": src_manifest.get("annual_years"),
+            "a_share_roster": src_manifest.get("a_share_roster"),
+            "unit": src_manifest.get("unit"),
+            "coverage_codes": src_manifest.get("coverage_codes"),
+            "known_gaps": src_manifest.get("known_gaps"),
+            "missing_policy": src_manifest.get("missing_policy"),
+            "source_manifest": "raw-financial/raw_financial_manifest.json",
+            "data_dictionary": "raw-financial/data_dictionary.md",
+            "data_dictionary_json": "raw-financial/data_dictionary.json",
+            "files": files,
+            "file_count": len(files),
+            "total_bytes": sum(x["bytes"] for x in files),
+            "sha256_policy": "files[].sha256 为各自文件内容 SHA256；manifest_sha256 与 version_id 见 index.json 与每日归档 manifest.json。",
+            "sensitive_policy": "仅同步公开市场与原始财务数据，不包含账号、密钥、Token 或个人持仓。",
+        }
+        (tmp / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        validate_manifest_files(tmp, manifest)
+        manifest_sha = file_sha256(tmp / "manifest.json")
+        version_id = f"raw-financial-v1:{manifest_sha}"
+        # 所有文件校验通过后才写最新索引
+        index = {
+            "schema_version": "raw-financial-v1",
+            "status": "valid",
+            "version_id": version_id,
+            "data_date": data_date,
+            "as_of_latest_report": src_manifest.get("as_of_latest_report"),
+            "annual_years": src_manifest.get("annual_years"),
+            "manifest_path": "raw-financial/manifest.json",
+            "manifest_sha256": manifest_sha,
+            "dictionary_path": "raw-financial/data_dictionary.md",
+            "dictionary_sha256": file_sha256(tmp / "data_dictionary.md") if (tmp / "data_dictionary.md").exists() else None,
+            "file_count": len(files),
+            "total_bytes": manifest["total_bytes"],
+            "updated_at": manifest["generated_at"],
+        }
+        (tmp / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        # 原子替换：先备份旧目录，再替换；新目录验证通过后删除备份
+        if dst.exists():
+            dst.rename(bak)
+        tmp.rename(dst)
+        if bak.exists():
+            shutil.rmtree(bak)
+        print(f"原始财务层已校验并写索引：{len(files)} 个文件，{manifest['total_bytes']/1024/1024:.1f} MB，"
+              f"data_date={data_date}，version_id={version_id[:32]}...")
+        return manifest
+    except Exception:
+        if tmp.exists():
+            shutil.rmtree(tmp, ignore_errors=True)
+        if not dst.exists() and bak.exists():
+            bak.rename(dst)
+        raise
 
 
 def main():
@@ -268,6 +297,11 @@ def main():
         "raw_financial/raw_financial_manifest.json",
         "raw_financial/data_dictionary.md",
         "raw_financial/data_dictionary.json",
+        # V3.5.1 新增：纯 A 漏斗、补采队列、独立估值测试结果
+        "a_share_funnel.json", "a_share_funnel.md",
+        "a_share_roster.csv", "a_share_exclusions.csv",
+        "backfill_queue.json", "backfill_queue.csv", "backfill_queue.md",
+        "independent_test_result.json",
     ]
     for rel in extras:
         if (data_dir / rel).exists():
@@ -275,6 +309,59 @@ def main():
 
     dq = load_json(data_dir / "data_quality.json") if (data_dir / "data_quality.json").exists() else {}
     rfm = load_json(raw_dir / "raw_financial_manifest.json") if (raw_dir / "raw_financial_manifest.json").exists() else {}
+
+    # 1) 先同步原始财务层（临时目录完整校验后原子替换；失败保留上一有效版本并在每日 manifest 标记 stale）
+    raw_manifest = None
+    raw_sync_error = None
+    if not args.skip_raw:
+        try:
+            raw_manifest = sync_raw_financial(raw_dir, repo, date)
+        except Exception as e:
+            raw_sync_error = str(e)
+            print(f"警告：原始财务层同步失败，保留上一有效版本并标记过期：{raw_sync_error}", file=sys.stderr)
+
+    raw_version = {
+        "path": "raw-financial/",
+        "index": "raw-financial/index.json",
+        "data_date": rfm.get("generated_at"),
+        "as_of_latest_report": rfm.get("as_of_latest_report"),
+        "version": rfm.get("version"),
+        "version_id": None,
+        "manifest_sha256": None,
+        "git_commit": None,
+        "status": "unavailable",
+    }
+    raw_manifest_path = repo / "raw-financial" / "manifest.json"
+    raw_index_path = repo / "raw-financial" / "index.json"
+    if raw_manifest_path.exists() and raw_index_path.exists():
+        raw_idx = load_json(raw_index_path)
+        raw_manifest_sha = file_sha256(raw_manifest_path)
+        # 若 raw-financial 有变化，先单独提交为不可变快照；每日 manifest 记录其 commit SHA
+        if not args.skip_raw and raw_sync_error is None:
+            run(["git", "add", "raw-financial"], cwd=repo)
+            rdiff = run(["git", "diff", "--cached", "--quiet", "--", "raw-financial"], cwd=repo, check=False)
+            if rdiff.returncode != 0:
+                run(["git", "commit", "-m", f"raw-financial: immutable snapshot {date}"], cwd=repo)
+        raw_commit = run(["git", "log", "-1", "--format=%H", "--", "raw-financial/manifest.json"],
+                         cwd=repo, check=False).stdout.strip()
+        raw_manifest_data = raw_manifest or load_json(raw_manifest_path)
+        status = "valid"
+        if raw_sync_error:
+            status = "stale"
+        elif raw_idx.get("manifest_sha256") not in (None, raw_manifest_sha):
+            status = "stale"
+        raw_version.update({
+            "data_date": raw_manifest_data.get("data_date") or raw_idx.get("data_date"),
+            "as_of_latest_report": raw_idx.get("as_of_latest_report") or raw_manifest_data.get("as_of_latest_report"),
+            "version": raw_idx.get("schema_version") or raw_manifest_data.get("schema_version") or rfm.get("version"),
+            "version_id": raw_idx.get("version_id") or f"raw-financial-v1:{raw_manifest_sha}",
+            "manifest_sha256": raw_manifest_sha,
+            "git_commit": raw_commit or None,
+            "status": status,
+        })
+        if raw_sync_error:
+            raw_version["stale_reason"] = raw_sync_error[:300]
+
     manifest = {
         "scan_date": date,
         "market_as_of": quotes_meta.get("as_of"),
@@ -288,24 +375,14 @@ def main():
         "data_quality": {
             "coverage": dq.get("coverage"),
             "roster": dq.get("roster"),
+            "a_share_funnel": dq.get("a_share_funnel") or {},
         },
-        "raw_financial": {
-            "path": "raw-financial/",
-            "index": "raw-financial/index.json",
-            "data_date": rfm.get("generated_at"),
-            "as_of_latest_report": rfm.get("as_of_latest_report"),
-            "version": rfm.get("version"),
-        },
+        "raw_financial": raw_version,
         "files": copied,
         "archive_compat": "保留原 daily-monitor/YYYY-MM-DD/ 路径与核心文件名；新增文件为向后兼容扩展。",
     }
     (target / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     validate_manifest_files(target, manifest)
-
-    # 原始财务层（独立目录，校验后才写 index.json）
-    raw_manifest = None
-    if not args.skip_raw:
-        raw_manifest = sync_raw_financial(raw_dir, repo, date)
 
     # 更新日期索引（在所有必要归档文件与 raw-financial 校验通过之后）
     idx_path = repo / "daily-monitor" / "index.json"
@@ -323,29 +400,33 @@ def main():
         "deep_researched": manifest["deep_researched"],
         "rule_version": manifest["rule_version"],
         "path": f"daily-monitor/{date}/",
-        "raw_financial_path": ("raw-financial/" if raw_manifest else None),
-        "raw_financial_data_date": (raw_manifest.get("data_date") if raw_manifest else None),
+        "raw_financial_path": ("raw-financial/" if raw_version.get("status") in ("valid", "stale") else None),
+        "raw_financial_data_date": raw_version.get("data_date"),
+        "raw_financial_version_id": raw_version.get("version_id"),
+        "raw_financial_git_commit": raw_version.get("git_commit"),
+        "raw_financial_status": raw_version.get("status"),
     })
     entries.sort(key=lambda e: e.get("scan_date", ""), reverse=True)
     idx_path.write_text(json.dumps({"days": entries}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    # 只提交归档目录、索引和 raw-financial，不碰仓库内其他文件
+    # 只提交归档目录与索引；raw-financial 已在上面单独提交（如无变化则无待提交内容）
     add_paths = [f"daily-monitor/{date}", "daily-monitor/index.json"]
-    if raw_manifest:
-        add_paths.append("raw-financial")
     run(["git", "add"] + add_paths, cwd=repo)
     staged = run(["git", "diff", "--cached", "--quiet"], cwd=repo, check=False)
     if staged.returncode == 0:
-        print(f"无变化：daily-monitor/{date} 与 raw-financial 已是最新")
+        ahead = run(["git", "rev-list", "--count", "origin/main..HEAD"], cwd=repo, check=False).stdout.strip()
+        if ahead and ahead != "0" and not args.no_push:
+            run(["git", "push", "-u", "origin", "main"], cwd=repo, timeout=300)
+        print(f"无变化：daily-monitor/{date} 已是最新" + (f"（raw-financial {raw_version.get('version_id')}）" if raw_version.get("version_id") else ""))
         return
-    run(["git", "commit", "-m", f"daily-monitor: {date}" + (" + raw-financial v1" if raw_manifest else "")], cwd=repo)
+    run(["git", "commit", "-m", f"daily-monitor: {date}（V3.5.1）"], cwd=repo)
     commit = run(["git", "rev-parse", "--short", "HEAD"], cwd=repo).stdout.strip()
     if args.no_push:
         print(f"已提交 {commit}（未推送，--no-push）")
     else:
         run(["git", "push", "-u", "origin", "main"], cwd=repo, timeout=300)
         print(f"已提交并推送 {commit}: daily-monitor/{date}（{len(copied)} 个文件）"
-              + (f" + raw-financial（{raw_manifest['file_count']} 个文件）" if raw_manifest else ""))
+              + (f"；raw-financial commit {str(raw_version.get('git_commit'))[:12]} version_id={raw_version.get('version_id')}" if raw_version.get("git_commit") else ""))
 
 
 if __name__ == "__main__":
