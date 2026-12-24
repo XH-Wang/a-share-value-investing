@@ -8,7 +8,10 @@
       "rule_version": "V3.4-FCFE",
       "path": "daily-monitor/2026-12-25/",
       "raw_financial_path": "raw-financial/",
-      "raw_financial_data_date": "2026-12-25"
+      "raw_financial_data_date": "2026-12-25",
+      "raw_financial_version_id": "raw-financial-v1:15597136d3efb9bfe02fef4074ace754e69a1d3a25605c1bb2d1aeff63da1ade",
+      "raw_financial_git_commit": "62ff377e4ef8930ca9c304a6ccbedccabaf0e00d",
+      "raw_financial_status": "valid"
     },
     {
       "scan_date": "2026-12-24",

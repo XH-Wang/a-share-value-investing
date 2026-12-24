@@ -35,7 +35,213 @@
   "valuation_coverage_pct": 59.2,
   "deep_researched": 295,
   "deep_coverage_pct": 5.12,
-  "note": "行情覆盖率分母为 A 股名册 5,582；财务覆盖率分母为 A 股名册；扫描/估值/深度覆盖率分母为扫描范围 5,757（全A 5,825 − 不看级别 68）。"
+  "note": "行情覆盖率分母为 A 股名册 5,582；原有扫描/估值/深度覆盖率分母为旧混合口径扫描范围 5,757（全A 5,825 − 不看级别 68，其中含 3 家非 A 隔离）；纯 A 股漏斗见 a_share_funnel（分母 5,514），两者并存。"
+ },
+ "a_share_funnel": {
+  "generated_at": "2026-12-25 01:21:18",
+  "market_as_of": "2026-12-24",
+  "version": "V3.5.1-pure-a-funnel",
+  "scope_definition": {
+   "included": "上交所、深交所、北交所 A 股（securities_master.is_a_share=1）",
+   "excluded": "B股、新三板、老三板/退市；A 股中不看级别中药、行情缺失、未进入初筛者单独列示，不混入分母"
+  },
+  "metrics": {
+   "a_share_roster": {
+    "key": "a_share_roster",
+    "label": "严格沪深北 A 股名册",
+    "numerator": 5582,
+    "denominator": 5825,
+    "denominator_label": "全部代码清单",
+    "coverage_pct": 95.83,
+    "note": "从 5,825 个代码中剔除非 A 证券 243 个后为 5,582；本阶段以名册自身为分母时覆盖率 100%"
+   },
+   "scan_scope": {
+    "key": "scan_scope",
+    "label": "纯 A 股可扫描范围",
+    "numerator": 5514,
+    "denominator": 5582,
+    "denominator_label": "严格 A 股名册",
+    "coverage_pct": 98.78,
+    "note": "再剔除不看级别中药 68 只"
+   },
+   "quotes_roster": {
+    "key": "quotes_roster",
+    "label": "行情覆盖（A 股名册）",
+    "numerator": 5582,
+    "denominator": 5582,
+    "denominator_label": "严格 A 股名册",
+    "coverage_pct": 100.0,
+    "note": ""
+   },
+   "quotes_scope": {
+    "key": "quotes_scope",
+    "label": "行情覆盖（可扫描范围）",
+    "numerator": 5514,
+    "denominator": 5514,
+    "denominator_label": "可扫描 A 股范围",
+    "coverage_pct": 100.0,
+    "note": ""
+   },
+   "screened": {
+    "key": "screened",
+    "label": "量化初筛覆盖",
+    "numerator": 5514,
+    "denominator": 5514,
+    "denominator_label": "可扫描 A 股范围",
+    "coverage_pct": 100.0,
+    "note": ""
+   },
+   "potential": {
+    "key": "potential",
+    "label": "潜在优质",
+    "numerator": 689,
+    "denominator": 5514,
+    "denominator_label": "已初筛 A 股",
+    "coverage_pct": 12.5,
+    "note": ""
+   },
+   "observe": {
+    "key": "observe",
+    "label": "初筛观察",
+    "numerator": 3371,
+    "denominator": 5514,
+    "denominator_label": "已初筛 A 股",
+    "coverage_pct": 61.14,
+    "note": ""
+   },
+   "misfire": {
+    "key": "misfire",
+    "label": "误杀复查",
+    "numerator": 1260,
+    "denominator": 5514,
+    "denominator_label": "已初筛 A 股",
+    "coverage_pct": 22.85,
+    "note": ""
+   },
+   "isolated": {
+    "key": "isolated",
+    "label": "隔离",
+    "numerator": 194,
+    "denominator": 5514,
+    "denominator_label": "已初筛 A 股",
+    "coverage_pct": 3.52,
+    "note": ""
+   },
+   "valued": {
+    "key": "valued",
+    "label": "估值覆盖",
+    "numerator": 3408,
+    "denominator": 5514,
+    "denominator_label": "可扫描 A 股范围",
+    "coverage_pct": 61.81,
+    "note": ""
+   },
+   "deep_researched": {
+    "key": "deep_researched",
+    "label": "深度研究覆盖",
+    "numerator": 295,
+    "denominator": 5514,
+    "denominator_label": "可扫描 A 股范围",
+    "coverage_pct": 5.35,
+    "note": ""
+   }
+  },
+  "stages": [
+   {
+    "key": "total_codes",
+    "label": "全部代码清单",
+    "numerator": 5825,
+    "denominator": 5825,
+    "coverage_pct": 100.0
+   },
+   {
+    "key": "a_share_roster",
+    "label": "严格沪深北 A 股名册",
+    "numerator": 5582,
+    "denominator": 5582,
+    "coverage_pct": 100.0,
+    "excluded_from_previous": 243
+   },
+   {
+    "key": "scan_scope",
+    "label": "纯 A 股可扫描范围",
+    "numerator": 5514,
+    "denominator": 5582,
+    "coverage_pct": 98.78,
+    "excluded_from_previous": 68
+   },
+   {
+    "key": "quotes_scope",
+    "label": "可扫描范围行情覆盖",
+    "numerator": 5514,
+    "denominator": 5514,
+    "coverage_pct": 100.0,
+    "excluded_from_previous": 0
+   },
+   {
+    "key": "screened",
+    "label": "量化初筛",
+    "numerator": 5514,
+    "denominator": 5514,
+    "coverage_pct": 100.0,
+    "excluded_from_previous": 0,
+    "stage_breakdown": {
+     "初筛观察": 3371,
+     "潜在优质": 689,
+     "隔离": 194,
+     "误杀复查": 1260
+    }
+   },
+   {
+    "key": "valued",
+    "label": "估值计算",
+    "numerator": 3408,
+    "denominator": 5514,
+    "coverage_pct": 61.81,
+    "excluded_from_previous": 2106,
+    "note": "其余为估值输入不足、未通过质量门/健康度暂停或未满足估值条件，不等同于企业不合格"
+   },
+   {
+    "key": "deep_researched",
+    "label": "深度研究",
+    "numerator": 295,
+    "denominator": 5514,
+    "coverage_pct": 5.35,
+    "excluded_from_previous": 5219
+   }
+  ],
+  "exclusions": [
+   {
+    "scope": "总代码清单→A股名册",
+    "reason": "非A股证券：新三板",
+    "count": 154
+   },
+   {
+    "scope": "总代码清单→A股名册",
+    "reason": "非A股证券：B股",
+    "count": 76
+   },
+   {
+    "scope": "总代码清单→A股名册",
+    "reason": "非A股证券：老三板/退市",
+    "count": 13
+   },
+   {
+    "scope": "A股名册→可扫描范围",
+    "reason": "不看级别：行业排除：中药（中成药/中药饮片/中药材/中药注射剂）",
+    "count": 68
+   }
+  ],
+  "legacy_mixed_scope": {
+   "note": "保留原有统计口径，不替换 data/funnel.json；仅作历史可比",
+   "universe_all": 5825,
+   "not_scanned": 68,
+   "scan_scope": 5757,
+   "screened": 5517,
+   "valued": 3408,
+   "deep_researched": 295,
+   "has_quote_legacy": 5514
+  }
  },
  "financial_periods": {
   "2016": {
@@ -193,6 +399,379 @@
     "code": "688084",
     "field": "TOTAL_LIABILITIES",
     "value": 141208945.19,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   }
+  ],
+  "abnormal_values": [
+   {
+    "period": "2016",
+    "code": "688012",
+    "field": "TOTAL_LIABILITIES",
+    "value": 1949371002.79,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2016",
+    "code": "689009",
+    "field": "TOTAL_LIABILITIES",
+    "value": 2003067707.88,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2017",
+    "code": "688553",
+    "field": "TOTAL_LIABILITIES",
+    "value": 421936911.71,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2017",
+    "code": "689009",
+    "field": "TOTAL_LIABILITIES",
+    "value": 3217916243.75,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2017",
+    "code": "920575",
+    "field": "TOTAL_LIABILITIES",
+    "value": 34373221.69,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2018",
+    "code": "000953",
+    "field": "TOTAL_LIABILITIES",
+    "value": 636985564.83,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2018",
+    "code": "000995",
+    "field": "TOTAL_LIABILITIES",
+    "value": 465684344.2,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2018",
+    "code": "002188",
+    "field": "TOTAL_LIABILITIES",
+    "value": 807874418.33,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2018",
+    "code": "600610",
+    "field": "TOTAL_LIABILITIES",
+    "value": 499078369.82,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2018",
+    "code": "688084",
+    "field": "TOTAL_LIABILITIES",
+    "value": 141208945.19,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2018",
+    "code": "688114",
+    "field": "TOTAL_LIABILITIES",
+    "value": 5435968599.24,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2018",
+    "code": "688197",
+    "field": "TOTAL_LIABILITIES",
+    "value": 87124489.51,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2018",
+    "code": "688331",
+    "field": "TOTAL_LIABILITIES",
+    "value": 1029270269.62,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2018",
+    "code": "688382",
+    "field": "TOTAL_LIABILITIES",
+    "value": 48979087.2,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2018",
+    "code": "689009",
+    "field": "TOTAL_LIABILITIES",
+    "value": 6931633038.57,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2018",
+    "code": "920575",
+    "field": "TOTAL_LIABILITIES",
+    "value": 71509808.95,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2019",
+    "code": "000509",
+    "field": "TOTAL_LIABILITIES",
+    "value": 253877654.94,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2019",
+    "code": "000670",
+    "field": "TOTAL_LIABILITIES",
+    "value": 89880590.69,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2019",
+    "code": "000792",
+    "field": "TOTAL_LIABILITIES",
+    "value": 51600165741.21,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2019",
+    "code": "000820",
+    "field": "TOTAL_LIABILITIES",
+    "value": 2083356388.48,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2019",
+    "code": "002210",
+    "field": "TOTAL_LIABILITIES",
+    "value": 12875029679.2,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2019",
+    "code": "002356",
+    "field": "TOTAL_LIABILITIES",
+    "value": 4750732712.62,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2019",
+    "code": "002501",
+    "field": "TOTAL_LIABILITIES",
+    "value": 8361592818.23,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2019",
+    "code": "688302",
+    "field": "TOTAL_LIABILITIES",
+    "value": 80500282.0,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2019",
+    "code": "688373",
+    "field": "TOTAL_LIABILITIES",
+    "value": 119488466.16,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2019",
+    "code": "688428",
+    "field": "TOTAL_LIABILITIES",
+    "value": 5589788078.35,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2019",
+    "code": "688443",
+    "field": "TOTAL_LIABILITIES",
+    "value": 729740550.83,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2019",
+    "code": "920575",
+    "field": "TOTAL_LIABILITIES",
+    "value": 72136105.86,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2020",
+    "code": "000523",
+    "field": "TOTAL_LIABILITIES",
+    "value": 6651150173.83,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2020",
+    "code": "000820",
+    "field": "TOTAL_LIABILITIES",
+    "value": 2393555551.85,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2020",
+    "code": "002175",
+    "field": "TOTAL_LIABILITIES",
+    "value": 1519381536.34,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2020",
+    "code": "002188",
+    "field": "TOTAL_LIABILITIES",
+    "value": 257262836.04,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2020",
+    "code": "002356",
+    "field": "TOTAL_LIABILITIES",
+    "value": 4122921477.24,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2020",
+    "code": "600734",
+    "field": "TOTAL_LIABILITIES",
+    "value": 3273557580.09,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2020",
+    "code": "688443",
+    "field": "TOTAL_LIABILITIES",
+    "value": 873224795.63,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2020",
+    "code": "920319",
+    "field": "TOTAL_LIABILITIES",
+    "value": 1752400774.06,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2022",
+    "code": "002086",
+    "field": "TOTAL_LIABILITIES",
+    "value": 3156257598.87,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2022",
+    "code": "002721",
+    "field": "TOTAL_LIABILITIES",
+    "value": 8216276484.5,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2022",
+    "code": "600136",
+    "field": "TOTAL_LIABILITIES",
+    "value": 8807509947.0,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2022",
+    "code": "600589",
+    "field": "TOTAL_LIABILITIES",
+    "value": 1780140624.57,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2023",
+    "code": "002217",
+    "field": "TOTAL_LIABILITIES",
+    "value": 14809661827.63,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2023",
+    "code": "300209",
+    "field": "TOTAL_LIABILITIES",
+    "value": 760933180.03,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2024",
+    "code": "002713",
+    "field": "TOTAL_LIABILITIES",
+    "value": 2657873530.12,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2024",
+    "code": "300125",
+    "field": "TOTAL_LIABILITIES",
+    "value": 1539819083.4,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2025",
+    "code": "000056",
+    "field": "TOTAL_LIABILITIES",
+    "value": 4148742067.11,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2025",
+    "code": "300044",
+    "field": "TOTAL_LIABILITIES",
+    "value": 2103458165.13,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2025",
+    "code": "300716",
+    "field": "TOTAL_LIABILITIES",
+    "value": 1014923063.89,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "2025",
+    "code": "600476",
+    "field": "TOTAL_LIABILITIES",
+    "value": 884477180.2,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "latest",
+    "code": "000056",
+    "field": "TOTAL_LIABILITIES",
+    "value": 4382685323.65,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "latest",
+    "code": "002634",
+    "field": "TOTAL_LIABILITIES",
+    "value": 1196371692.91,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "latest",
+    "code": "300044",
+    "field": "TOTAL_LIABILITIES",
+    "value": 2124366997.11,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "latest",
+    "code": "300716",
+    "field": "TOTAL_LIABILITIES",
+    "value": 1270692260.4,
+    "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+   },
+   {
+    "period": "latest",
+    "code": "600476",
+    "field": "TOTAL_LIABILITIES",
+    "value": 886916710.97,
     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
    }
   ],

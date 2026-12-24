@@ -1,6 +1,6 @@
 {
- "version": "V3.5",
- "increment_version": "V3.5-数据与研究档案增量",
+ "version": "V3.5.1",
+ "increment_version": "V3.5.1-定向修正（测试门禁/纯A漏斗/版本留痕/补采队列）",
  "rule_version": "巴芒价值研究 V3.4-FCFE（含近期经营恶化否决）",
  "health_rule_version": "V3.4-经营健康度",
  "freshness": {
@@ -49,7 +49,213 @@
    "valuation_coverage_pct": 59.2,
    "deep_researched": 295,
    "deep_coverage_pct": 5.12,
-   "note": "行情覆盖率分母为 A 股名册 5,582；财务覆盖率分母为 A 股名册；扫描/估值/深度覆盖率分母为扫描范围 5,757（全A 5,825 − 不看级别 68）。"
+   "note": "行情覆盖率分母为 A 股名册 5,582；原有扫描/估值/深度覆盖率分母为旧混合口径扫描范围 5,757（全A 5,825 − 不看级别 68，其中含 3 家非 A 隔离）；纯 A 股漏斗见 a_share_funnel（分母 5,514），两者并存。"
+  },
+  "a_share_funnel": {
+   "generated_at": "2026-12-25 01:21:18",
+   "market_as_of": "2026-12-24",
+   "version": "V3.5.1-pure-a-funnel",
+   "scope_definition": {
+    "included": "上交所、深交所、北交所 A 股（securities_master.is_a_share=1）",
+    "excluded": "B股、新三板、老三板/退市；A 股中不看级别中药、行情缺失、未进入初筛者单独列示，不混入分母"
+   },
+   "metrics": {
+    "a_share_roster": {
+     "key": "a_share_roster",
+     "label": "严格沪深北 A 股名册",
+     "numerator": 5582,
+     "denominator": 5825,
+     "denominator_label": "全部代码清单",
+     "coverage_pct": 95.83,
+     "note": "从 5,825 个代码中剔除非 A 证券 243 个后为 5,582；本阶段以名册自身为分母时覆盖率 100%"
+    },
+    "scan_scope": {
+     "key": "scan_scope",
+     "label": "纯 A 股可扫描范围",
+     "numerator": 5514,
+     "denominator": 5582,
+     "denominator_label": "严格 A 股名册",
+     "coverage_pct": 98.78,
+     "note": "再剔除不看级别中药 68 只"
+    },
+    "quotes_roster": {
+     "key": "quotes_roster",
+     "label": "行情覆盖（A 股名册）",
+     "numerator": 5582,
+     "denominator": 5582,
+     "denominator_label": "严格 A 股名册",
+     "coverage_pct": 100.0,
+     "note": ""
+    },
+    "quotes_scope": {
+     "key": "quotes_scope",
+     "label": "行情覆盖（可扫描范围）",
+     "numerator": 5514,
+     "denominator": 5514,
+     "denominator_label": "可扫描 A 股范围",
+     "coverage_pct": 100.0,
+     "note": ""
+    },
+    "screened": {
+     "key": "screened",
+     "label": "量化初筛覆盖",
+     "numerator": 5514,
+     "denominator": 5514,
+     "denominator_label": "可扫描 A 股范围",
+     "coverage_pct": 100.0,
+     "note": ""
+    },
+    "potential": {
+     "key": "potential",
+     "label": "潜在优质",
+     "numerator": 689,
+     "denominator": 5514,
+     "denominator_label": "已初筛 A 股",
+     "coverage_pct": 12.5,
+     "note": ""
+    },
+    "observe": {
+     "key": "observe",
+     "label": "初筛观察",
+     "numerator": 3371,
+     "denominator": 5514,
+     "denominator_label": "已初筛 A 股",
+     "coverage_pct": 61.14,
+     "note": ""
+    },
+    "misfire": {
+     "key": "misfire",
+     "label": "误杀复查",
+     "numerator": 1260,
+     "denominator": 5514,
+     "denominator_label": "已初筛 A 股",
+     "coverage_pct": 22.85,
+     "note": ""
+    },
+    "isolated": {
+     "key": "isolated",
+     "label": "隔离",
+     "numerator": 194,
+     "denominator": 5514,
+     "denominator_label": "已初筛 A 股",
+     "coverage_pct": 3.52,
+     "note": ""
+    },
+    "valued": {
+     "key": "valued",
+     "label": "估值覆盖",
+     "numerator": 3408,
+     "denominator": 5514,
+     "denominator_label": "可扫描 A 股范围",
+     "coverage_pct": 61.81,
+     "note": ""
+    },
+    "deep_researched": {
+     "key": "deep_researched",
+     "label": "深度研究覆盖",
+     "numerator": 295,
+     "denominator": 5514,
+     "denominator_label": "可扫描 A 股范围",
+     "coverage_pct": 5.35,
+     "note": ""
+    }
+   },
+   "stages": [
+    {
+     "key": "total_codes",
+     "label": "全部代码清单",
+     "numerator": 5825,
+     "denominator": 5825,
+     "coverage_pct": 100.0
+    },
+    {
+     "key": "a_share_roster",
+     "label": "严格沪深北 A 股名册",
+     "numerator": 5582,
+     "denominator": 5582,
+     "coverage_pct": 100.0,
+     "excluded_from_previous": 243
+    },
+    {
+     "key": "scan_scope",
+     "label": "纯 A 股可扫描范围",
+     "numerator": 5514,
+     "denominator": 5582,
+     "coverage_pct": 98.78,
+     "excluded_from_previous": 68
+    },
+    {
+     "key": "quotes_scope",
+     "label": "可扫描范围行情覆盖",
+     "numerator": 5514,
+     "denominator": 5514,
+     "coverage_pct": 100.0,
+     "excluded_from_previous": 0
+    },
+    {
+     "key": "screened",
+     "label": "量化初筛",
+     "numerator": 5514,
+     "denominator": 5514,
+     "coverage_pct": 100.0,
+     "excluded_from_previous": 0,
+     "stage_breakdown": {
+      "初筛观察": 3371,
+      "潜在优质": 689,
+      "隔离": 194,
+      "误杀复查": 1260
+     }
+    },
+    {
+     "key": "valued",
+     "label": "估值计算",
+     "numerator": 3408,
+     "denominator": 5514,
+     "coverage_pct": 61.81,
+     "excluded_from_previous": 2106,
+     "note": "其余为估值输入不足、未通过质量门/健康度暂停或未满足估值条件，不等同于企业不合格"
+    },
+    {
+     "key": "deep_researched",
+     "label": "深度研究",
+     "numerator": 295,
+     "denominator": 5514,
+     "coverage_pct": 5.35,
+     "excluded_from_previous": 5219
+    }
+   ],
+   "exclusions": [
+    {
+     "scope": "总代码清单→A股名册",
+     "reason": "非A股证券：新三板",
+     "count": 154
+    },
+    {
+     "scope": "总代码清单→A股名册",
+     "reason": "非A股证券：B股",
+     "count": 76
+    },
+    {
+     "scope": "总代码清单→A股名册",
+     "reason": "非A股证券：老三板/退市",
+     "count": 13
+    },
+    {
+     "scope": "A股名册→可扫描范围",
+     "reason": "不看级别：行业排除：中药（中成药/中药饮片/中药材/中药注射剂）",
+     "count": 68
+    }
+   ],
+   "legacy_mixed_scope": {
+    "note": "保留原有统计口径，不替换 data/funnel.json；仅作历史可比",
+    "universe_all": 5825,
+    "not_scanned": 68,
+    "scan_scope": 5757,
+    "screened": 5517,
+    "valued": 3408,
+    "deep_researched": 295,
+    "has_quote_legacy": 5514
+   }
   },
   "financial_periods": {
    "2016": {
@@ -210,6 +416,379 @@
      "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
     }
    ],
+   "abnormal_values": [
+    {
+     "period": "2016",
+     "code": "688012",
+     "field": "TOTAL_LIABILITIES",
+     "value": 1949371002.79,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2016",
+     "code": "689009",
+     "field": "TOTAL_LIABILITIES",
+     "value": 2003067707.88,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2017",
+     "code": "688553",
+     "field": "TOTAL_LIABILITIES",
+     "value": 421936911.71,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2017",
+     "code": "689009",
+     "field": "TOTAL_LIABILITIES",
+     "value": 3217916243.75,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2017",
+     "code": "920575",
+     "field": "TOTAL_LIABILITIES",
+     "value": 34373221.69,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2018",
+     "code": "000953",
+     "field": "TOTAL_LIABILITIES",
+     "value": 636985564.83,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2018",
+     "code": "000995",
+     "field": "TOTAL_LIABILITIES",
+     "value": 465684344.2,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2018",
+     "code": "002188",
+     "field": "TOTAL_LIABILITIES",
+     "value": 807874418.33,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2018",
+     "code": "600610",
+     "field": "TOTAL_LIABILITIES",
+     "value": 499078369.82,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2018",
+     "code": "688084",
+     "field": "TOTAL_LIABILITIES",
+     "value": 141208945.19,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2018",
+     "code": "688114",
+     "field": "TOTAL_LIABILITIES",
+     "value": 5435968599.24,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2018",
+     "code": "688197",
+     "field": "TOTAL_LIABILITIES",
+     "value": 87124489.51,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2018",
+     "code": "688331",
+     "field": "TOTAL_LIABILITIES",
+     "value": 1029270269.62,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2018",
+     "code": "688382",
+     "field": "TOTAL_LIABILITIES",
+     "value": 48979087.2,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2018",
+     "code": "689009",
+     "field": "TOTAL_LIABILITIES",
+     "value": 6931633038.57,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2018",
+     "code": "920575",
+     "field": "TOTAL_LIABILITIES",
+     "value": 71509808.95,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2019",
+     "code": "000509",
+     "field": "TOTAL_LIABILITIES",
+     "value": 253877654.94,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2019",
+     "code": "000670",
+     "field": "TOTAL_LIABILITIES",
+     "value": 89880590.69,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2019",
+     "code": "000792",
+     "field": "TOTAL_LIABILITIES",
+     "value": 51600165741.21,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2019",
+     "code": "000820",
+     "field": "TOTAL_LIABILITIES",
+     "value": 2083356388.48,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2019",
+     "code": "002210",
+     "field": "TOTAL_LIABILITIES",
+     "value": 12875029679.2,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2019",
+     "code": "002356",
+     "field": "TOTAL_LIABILITIES",
+     "value": 4750732712.62,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2019",
+     "code": "002501",
+     "field": "TOTAL_LIABILITIES",
+     "value": 8361592818.23,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2019",
+     "code": "688302",
+     "field": "TOTAL_LIABILITIES",
+     "value": 80500282.0,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2019",
+     "code": "688373",
+     "field": "TOTAL_LIABILITIES",
+     "value": 119488466.16,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2019",
+     "code": "688428",
+     "field": "TOTAL_LIABILITIES",
+     "value": 5589788078.35,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2019",
+     "code": "688443",
+     "field": "TOTAL_LIABILITIES",
+     "value": 729740550.83,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2019",
+     "code": "920575",
+     "field": "TOTAL_LIABILITIES",
+     "value": 72136105.86,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2020",
+     "code": "000523",
+     "field": "TOTAL_LIABILITIES",
+     "value": 6651150173.83,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2020",
+     "code": "000820",
+     "field": "TOTAL_LIABILITIES",
+     "value": 2393555551.85,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2020",
+     "code": "002175",
+     "field": "TOTAL_LIABILITIES",
+     "value": 1519381536.34,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2020",
+     "code": "002188",
+     "field": "TOTAL_LIABILITIES",
+     "value": 257262836.04,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2020",
+     "code": "002356",
+     "field": "TOTAL_LIABILITIES",
+     "value": 4122921477.24,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2020",
+     "code": "600734",
+     "field": "TOTAL_LIABILITIES",
+     "value": 3273557580.09,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2020",
+     "code": "688443",
+     "field": "TOTAL_LIABILITIES",
+     "value": 873224795.63,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2020",
+     "code": "920319",
+     "field": "TOTAL_LIABILITIES",
+     "value": 1752400774.06,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2022",
+     "code": "002086",
+     "field": "TOTAL_LIABILITIES",
+     "value": 3156257598.87,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2022",
+     "code": "002721",
+     "field": "TOTAL_LIABILITIES",
+     "value": 8216276484.5,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2022",
+     "code": "600136",
+     "field": "TOTAL_LIABILITIES",
+     "value": 8807509947.0,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2022",
+     "code": "600589",
+     "field": "TOTAL_LIABILITIES",
+     "value": 1780140624.57,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2023",
+     "code": "002217",
+     "field": "TOTAL_LIABILITIES",
+     "value": 14809661827.63,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2023",
+     "code": "300209",
+     "field": "TOTAL_LIABILITIES",
+     "value": 760933180.03,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2024",
+     "code": "002713",
+     "field": "TOTAL_LIABILITIES",
+     "value": 2657873530.12,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2024",
+     "code": "300125",
+     "field": "TOTAL_LIABILITIES",
+     "value": 1539819083.4,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2025",
+     "code": "000056",
+     "field": "TOTAL_LIABILITIES",
+     "value": 4148742067.11,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2025",
+     "code": "300044",
+     "field": "TOTAL_LIABILITIES",
+     "value": 2103458165.13,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2025",
+     "code": "300716",
+     "field": "TOTAL_LIABILITIES",
+     "value": 1014923063.89,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "2025",
+     "code": "600476",
+     "field": "TOTAL_LIABILITIES",
+     "value": 884477180.2,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "latest",
+     "code": "000056",
+     "field": "TOTAL_LIABILITIES",
+     "value": 4382685323.65,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "latest",
+     "code": "002634",
+     "field": "TOTAL_LIABILITIES",
+     "value": 1196371692.91,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "latest",
+     "code": "300044",
+     "field": "TOTAL_LIABILITIES",
+     "value": 2124366997.11,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "latest",
+     "code": "300716",
+     "field": "TOTAL_LIABILITIES",
+     "value": 1270692260.4,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    },
+    {
+     "period": "latest",
+     "code": "600476",
+     "field": "TOTAL_LIABILITIES",
+     "value": 886916710.97,
+     "note": "负债超过资产 1.5 倍（可能资不抵债，需核验）"
+    }
+   ],
    "missing_policy": "缺失值统一为 null，不以 0、空字符串或模拟值填补；无数据/接口失败在 manifest 与 data_quality 中记录。",
    "known_gaps": [
     "银行/金融专用指标：东方财富 RPT_F10_FINANCE_MAINFINADATA 本次抓取时多次返回“服务器繁忙”，已保留已有 V4 raw bank_metrics.csv（42 家银行，2023-12-31 至 2026-09-30 共 12 期）；2016–2022 银行专项指标待接口恢复后补采。",
@@ -256,6 +835,241 @@
    "按需解析回购注销公告与定期报告 PDF 原文链接。"
   ]
  },
+ "a_share_funnel": {
+  "generated_at": "2026-12-25 01:21:18",
+  "market_as_of": "2026-12-24",
+  "version": "V3.5.1-pure-a-funnel",
+  "scope_definition": {
+   "included": "上交所、深交所、北交所 A 股（securities_master.is_a_share=1）",
+   "excluded": "B股、新三板、老三板/退市；A 股中不看级别中药、行情缺失、未进入初筛者单独列示，不混入分母"
+  },
+  "metrics": {
+   "a_share_roster": {
+    "key": "a_share_roster",
+    "label": "严格沪深北 A 股名册",
+    "numerator": 5582,
+    "denominator": 5825,
+    "denominator_label": "全部代码清单",
+    "coverage_pct": 95.83,
+    "note": "从 5,825 个代码中剔除非 A 证券 243 个后为 5,582；本阶段以名册自身为分母时覆盖率 100%"
+   },
+   "scan_scope": {
+    "key": "scan_scope",
+    "label": "纯 A 股可扫描范围",
+    "numerator": 5514,
+    "denominator": 5582,
+    "denominator_label": "严格 A 股名册",
+    "coverage_pct": 98.78,
+    "note": "再剔除不看级别中药 68 只"
+   },
+   "quotes_roster": {
+    "key": "quotes_roster",
+    "label": "行情覆盖（A 股名册）",
+    "numerator": 5582,
+    "denominator": 5582,
+    "denominator_label": "严格 A 股名册",
+    "coverage_pct": 100.0,
+    "note": ""
+   },
+   "quotes_scope": {
+    "key": "quotes_scope",
+    "label": "行情覆盖（可扫描范围）",
+    "numerator": 5514,
+    "denominator": 5514,
+    "denominator_label": "可扫描 A 股范围",
+    "coverage_pct": 100.0,
+    "note": ""
+   },
+   "screened": {
+    "key": "screened",
+    "label": "量化初筛覆盖",
+    "numerator": 5514,
+    "denominator": 5514,
+    "denominator_label": "可扫描 A 股范围",
+    "coverage_pct": 100.0,
+    "note": ""
+   },
+   "potential": {
+    "key": "potential",
+    "label": "潜在优质",
+    "numerator": 689,
+    "denominator": 5514,
+    "denominator_label": "已初筛 A 股",
+    "coverage_pct": 12.5,
+    "note": ""
+   },
+   "observe": {
+    "key": "observe",
+    "label": "初筛观察",
+    "numerator": 3371,
+    "denominator": 5514,
+    "denominator_label": "已初筛 A 股",
+    "coverage_pct": 61.14,
+    "note": ""
+   },
+   "misfire": {
+    "key": "misfire",
+    "label": "误杀复查",
+    "numerator": 1260,
+    "denominator": 5514,
+    "denominator_label": "已初筛 A 股",
+    "coverage_pct": 22.85,
+    "note": ""
+   },
+   "isolated": {
+    "key": "isolated",
+    "label": "隔离",
+    "numerator": 194,
+    "denominator": 5514,
+    "denominator_label": "已初筛 A 股",
+    "coverage_pct": 3.52,
+    "note": ""
+   },
+   "valued": {
+    "key": "valued",
+    "label": "估值覆盖",
+    "numerator": 3408,
+    "denominator": 5514,
+    "denominator_label": "可扫描 A 股范围",
+    "coverage_pct": 61.81,
+    "note": ""
+   },
+   "deep_researched": {
+    "key": "deep_researched",
+    "label": "深度研究覆盖",
+    "numerator": 295,
+    "denominator": 5514,
+    "denominator_label": "可扫描 A 股范围",
+    "coverage_pct": 5.35,
+    "note": ""
+   }
+  },
+  "stages": [
+   {
+    "key": "total_codes",
+    "label": "全部代码清单",
+    "numerator": 5825,
+    "denominator": 5825,
+    "coverage_pct": 100.0
+   },
+   {
+    "key": "a_share_roster",
+    "label": "严格沪深北 A 股名册",
+    "numerator": 5582,
+    "denominator": 5582,
+    "coverage_pct": 100.0,
+    "excluded_from_previous": 243
+   },
+   {
+    "key": "scan_scope",
+    "label": "纯 A 股可扫描范围",
+    "numerator": 5514,
+    "denominator": 5582,
+    "coverage_pct": 98.78,
+    "excluded_from_previous": 68
+   },
+   {
+    "key": "quotes_scope",
+    "label": "可扫描范围行情覆盖",
+    "numerator": 5514,
+    "denominator": 5514,
+    "coverage_pct": 100.0,
+    "excluded_from_previous": 0
+   },
+   {
+    "key": "screened",
+    "label": "量化初筛",
+    "numerator": 5514,
+    "denominator": 5514,
+    "coverage_pct": 100.0,
+    "excluded_from_previous": 0,
+    "stage_breakdown": {
+     "初筛观察": 3371,
+     "潜在优质": 689,
+     "隔离": 194,
+     "误杀复查": 1260
+    }
+   },
+   {
+    "key": "valued",
+    "label": "估值计算",
+    "numerator": 3408,
+    "denominator": 5514,
+    "coverage_pct": 61.81,
+    "excluded_from_previous": 2106,
+    "note": "其余为估值输入不足、未通过质量门/健康度暂停或未满足估值条件，不等同于企业不合格"
+   },
+   {
+    "key": "deep_researched",
+    "label": "深度研究",
+    "numerator": 295,
+    "denominator": 5514,
+    "coverage_pct": 5.35,
+    "excluded_from_previous": 5219
+   }
+  ],
+  "exclusions": [
+   {
+    "scope": "总代码清单→A股名册",
+    "reason": "非A股证券：新三板",
+    "count": 154
+   },
+   {
+    "scope": "总代码清单→A股名册",
+    "reason": "非A股证券：B股",
+    "count": 76
+   },
+   {
+    "scope": "总代码清单→A股名册",
+    "reason": "非A股证券：老三板/退市",
+    "count": 13
+   },
+   {
+    "scope": "A股名册→可扫描范围",
+    "reason": "不看级别：行业排除：中药（中成药/中药饮片/中药材/中药注射剂）",
+    "count": 68
+   }
+  ],
+  "legacy_mixed_scope": {
+   "note": "保留原有统计口径，不替换 data/funnel.json；仅作历史可比",
+   "universe_all": 5825,
+   "not_scanned": 68,
+   "scan_scope": 5757,
+   "screened": 5517,
+   "valued": 3408,
+   "deep_researched": 295,
+   "has_quote_legacy": 5514
+  }
+ },
+ "backfill_queue_summary": {
+  "total_items": 99,
+  "by_category": {
+   "bank_history_metrics": 42,
+   "abnormal_financial_value": 53,
+   "buyback_cancellation": 1,
+   "equity_incentive_terms": 1,
+   "announcement_original_links": 1,
+   "equity_changes_and_incentives_2016_2019": 1
+  },
+  "by_status": {
+   "pending": 99
+  },
+  "by_priority": {
+   "high": 95,
+   "medium": 3,
+   "low": 1
+  },
+  "pending": 99
+ },
+ "independent_test_summary": {
+  "status": "passed",
+  "all_ok": true,
+  "failed_codes": [],
+  "tolerance_pct": 3.0,
+  "test_version": "V3.5.1-FCFE",
+  "checked_at": "2026-12-25 01:21:04",
+  "gate": "失败代码禁止评级为关注并排除 quant_candidates"
+ },
  "raw_financial_summary": {
   "generated_at": "2026-12-25 00:33:45",
   "annual_years": [
@@ -283,7 +1097,7 @@
   ]
  },
  "valuation_audit_summary": {
-  "generated_at": "2026-12-25 00:37:48",
+  "generated_at": "2026-12-25 01:21:18",
   "model_version": "V3.1-FCFE",
   "special_review_count": 63,
   "market_anomaly_counts": {
@@ -292,6 +1106,15 @@
    "scenario_ratio_gt_2_5": 385,
    "scenario_range_gt_1_2": 0,
    "anomaly_flag": 2649
+  },
+  "independent_test_summary": {
+   "status": "passed",
+   "all_ok": true,
+   "test_version": "V3.5.1-FCFE",
+   "tolerance_pct": 3.0,
+   "failed_codes": [],
+   "checked_at": "2026-12-25 01:21:04",
+   "gate_rule": "关键测试超过容差时脚本以非零退出码失败；失败企业写入 failed_codes，build_db 中禁止继续评级为“关注”并排除出 quant_candidates。"
   },
   "review_policy": [
    "异常高安全边际（>50%）、内在价值为现价 5 倍以上、乐观/保守价值比>2.5、情景区间>基准 120%、已有 anomaly_flags 的企业列入专项复核。",
@@ -743,7 +1566,7 @@
   "date": "2026-12-11",
   "summary": "现金流口径统一为 FCFE（股东盈余按股权要求回报率 10% 折现，不再 EV 折现后扣净债）；所有者盈余改为 正常化净利×现金转化率−增量营运资本，ROE 低于要求回报率时按逐年 FCF 压回；增长率受 历史CAGR 与 净资产CAGR/再投资回报 双重约束；安全边际统一以内在价值为分母，输出五档价格评级与 20/30/40% 价格线；国家队持仓退出全部评分与排序，只作事实标注。"
  },
- "updated_at": "2026-12-25 00:42:21",
+ "updated_at": "2026-12-25 01:22:18",
  "progress": {
   "universe_total": 5757,
   "quoted": 5514,
@@ -92436,7 +93259,7 @@
   }
  },
  "consistency": {
-  "checked_at": "2026-12-25 00:42:21",
+  "checked_at": "2026-12-25 01:22:18",
   "issues": [],
   "ok": true
  },
@@ -93165,18 +93988,17 @@
    "rating_changes": [],
    "todo": [
     "逐家补齐门1 的监管与资金往来证据（当前 108 家为候选/待核验）",
-    "推进量化达标候选（1 只）与潜在优质池的深度研究；603100/002911 两份草稿未入库，待补齐门1 与定性核验",
-    "待东财主要指标接口恢复后补采 2016–2022 银行专项指标；补采 2016–2019 股权变动/激励",
-    "解释并复核 independent_test.py 吉林高速手算偏差 7.9%，不擅改估值模型",
-    "按需解析回购注销公告与定期报告 PDF 链接"
+    "推进量化达标候选与潜在优质池的深度研究",
+    "为有限经营期企业建立真实期限登记（已登记 1 家）"
    ],
    "api_issues": [
     "东方财富 RPT_F10_FINANCE_MAINFINADATA 返回“服务器繁忙”，银行专项指标降级复用 V4 bank_metrics.csv（42 家银行、2023-12-31 至 2026-09-30 共 12 期）；2016–2022 待接口恢复补采。",
-    "独立手算测试 independent_test.py：吉林高速引擎值 3.02 元 vs 手算 2.78 元，偏差 7.9% 超过 3% 提示阈值（脚本退出码仍为 0）；承德露露安全边际复算通过；该偏差列为遗留问题，不据此改动模型或评级。",
+    "V3.5.1 定向修正：独立测试已对齐 V3.1-FCFE 口径并通过（3.0175 vs 3.0187，差 0.04%）；旧 2.78 元差异为 V2.2 测试口径过时，未改引擎参数；失败代码门禁已启用。",
     "独立测试/公告检索沿用上一批次已有结果；本次未重跑 fetch_deduct_profit（沿用 2026-12-25 00:xx 生成的 2021–2026Q3 扣非明细）。",
-    "243 只无行情（B股/新三板/老三板/停牌等），不计入 A 股行情覆盖率。"
+    "243 只无行情（B股/新三板/老三板/停牌等），不计入 A 股行情覆盖率。",
+    "纯A股漏斗：A股名册 5,582 → 可扫描 5,514（剔除非A 243、中药 68）→ 行情/初筛 5,514（100%）→ 估值 3,408（61.81%）→ 深研 295（5.35%）；旧混合口径保留。"
    ],
-   "resource_note": "2026-12-25 执行 V3.5 增量与端到端测试（行情 2026-12-24 收盘）：新增深度研究 0 家，累计 295 家；正式关注 0 家、候选关注 0 家；A 池 0、B 池 99、C 池 68；行业排除 68 只（中药）；初筛 5,517、估值 3,408；新增原始财务层、数据质量、估值审计与结论变更日志。",
+   "resource_note": "每日扫描 2026-12-25：新增深度研究 0 家，累计 295 家；正式关注 0 家、候选关注 0 家；行业排除 68 只（行业排除：中药（中成药/中药饮片/中药材/中药注射剂））",
    "rule_version": "V3.4-FCFE",
    "high_watch_check": {
     "code": "300685",
@@ -93188,26 +94010,64 @@
     "trigger_hit": false,
     "note": "2026-12-24 收盘 18.73 元，V3.5 重算基准 13.587 元，基准安全边际 -37.9%，未触发 12.10 元登记价；无新增公告证据，维持高频关注，不晋升。"
    },
-   "data_layer_version": "V3.5",
-   "market_as_of": "2026-12-24",
-   "test_executed_at": "2026-12-25 00:42:30",
-   "data_status": "正常（测试执行日期 2026-12-25；行情日期 2026-12-24 收盘）",
-   "market_note": "测试执行日期 2026-12-25；行情取最近有效交易日 2026-12-24（周四）收盘（腾讯快照 fetched_at 2026-12-25 00:27:47，quotes_meta.as_of=2026-12-24，5,582 行全部为该交易日），未把 12-24 收盘写成 12-25 收盘。",
-   "national_team_line": "国家队数据无新增披露（报告期 2026-09-30）；深度名单 295 家中 72 家有持仓；国家队仅作研究优先级与事实记录，不参与评级、估值或排序。",
-   "v35_increment": {
-    "raw_financial_files": 60,
-    "raw_financial_size_mb": 49,
-    "raw_financial_years": "2016–2025 年报 + 2026-09-30 最新期",
-    "a_share_roster": 5582,
-    "quoted": 5582,
-    "financial_2025": 5582,
-    "financial_latest": 5582,
-    "five_year_complete": 5479,
-    "ten_year_complete": 4524,
-    "special_review": 63,
-    "change_events_archive_migration": 34,
-    "special_review_policy": "仅量化异常进入专项复核，不自动改评级",
-    "dashboard_rebuilt": true
+   "v351_fixes": {
+    "applied_at": "2026-12-25 01:22:44",
+    "independent_test_status": "passed",
+    "failed_codes": [],
+    "reconciliation_601518": {
+     "legacy_manual": 2.78,
+     "engine": 3.0187,
+     "independent_v31_fcfe": 3.0175
+    },
+    "pure_a_funnel": {
+     "a_share_roster": {
+      "key": "a_share_roster",
+      "label": "严格沪深北 A 股名册",
+      "numerator": 5582,
+      "denominator": 5825,
+      "denominator_label": "全部代码清单",
+      "coverage_pct": 95.83,
+      "note": "从 5,825 个代码中剔除非 A 证券 243 个后为 5,582；本阶段以名册自身为分母时覆盖率 100%"
+     },
+     "scan_scope": {
+      "key": "scan_scope",
+      "label": "纯 A 股可扫描范围",
+      "numerator": 5514,
+      "denominator": 5582,
+      "denominator_label": "严格 A 股名册",
+      "coverage_pct": 98.78,
+      "note": "再剔除不看级别中药 68 只"
+     },
+     "screened": {
+      "key": "screened",
+      "label": "量化初筛覆盖",
+      "numerator": 5514,
+      "denominator": 5514,
+      "denominator_label": "可扫描 A 股范围",
+      "coverage_pct": 100.0,
+      "note": ""
+     },
+     "valued": {
+      "key": "valued",
+      "label": "估值覆盖",
+      "numerator": 3408,
+      "denominator": 5514,
+      "denominator_label": "可扫描 A 股范围",
+      "coverage_pct": 61.81,
+      "note": ""
+     },
+     "deep_researched": {
+      "key": "deep_researched",
+      "label": "深度研究覆盖",
+      "numerator": 295,
+      "denominator": 5514,
+      "denominator_label": "可扫描 A 股范围",
+      "coverage_pct": 5.35,
+      "note": ""
+     }
+    },
+    "backfill_queue_pending": 99,
+    "valuation_parameters_changed": false
    }
   }
  ]

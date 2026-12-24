@@ -1,0 +1,206 @@
+{
+ "generated_at": "2026-12-25 01:21:18",
+ "market_as_of": "2026-12-24",
+ "version": "V3.5.1-pure-a-funnel",
+ "scope_definition": {
+  "included": "上交所、深交所、北交所 A 股（securities_master.is_a_share=1）",
+  "excluded": "B股、新三板、老三板/退市；A 股中不看级别中药、行情缺失、未进入初筛者单独列示，不混入分母"
+ },
+ "metrics": {
+  "a_share_roster": {
+   "key": "a_share_roster",
+   "label": "严格沪深北 A 股名册",
+   "numerator": 5582,
+   "denominator": 5825,
+   "denominator_label": "全部代码清单",
+   "coverage_pct": 95.83,
+   "note": "从 5,825 个代码中剔除非 A 证券 243 个后为 5,582；本阶段以名册自身为分母时覆盖率 100%"
+  },
+  "scan_scope": {
+   "key": "scan_scope",
+   "label": "纯 A 股可扫描范围",
+   "numerator": 5514,
+   "denominator": 5582,
+   "denominator_label": "严格 A 股名册",
+   "coverage_pct": 98.78,
+   "note": "再剔除不看级别中药 68 只"
+  },
+  "quotes_roster": {
+   "key": "quotes_roster",
+   "label": "行情覆盖（A 股名册）",
+   "numerator": 5582,
+   "denominator": 5582,
+   "denominator_label": "严格 A 股名册",
+   "coverage_pct": 100.0,
+   "note": ""
+  },
+  "quotes_scope": {
+   "key": "quotes_scope",
+   "label": "行情覆盖（可扫描范围）",
+   "numerator": 5514,
+   "denominator": 5514,
+   "denominator_label": "可扫描 A 股范围",
+   "coverage_pct": 100.0,
+   "note": ""
+  },
+  "screened": {
+   "key": "screened",
+   "label": "量化初筛覆盖",
+   "numerator": 5514,
+   "denominator": 5514,
+   "denominator_label": "可扫描 A 股范围",
+   "coverage_pct": 100.0,
+   "note": ""
+  },
+  "potential": {
+   "key": "potential",
+   "label": "潜在优质",
+   "numerator": 689,
+   "denominator": 5514,
+   "denominator_label": "已初筛 A 股",
+   "coverage_pct": 12.5,
+   "note": ""
+  },
+  "observe": {
+   "key": "observe",
+   "label": "初筛观察",
+   "numerator": 3371,
+   "denominator": 5514,
+   "denominator_label": "已初筛 A 股",
+   "coverage_pct": 61.14,
+   "note": ""
+  },
+  "misfire": {
+   "key": "misfire",
+   "label": "误杀复查",
+   "numerator": 1260,
+   "denominator": 5514,
+   "denominator_label": "已初筛 A 股",
+   "coverage_pct": 22.85,
+   "note": ""
+  },
+  "isolated": {
+   "key": "isolated",
+   "label": "隔离",
+   "numerator": 194,
+   "denominator": 5514,
+   "denominator_label": "已初筛 A 股",
+   "coverage_pct": 3.52,
+   "note": ""
+  },
+  "valued": {
+   "key": "valued",
+   "label": "估值覆盖",
+   "numerator": 3408,
+   "denominator": 5514,
+   "denominator_label": "可扫描 A 股范围",
+   "coverage_pct": 61.81,
+   "note": ""
+  },
+  "deep_researched": {
+   "key": "deep_researched",
+   "label": "深度研究覆盖",
+   "numerator": 295,
+   "denominator": 5514,
+   "denominator_label": "可扫描 A 股范围",
+   "coverage_pct": 5.35,
+   "note": ""
+  }
+ },
+ "stages": [
+  {
+   "key": "total_codes",
+   "label": "全部代码清单",
+   "numerator": 5825,
+   "denominator": 5825,
+   "coverage_pct": 100.0
+  },
+  {
+   "key": "a_share_roster",
+   "label": "严格沪深北 A 股名册",
+   "numerator": 5582,
+   "denominator": 5582,
+   "coverage_pct": 100.0,
+   "excluded_from_previous": 243
+  },
+  {
+   "key": "scan_scope",
+   "label": "纯 A 股可扫描范围",
+   "numerator": 5514,
+   "denominator": 5582,
+   "coverage_pct": 98.78,
+   "excluded_from_previous": 68
+  },
+  {
+   "key": "quotes_scope",
+   "label": "可扫描范围行情覆盖",
+   "numerator": 5514,
+   "denominator": 5514,
+   "coverage_pct": 100.0,
+   "excluded_from_previous": 0
+  },
+  {
+   "key": "screened",
+   "label": "量化初筛",
+   "numerator": 5514,
+   "denominator": 5514,
+   "coverage_pct": 100.0,
+   "excluded_from_previous": 0,
+   "stage_breakdown": {
+    "初筛观察": 3371,
+    "潜在优质": 689,
+    "隔离": 194,
+    "误杀复查": 1260
+   }
+  },
+  {
+   "key": "valued",
+   "label": "估值计算",
+   "numerator": 3408,
+   "denominator": 5514,
+   "coverage_pct": 61.81,
+   "excluded_from_previous": 2106,
+   "note": "其余为估值输入不足、未通过质量门/健康度暂停或未满足估值条件，不等同于企业不合格"
+  },
+  {
+   "key": "deep_researched",
+   "label": "深度研究",
+   "numerator": 295,
+   "denominator": 5514,
+   "coverage_pct": 5.35,
+   "excluded_from_previous": 5219
+  }
+ ],
+ "exclusions": [
+  {
+   "scope": "总代码清单→A股名册",
+   "reason": "非A股证券：新三板",
+   "count": 154
+  },
+  {
+   "scope": "总代码清单→A股名册",
+   "reason": "非A股证券：B股",
+   "count": 76
+  },
+  {
+   "scope": "总代码清单→A股名册",
+   "reason": "非A股证券：老三板/退市",
+   "count": 13
+  },
+  {
+   "scope": "A股名册→可扫描范围",
+   "reason": "不看级别：行业排除：中药（中成药/中药饮片/中药材/中药注射剂）",
+   "count": 68
+  }
+ ],
+ "legacy_mixed_scope": {
+  "note": "保留原有统计口径，不替换 data/funnel.json；仅作历史可比",
+  "universe_all": 5825,
+  "not_scanned": 68,
+  "scan_scope": 5757,
+  "screened": 5517,
+  "valued": 3408,
+  "deep_researched": 295,
+  "has_quote_legacy": 5514
+ }
+}

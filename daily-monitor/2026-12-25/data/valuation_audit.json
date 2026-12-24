@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25 00:37:48",
+ "generated_at": "2026-12-25 01:21:18",
  "model_version": "V3.1-FCFE",
  "rule_version": "巴芒价值研究 V3.4-FCFE（含近期经营恶化否决）",
- "engine": "dcf_v3.py（FCFE，10% 股权要求回报率，10 年显性期 + Gordon 永续；具体口径见 SKILL.md 第三节）",
+ "engine": "dcf_v3.py（FCFE，10% 股权要求回报率；普通企业 10 年显性期 + Gordon 永续；有限期特许经营企业按剩余经营年限、期末残值 0；具体口径见 SKILL.md 第三节）",
  "discount_rate_pct": 10.0,
  "formula": "OCF/净利现金转化率（0.6–1.3，5 年中位） × 正常化归母净利 − 增量营运资本（≤净利 30%） = OE；mos = 1 − 现价 / 每股内在价值；三情景分别折现。",
  "parameters": {
@@ -8606,5 +8606,54 @@
   "scenario_range_gt_1_2": 0,
   "anomaly_flag": 2649
  },
- "change_reason_note": "V3.5 仅新增原始数据层、数据质量与审计留痕；不改 FCFE 公式、折现率、增长率约束、四门与评级标准。"
+ "independent_test_summary": {
+  "status": "passed",
+  "all_ok": true,
+  "test_version": "V3.5.1-FCFE",
+  "tolerance_pct": 3.0,
+  "failed_codes": [],
+  "checked_at": "2026-12-25 01:21:04",
+  "gate_rule": "关键测试超过容差时脚本以非零退出码失败；失败企业写入 failed_codes，build_db 中禁止继续评级为“关注”并排除出 quant_candidates。"
+ },
+ "reconciliation_601518": {
+  "date": "2026-12-25",
+  "code": "601518",
+  "name": "吉林高速",
+  "engine_v_base_yuan": 3.0187,
+  "engine_v_bear_yuan": 2.3624,
+  "engine_v_bull_yuan": 3.2253,
+  "engine_inputs": {
+   "discount_pct": 10.0,
+   "oe0_yi": 5.73,
+   "np_norm_yi": 4.41,
+   "cash_conv": 1.3,
+   "dnwc_yi": 0.0,
+   "excess_cash_yi": 18.0,
+   "ibd_yi": 0.16,
+   "shares_yi": 18.9039,
+   "horizon_years": 11.6,
+   "limited_life": "1",
+   "terminal_pct": 0.0
+  },
+  "legacy_v22_manual_yuan": 2.78,
+  "legacy_v22_inputs": {
+   "discount_pct": 9.0,
+   "oe_yi": 4.91,
+   "horizon_years": 11.7,
+   "excess_cash_yi": 21.43,
+   "ibd_yi": 3.51,
+   "shares_yi": 18.9
+  },
+  "independent_v31_fcfe_manual_yuan": 3.0175,
+  "material_parameter_change": false,
+  "main_causes": [
+   "旧独立测试仍为 V2.2 FCFF 口径（9% 折现）；现行引擎 V3.1-FCFE 使用 10% 股权要求回报率",
+   "旧测试用 5 年归母净利中位 4.91 亿作所有者盈余；引擎 OE = 正常化净利 4.41 亿 × 现金转化率 1.30 = 5.73 亿",
+   "旧测试现金/负债为 22.80−1.37−3.51=17.92 亿近似；引擎富余现金=(净现金 22.64−经营必需 0.68)×0.82=18.00 亿，有息负债按明细 0.16 亿，FCFE 不重复扣债",
+   "旧测试按连续 11.7 年折现；引擎公示剩余 11.6 年并按整数期 12 年折现（连续 11.6 年参考值 2.98 元，差约 1.3%，属实现口径细节，非主因）",
+   "股本 18.90 vs 18.9039 亿股（影响可忽略）"
+  ],
+  "resolution": "已将独立测试更新到 V3.1-FCFE 有限期整数口径并在 data/independent_test_result.json 留痕；未调整引擎折现率、增长、现金折扣等任何估值参数。"
+ },
+ "change_reason_note": "V3.5 仅新增原始数据层、数据质量与审计留痕；V3.5.1 只修正测试口径、退出码、纯 A 漏斗、版本留痕与补采队列；均不改 FCFE 公式、折现率、增长率约束、四门与评级标准。"
 }
