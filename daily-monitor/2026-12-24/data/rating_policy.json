@@ -1,0 +1,16 @@
+{
+  "version": "V2.3",
+  "updated": "2026-12-09",
+  "industry_ceiling": [
+    {
+      "id": "baijiu",
+      "label": "白酒",
+      "keywords": ["白酒"],
+      "exclude_prefix": ["非白酒"],
+      "ceiling_rating": "普通",
+      "reason": "行业整体进入存量甚至缩量竞争：总量需求随人口与消费习惯下行，份额向头部集中但价格带承压，库存周期长、报表与真实动销易背离。不作为可持有的生意，无论价格高低。",
+      "research_policy": "skip",
+      "note": "不设关注/太贵评级；已深研的改判普通，未深研的不再进研究队列。如需单只例外，在 records.json 该股加 policy_exempt=true。"
+    }
+  ]
+}

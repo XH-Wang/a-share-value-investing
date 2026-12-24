@@ -1,0 +1,10802 @@
+{
+ "period": "20260930",
+ "period_end": "2026-09-30",
+ "generated_at": "2026-12-24T17:02:53",
+ "held_total": 661,
+ "researchable": 337,
+ "queue_total": 267,
+ "researched_held": 70,
+ "skipped": {
+  "初筛_初筛观察": 320,
+  "不看级别": 4
+ },
+ "order": [
+  "601628",
+  "002714",
+  "603067",
+  "600415",
+  "601168",
+  "000688",
+  "002050",
+  "000921",
+  "603298",
+  "603611",
+  "603568",
+  "002422",
+  "000708",
+  "600780",
+  "301373",
+  "600763",
+  "002028",
+  "600863",
+  "603606",
+  "603013",
+  "300547",
+  "603119",
+  "605016",
+  "301479",
+  "603871",
+  "002351",
+  "600236",
+  "002595",
+  "002895",
+  "002158",
+  "603393",
+  "600426",
+  "600729",
+  "003010",
+  "301608",
+  "688677",
+  "002756",
+  "601336",
+  "000333",
+  "600219",
+  "000807",
+  "601601",
+  "601702",
+  "002142",
+  "002463",
+  "603279",
+  "002911",
+  "601319",
+  "600486",
+  "601318",
+  "601088",
+  "000902",
+  "603833",
+  "300470",
+  "002096",
+  "601898",
+  "300124",
+  "002469",
+  "603596",
+  "002179",
+  "300910",
+  "603979",
+  "603129",
+  "601128",
+  "002318",
+  "603338",
+  "002545",
+  "688036",
+  "601888",
+  "688029",
+  "002311",
+  "300969",
+  "002444",
+  "002947",
+  "000700",
+  "002043",
+  "603285",
+  "002648",
+  "300866",
+  "603619",
+  "605183",
+  "301371",
+  "600309",
+  "600188",
+  "603927",
+  "603027",
+  "600549",
+  "002049",
+  "002332",
+  "688813",
+  "688475",
+  "603230",
+  "600256",
+  "688835",
+  "688789",
+  "301165",
+  "603970",
+  "603136",
+  "002850",
+  "002353",
+  "688628",
+  "300416",
+  "603967",
+  "002034",
+  "688665",
+  "300861",
+  "603889",
+  "601101",
+  "603175",
+  "688698",
+  "603808",
+  "301207",
+  "601139",
+  "603583",
+  "001248",
+  "301162",
+  "301603",
+  "300827",
+  "688160",
+  "300260",
+  "002448",
+  "688630",
+  "002466",
+  "301270",
+  "688808",
+  "300454",
+  "688433",
+  "601228",
+  "000498",
+  "688506",
+  "000027",
+  "605050",
+  "601633",
+  "601058",
+  "600033",
+  "300957",
+  "688486",
+  "603992",
+  "600985",
+  "002594",
+  "603689",
+  "002035",
+  "600233",
+  "600035",
+  "603600",
+  "002432",
+  "600761",
+  "688208",
+  "002891",
+  "300395",
+  "301392",
+  "600125",
+  "601512",
+  "688183",
+  "002986",
+  "600760",
+  "688363",
+  "688283",
+  "001301",
+  "603087",
+  "688768",
+  "600153",
+  "600009",
+  "688777",
+  "601137",
+  "688143",
+  "002507",
+  "000682",
+  "002294",
+  "603199",
+  "002215",
+  "600968",
+  "002831",
+  "688543",
+  "605166",
+  "600559",
+  "300858",
+  "688018",
+  "301333",
+  "001280",
+  "601098",
+  "301489",
+  "600710",
+  "002956",
+  "600861",
+  "603530",
+  "603000",
+  "600323",
+  "601816",
+  "301535",
+  "601033",
+  "301158",
+  "002371",
+  "300636",
+  "688072",
+  "600004",
+  "688258",
+  "600057",
+  "000869",
+  "688608",
+  "001205",
+  "603590",
+  "600795",
+  "688385",
+  "002655",
+  "000036",
+  "300257",
+  "688563",
+  "301269",
+  "300456",
+  "688083",
+  "000089",
+  "688568",
+  "688114",
+  "301369",
+  "300474",
+  "688125",
+  "600862",
+  "601872",
+  "002452",
+  "000657",
+  "000997",
+  "688376",
+  "301291",
+  "300633",
+  "002236",
+  "600388",
+  "000534",
+  "000680",
+  "688087",
+  "300679",
+  "002126",
+  "600031",
+  "002396",
+  "688652",
+  "688085",
+  "002558",
+  "002916",
+  "603351",
+  "605111",
+  "001286",
+  "688545",
+  "300316",
+  "002430",
+  "000888",
+  "600814",
+  "603848",
+  "002138",
+  "002643",
+  "002033",
+  "000690",
+  "002763",
+  "000550",
+  "001396",
+  "301276",
+  "002410",
+  "300695",
+  "003018",
+  "600196",
+  "688190",
+  "600694",
+  "002768",
+  "688122",
+  "603983",
+  "600315",
+  "301413",
+  "301078"
+ ],
+ "codes": {
+  "688072": {
+   "code": "688072",
+   "name": "拓荆科技",
+   "industry": "半导体",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 44.9,
+   "mv_yi": 298.19,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "002371": {
+   "code": "002371",
+   "name": "北方华创",
+   "industry": "半导体",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 46.3,
+   "mv_yi": 219.85,
+   "holders": 2,
+   "researched": false,
+   "signal": 2
+  },
+  "301269": {
+   "code": "301269",
+   "name": "华大九天",
+   "industry": "软件开发",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 35.7,
+   "mv_yi": 32.31,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "688545": {
+   "code": "688545",
+   "name": "兴福电子",
+   "industry": "电子化学品Ⅱ",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 55.6,
+   "mv_yi": 14.7,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "300474": {
+   "code": "300474",
+   "name": "景嘉微",
+   "industry": "军工电子Ⅱ",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 23.9,
+   "mv_yi": 13.25,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "300456": {
+   "code": "300456",
+   "name": "赛微电子",
+   "industry": "半导体",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 34.5,
+   "mv_yi": 7.71,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "601336": {
+   "code": "601336",
+   "name": "新华保险",
+   "industry": "保险Ⅱ",
+   "entities": [
+    "汇金",
+    "社保"
+   ],
+   "directions": [
+    "不变",
+    "减少"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 77.6,
+   "mv_yi": 574.12,
+   "holders": 3,
+   "researched": false,
+   "signal": 3
+  },
+  "601318": {
+   "code": "601318",
+   "name": "中国平安",
+   "industry": "保险Ⅱ",
+   "entities": [
+    "汇金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 67.0,
+   "mv_yi": 250.62,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "000333": {
+   "code": "000333",
+   "name": "美的集团",
+   "industry": "白色家电",
+   "entities": [
+    "汇金",
+    "证金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 70.0,
+   "mv_yi": 184.19,
+   "holders": 2,
+   "researched": false,
+   "signal": 3
+  },
+  "601628": {
+   "code": "601628",
+   "name": "中国人寿",
+   "industry": "保险Ⅱ",
+   "entities": [
+    "汇金",
+    "社保",
+    "证金"
+   ],
+   "directions": [
+    "不变",
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 75.0,
+   "mv_yi": 233.46,
+   "holders": 3,
+   "researched": false,
+   "signal": 8
+  },
+  "002142": {
+   "code": "002142",
+   "name": "宁波银行",
+   "industry": "银行Ⅱ",
+   "entities": [
+    "汇金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 70.5,
+   "mv_yi": 26.75,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "000895": {
+   "code": "000895",
+   "name": "双汇发展",
+   "industry": "食品加工",
+   "entities": [
+    "汇金",
+    "证金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 76.5,
+   "mv_yi": 14.72,
+   "holders": 2,
+   "researched": true
+  },
+  "603000": {
+   "code": "603000",
+   "name": "人民网",
+   "industry": "数字媒体",
+   "entities": [
+    "汇金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 48.3,
+   "mv_yi": 1.17,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "601319": {
+   "code": "601319",
+   "name": "中国人保",
+   "industry": "保险Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 68.1,
+   "mv_yi": 447.33,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "601816": {
+   "code": "601816",
+   "name": "京沪高铁",
+   "industry": "铁路公路",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 47.4,
+   "mv_yi": 145.76,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "002594": {
+   "code": "002594",
+   "name": "比亚迪",
+   "industry": "乘用车",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 54.8,
+   "mv_yi": 45.57,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "600031": {
+   "code": "600031",
+   "name": "三一重工",
+   "industry": "工程机械",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 43.3,
+   "mv_yi": 38.39,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "601899": {
+   "code": "601899",
+   "name": "紫金矿业",
+   "industry": "贵金属",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 79.0,
+   "mv_yi": 25.56,
+   "holders": 1,
+   "researched": true
+  },
+  "300628": {
+   "code": "300628",
+   "name": "亿联网络",
+   "industry": "通信设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 86.8,
+   "mv_yi": 19.77,
+   "holders": 2,
+   "researched": true
+  },
+  "002311": {
+   "code": "002311",
+   "name": "海大集团",
+   "industry": "饲料",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 61.8,
+   "mv_yi": 18.73,
+   "holders": 3,
+   "researched": false,
+   "signal": 0
+  },
+  "300866": {
+   "code": "300866",
+   "name": "安克创新",
+   "industry": "消费电子",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 69.9,
+   "mv_yi": 17.81,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "601888": {
+   "code": "601888",
+   "name": "中国中免",
+   "industry": "旅游零售Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 64.1,
+   "mv_yi": 17.08,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "601058": {
+   "code": "601058",
+   "name": "赛轮轮胎",
+   "industry": "汽车零部件",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 59.6,
+   "mv_yi": 16.95,
+   "holders": 2,
+   "researched": false,
+   "signal": 4
+  },
+  "300124": {
+   "code": "300124",
+   "name": "汇川技术",
+   "industry": "自动化设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 61.4,
+   "mv_yi": 16.92,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "002444": {
+   "code": "002444",
+   "name": "巨星科技",
+   "industry": "通用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 60.7,
+   "mv_yi": 15.56,
+   "holders": 4,
+   "researched": false,
+   "signal": 0
+  },
+  "000408": {
+   "code": "000408",
+   "name": "藏格矿业",
+   "industry": "农化制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 91.6,
+   "mv_yi": 14.84,
+   "holders": 1,
+   "researched": true
+  },
+  "603087": {
+   "code": "603087",
+   "name": "甘李药业",
+   "industry": "生物制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 40.9,
+   "mv_yi": 14.41,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "002027": {
+   "code": "002027",
+   "name": "分众传媒",
+   "industry": "广告营销",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 87.9,
+   "mv_yi": 14.38,
+   "holders": 2,
+   "researched": true
+  },
+  "002714": {
+   "code": "002714",
+   "name": "牧原股份",
+   "industry": "养殖业",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 75.5,
+   "mv_yi": 13.53,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "600426": {
+   "code": "600426",
+   "name": "华鲁恒升",
+   "industry": "农化制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 63.1,
+   "mv_yi": 13.44,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "688019": {
+   "code": "688019",
+   "name": "安集科技",
+   "industry": "电子化学品Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 86.2,
+   "mv_yi": 13.32,
+   "holders": 1,
+   "researched": true
+  },
+  "002126": {
+   "code": "002126",
+   "name": "银轮股份",
+   "industry": "汽车零部件",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 43.9,
+   "mv_yi": 13.11,
+   "holders": 3,
+   "researched": false,
+   "signal": 0
+  },
+  "002001": {
+   "code": "002001",
+   "name": "新 和 成",
+   "industry": "化学制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 92.8,
+   "mv_yi": 12.52,
+   "holders": 3,
+   "researched": true
+  },
+  "600309": {
+   "code": "600309",
+   "name": "万华化学",
+   "industry": "化学制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 60.5,
+   "mv_yi": 12.16,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "688036": {
+   "code": "688036",
+   "name": "传音控股",
+   "industry": "消费电子",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 65.0,
+   "mv_yi": 12.13,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "002262": {
+   "code": "002262",
+   "name": "恩华药业",
+   "industry": "化学制药",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 81.0,
+   "mv_yi": 11.49,
+   "holders": 2,
+   "researched": true
+  },
+  "000975": {
+   "code": "000975",
+   "name": "山金国际",
+   "industry": "贵金属",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 89.4,
+   "mv_yi": 11.46,
+   "holders": 2,
+   "researched": true
+  },
+  "688777": {
+   "code": "688777",
+   "name": "中控技术",
+   "industry": "自动化设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 33.9,
+   "mv_yi": 11.0,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "002916": {
+   "code": "002916",
+   "name": "深南电路",
+   "industry": "元件",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 56.7,
+   "mv_yi": 10.67,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "600153": {
+   "code": "600153",
+   "name": "建发股份",
+   "industry": "物流",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 38.5,
+   "mv_yi": 10.6,
+   "holders": 3,
+   "researched": false,
+   "signal": 4
+  },
+  "603129": {
+   "code": "603129",
+   "name": "春风动力",
+   "industry": "摩托车及其他",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 75.3,
+   "mv_yi": 10.57,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "600233": {
+   "code": "600233",
+   "name": "圆通速递",
+   "industry": "物流",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 53.8,
+   "mv_yi": 10.14,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "601872": {
+   "code": "601872",
+   "name": "招商轮船",
+   "industry": "航运港口",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 57.9,
+   "mv_yi": 10.02,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "002831": {
+   "code": "002831",
+   "name": "裕同科技",
+   "industry": "包装印刷",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 56.3,
+   "mv_yi": 10.0,
+   "holders": 2,
+   "researched": false,
+   "signal": 2
+  },
+  "002028": {
+   "code": "002028",
+   "name": "思源电气",
+   "industry": "电网设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 61.3,
+   "mv_yi": 9.96,
+   "holders": 2,
+   "researched": false,
+   "signal": 6
+  },
+  "603993": {
+   "code": "603993",
+   "name": "洛阳钼业",
+   "industry": "工业金属",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 77.2,
+   "mv_yi": 9.62,
+   "holders": 1,
+   "researched": true
+  },
+  "603175": {
+   "code": "603175",
+   "name": "超颖电子",
+   "industry": "元件",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 47.0,
+   "mv_yi": 9.51,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "605117": {
+   "code": "605117",
+   "name": "德业股份",
+   "industry": "光伏设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 84.6,
+   "mv_yi": 9.38,
+   "holders": 1,
+   "researched": true
+  },
+  "688029": {
+   "code": "688029",
+   "name": "南微医学",
+   "industry": "医疗器械",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 63.8,
+   "mv_yi": 9.37,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "300395": {
+   "code": "300395",
+   "name": "菲利华",
+   "industry": "航空装备Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 48.9,
+   "mv_yi": 9.34,
+   "holders": 2,
+   "researched": false,
+   "signal": 4
+  },
+  "002236": {
+   "code": "002236",
+   "name": "大华股份",
+   "industry": "计算机设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 48.8,
+   "mv_yi": 9.18,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "002179": {
+   "code": "002179",
+   "name": "中航光电",
+   "industry": "军工电子Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 51.4,
+   "mv_yi": 9.11,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "002318": {
+   "code": "002318",
+   "name": "久立特材",
+   "industry": "特钢Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 69.3,
+   "mv_yi": 9.04,
+   "holders": 4,
+   "researched": false,
+   "signal": 0
+  },
+  "002947": {
+   "code": "002947",
+   "name": "恒铭达",
+   "industry": "消费电子",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 55.4,
+   "mv_yi": 8.71,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "000680": {
+   "code": "000680",
+   "name": "山推股份",
+   "industry": "工程机械",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 45.7,
+   "mv_yi": 8.63,
+   "holders": 4,
+   "researched": false,
+   "signal": 0
+  },
+  "002595": {
+   "code": "002595",
+   "name": "豪迈科技",
+   "industry": "专用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 67.4,
+   "mv_yi": 8.63,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "001301": {
+   "code": "001301",
+   "name": "尚太科技",
+   "industry": "电池",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 41.0,
+   "mv_yi": 8.55,
+   "holders": 3,
+   "researched": false,
+   "signal": 4
+  },
+  "002463": {
+   "code": "002463",
+   "name": "沪电股份",
+   "industry": "元件",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 69.7,
+   "mv_yi": 8.53,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "603979": {
+   "code": "603979",
+   "name": "金诚信",
+   "industry": "工业金属",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 81.4,
+   "mv_yi": 8.39,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "300832": {
+   "code": "300832",
+   "name": "新产业",
+   "industry": "医疗器械",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 77.5,
+   "mv_yi": 8.31,
+   "holders": 1,
+   "researched": true
+  },
+  "688143": {
+   "code": "688143",
+   "name": "长盈通",
+   "industry": "通信设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 23.0,
+   "mv_yi": 8.29,
+   "holders": 2,
+   "researched": false,
+   "signal": 4
+  },
+  "002432": {
+   "code": "002432",
+   "name": "九安医疗",
+   "industry": "医疗器械",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 50.9,
+   "mv_yi": 8.26,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "601128": {
+   "code": "601128",
+   "name": "常熟银行",
+   "industry": "银行Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 70.2,
+   "mv_yi": 8.24,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "002223": {
+   "code": "002223",
+   "name": "鱼跃医疗",
+   "industry": "医疗器械",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 67.1,
+   "mv_yi": 8.09,
+   "holders": 1,
+   "researched": true
+  },
+  "600486": {
+   "code": "600486",
+   "name": "扬农化工",
+   "industry": "农化制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 67.2,
+   "mv_yi": 8.0,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "600803": {
+   "code": "600803",
+   "name": "新奥股份",
+   "industry": "燃气Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 60.4,
+   "mv_yi": 7.95,
+   "holders": 1,
+   "researched": true
+  },
+  "601633": {
+   "code": "601633",
+   "name": "长城汽车",
+   "industry": "乘用车",
+   "entities": [
+    "社保",
+    "证金"
+   ],
+   "directions": [
+    "不变",
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 56.8,
+   "mv_yi": 17.81,
+   "holders": 2,
+   "researched": false,
+   "signal": 5
+  },
+  "605090": {
+   "code": "605090",
+   "name": "九丰能源",
+   "industry": "燃气Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 91.9,
+   "mv_yi": 7.81,
+   "holders": 1,
+   "researched": true
+  },
+  "300760": {
+   "code": "300760",
+   "name": "迈瑞医疗",
+   "industry": "医疗器械",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 85.6,
+   "mv_yi": 7.52,
+   "holders": 1,
+   "researched": true
+  },
+  "002050": {
+   "code": "002050",
+   "name": "三花智控",
+   "industry": "家电零部件Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 66.0,
+   "mv_yi": 7.5,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "601168": {
+   "code": "601168",
+   "name": "西部矿业",
+   "industry": "工业金属",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 69.6,
+   "mv_yi": 7.36,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "600760": {
+   "code": "600760",
+   "name": "中航沈飞",
+   "industry": "航空装备Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 42.7,
+   "mv_yi": 7.17,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "688652": {
+   "code": "688652",
+   "name": "京仪装备",
+   "industry": "半导体",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 40.1,
+   "mv_yi": 7.0,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "000534": {
+   "code": "000534",
+   "name": "万泽股份",
+   "industry": "生物制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 46.1,
+   "mv_yi": 6.79,
+   "holders": 3,
+   "researched": false,
+   "signal": 0
+  },
+  "688018": {
+   "code": "688018",
+   "name": "乐鑫科技",
+   "industry": "半导体",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 53.0,
+   "mv_yi": 6.71,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "600323": {
+   "code": "600323",
+   "name": "瀚蓝环境",
+   "industry": "环境治理",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 47.8,
+   "mv_yi": 6.56,
+   "holders": 2,
+   "researched": false,
+   "signal": 2
+  },
+  "300316": {
+   "code": "300316",
+   "name": "晶盛机电",
+   "industry": "光伏设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 55.2,
+   "mv_yi": 6.52,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "600388": {
+   "code": "600388",
+   "name": "紫金龙净",
+   "industry": "环保设备Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 48.5,
+   "mv_yi": 6.45,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "600988": {
+   "code": "600988",
+   "name": "赤峰黄金",
+   "industry": "贵金属",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 91.3,
+   "mv_yi": 6.35,
+   "holders": 1,
+   "researched": true
+  },
+  "688506": {
+   "code": "688506",
+   "name": "百利天恒",
+   "industry": "生物制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 27.8,
+   "mv_yi": 6.18,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "000657": {
+   "code": "000657",
+   "name": "中钨高新",
+   "industry": "小金属",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 54.3,
+   "mv_yi": 6.17,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "600219": {
+   "code": "600219",
+   "name": "南山铝业",
+   "industry": "工业金属",
+   "entities": [
+    "社保",
+    "证金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 65.7,
+   "mv_yi": 33.87,
+   "holders": 2,
+   "researched": false,
+   "signal": 3
+  },
+  "600511": {
+   "code": "600511",
+   "name": "国药股份",
+   "industry": "医药商业",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 59.3,
+   "mv_yi": 5.97,
+   "holders": 1,
+   "researched": true
+  },
+  "002832": {
+   "code": "002832",
+   "name": "比音勒芬",
+   "industry": "服装家纺",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 64.9,
+   "mv_yi": 5.96,
+   "holders": 1,
+   "researched": true
+  },
+  "002396": {
+   "code": "002396",
+   "name": "星网锐捷",
+   "industry": "通信设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 40.2,
+   "mv_yi": 5.87,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "002545": {
+   "code": "002545",
+   "name": "东方铁塔",
+   "industry": "农化制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 66.2,
+   "mv_yi": 5.8,
+   "holders": 3,
+   "researched": false,
+   "signal": 0
+  },
+  "603338": {
+   "code": "603338",
+   "name": "浙江鼎力",
+   "industry": "工程机械",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 67.4,
+   "mv_yi": 5.79,
+   "holders": 3,
+   "researched": false,
+   "signal": 0
+  },
+  "002353": {
+   "code": "002353",
+   "name": "杰瑞股份",
+   "industry": "专用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 53.1,
+   "mv_yi": 5.61,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "002768": {
+   "code": "002768",
+   "name": "国恩股份",
+   "industry": "塑料",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 43.5,
+   "mv_yi": 5.58,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "600188": {
+   "code": "600188",
+   "name": "兖矿能源",
+   "industry": "煤炭开采",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 60.5,
+   "mv_yi": 5.57,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "000902": {
+   "code": "000902",
+   "name": "新洋丰",
+   "industry": "农化制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 65.5,
+   "mv_yi": 5.48,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "600741": {
+   "code": "600741",
+   "name": "华域汽车",
+   "industry": "汽车零部件",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 54.8,
+   "mv_yi": 5.41,
+   "holders": 2,
+   "researched": true
+  },
+  "000807": {
+   "code": "000807",
+   "name": "云铝股份",
+   "industry": "工业金属",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 90.1,
+   "mv_yi": 5.38,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "688188": {
+   "code": "688188",
+   "name": "柏楚电子",
+   "industry": "自动化设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 77.9,
+   "mv_yi": 5.28,
+   "holders": 1,
+   "researched": true
+  },
+  "002648": {
+   "code": "002648",
+   "name": "卫星化学",
+   "industry": "化学制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 71.3,
+   "mv_yi": 5.2,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "002422": {
+   "code": "002422",
+   "name": "科伦药业",
+   "industry": "化学制药",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 62.0,
+   "mv_yi": 5.19,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "600549": {
+   "code": "600549",
+   "name": "厦门钨业",
+   "industry": "小金属",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 58.8,
+   "mv_yi": 5.18,
+   "holders": 2,
+   "researched": false,
+   "signal": 6
+  },
+  "600066": {
+   "code": "600066",
+   "name": "宇通客车",
+   "industry": "商用车",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 70.9,
+   "mv_yi": 5.07,
+   "holders": 1,
+   "researched": true
+  },
+  "000700": {
+   "code": "000700",
+   "name": "模塑科技",
+   "industry": "汽车零部件",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 48.7,
+   "mv_yi": 4.95,
+   "holders": 3,
+   "researched": false,
+   "signal": 0
+  },
+  "002155": {
+   "code": "002155",
+   "name": "湖南黄金",
+   "industry": "贵金属",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 82.8,
+   "mv_yi": 4.93,
+   "holders": 1,
+   "researched": true
+  },
+  "688608": {
+   "code": "688608",
+   "name": "恒玄科技",
+   "industry": "半导体",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 41.8,
+   "mv_yi": 4.92,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "600761": {
+   "code": "600761",
+   "name": "安徽合力",
+   "industry": "工程机械",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 50.7,
+   "mv_yi": 4.69,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "300910": {
+   "code": "300910",
+   "name": "瑞丰新材",
+   "industry": "化学制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 88.8,
+   "mv_yi": 4.63,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "300487": {
+   "code": "300487",
+   "name": "蓝晓科技",
+   "industry": "塑料",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 80.3,
+   "mv_yi": 4.62,
+   "holders": 1,
+   "researched": true
+  },
+  "688258": {
+   "code": "688258",
+   "name": "卓易信息",
+   "industry": "IT服务Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 42.7,
+   "mv_yi": 4.44,
+   "holders": 2,
+   "researched": false,
+   "signal": 2
+  },
+  "605111": {
+   "code": "605111",
+   "name": "新洁能",
+   "industry": "半导体",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 55.8,
+   "mv_yi": 4.41,
+   "holders": 2,
+   "researched": false,
+   "signal": -2
+  },
+  "600985": {
+   "code": "600985",
+   "name": "淮北矿业",
+   "industry": "煤炭开采",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 55.3,
+   "mv_yi": 4.33,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "300454": {
+   "code": "300454",
+   "name": "深信服",
+   "industry": "软件开发",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 35.0,
+   "mv_yi": 4.3,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "300679": {
+   "code": "300679",
+   "name": "电连技术",
+   "industry": "消费电子",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 45.3,
+   "mv_yi": 4.24,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "688808": {
+   "code": "688808",
+   "name": "联讯仪器",
+   "industry": "通用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 35.9,
+   "mv_yi": 4.15,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "603816": {
+   "code": "603816",
+   "name": "顾家家居",
+   "industry": "家居用品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 69.8,
+   "mv_yi": 4.13,
+   "holders": 1,
+   "researched": true
+  },
+  "603298": {
+   "code": "603298",
+   "name": "杭叉集团",
+   "industry": "工程机械",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 65.2,
+   "mv_yi": 4.06,
+   "holders": 2,
+   "researched": false,
+   "signal": 6
+  },
+  "603119": {
+   "code": "603119",
+   "name": "浙江荣泰",
+   "industry": "汽车零部件",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 57.3,
+   "mv_yi": 4.0,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "600863": {
+   "code": "600863",
+   "name": "华能蒙电",
+   "industry": "电力",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 60.9,
+   "mv_yi": 3.94,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "600057": {
+   "code": "600057",
+   "name": "厦门象屿",
+   "industry": "物流",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 42.7,
+   "mv_yi": 3.9,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "600256": {
+   "code": "600256",
+   "name": "广汇能源",
+   "industry": "煤炭开采",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 55.2,
+   "mv_yi": 3.88,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "600970": {
+   "code": "600970",
+   "name": "中材国际",
+   "industry": "专业工程",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 55.1,
+   "mv_yi": 3.84,
+   "holders": 1,
+   "researched": true
+  },
+  "000997": {
+   "code": "000997",
+   "name": "新 大 陆",
+   "industry": "计算机设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 54.0,
+   "mv_yi": 3.73,
+   "holders": 3,
+   "researched": false,
+   "signal": 0
+  },
+  "002158": {
+   "code": "002158",
+   "name": "汉钟精机",
+   "industry": "通用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 65.8,
+   "mv_yi": 3.72,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "002655": {
+   "code": "002655",
+   "name": "共达电声",
+   "industry": "消费电子",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 38.5,
+   "mv_yi": 3.52,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "688630": {
+   "code": "688630",
+   "name": "芯碁微装",
+   "industry": "专用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 40.7,
+   "mv_yi": 3.42,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "002756": {
+   "code": "002756",
+   "name": "永兴材料",
+   "industry": "能源金属",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 56.3,
+   "mv_yi": 3.41,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "301029": {
+   "code": "301029",
+   "name": "怡合达",
+   "industry": "自动化设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 61.9,
+   "mv_yi": 3.4,
+   "holders": 1,
+   "researched": true
+  },
+  "688835": {
+   "code": "688835",
+   "name": "高凯技术",
+   "industry": "自动化设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 55.2,
+   "mv_yi": 3.37,
+   "holders": 2,
+   "researched": false,
+   "signal": 6
+  },
+  "600873": {
+   "code": "600873",
+   "name": "梅花生物",
+   "industry": "化学制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 87.9,
+   "mv_yi": 3.3,
+   "holders": 1,
+   "researched": true
+  },
+  "002294": {
+   "code": "002294",
+   "name": "信立泰",
+   "industry": "化学制药",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 57.6,
+   "mv_yi": 3.22,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "601100": {
+   "code": "601100",
+   "name": "恒立液压",
+   "industry": "工程机械",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 73.1,
+   "mv_yi": 3.21,
+   "holders": 1,
+   "researched": true
+  },
+  "000682": {
+   "code": "000682",
+   "name": "东方电子",
+   "industry": "电网设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 58.0,
+   "mv_yi": 3.19,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "300693": {
+   "code": "300693",
+   "name": "盛弘股份",
+   "industry": "其他电源设备Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 75.4,
+   "mv_yi": 3.13,
+   "holders": 1,
+   "researched": true
+  },
+  "301333": {
+   "code": "301333",
+   "name": "诺思格",
+   "industry": "医疗服务",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 52.6,
+   "mv_yi": 3.13,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "688789": {
+   "code": "688789",
+   "name": "宏华数科",
+   "industry": "专用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 55.2,
+   "mv_yi": 3.12,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "600196": {
+   "code": "600196",
+   "name": "复星医药",
+   "industry": "化学制药",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 45.3,
+   "mv_yi": 3.09,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "300633": {
+   "code": "300633",
+   "name": "开立医疗",
+   "industry": "医疗器械",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 49.6,
+   "mv_yi": 3.08,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "603195": {
+   "code": "603195",
+   "name": "公牛集团",
+   "industry": "家居用品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 86.2,
+   "mv_yi": 3.05,
+   "holders": 1,
+   "researched": true
+  },
+  "688475": {
+   "code": "688475",
+   "name": "萤石网络",
+   "industry": "计算机设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 56.2,
+   "mv_yi": 3.01,
+   "holders": 2,
+   "researched": false,
+   "signal": 6
+  },
+  "688114": {
+   "code": "688114",
+   "name": "华大智造",
+   "industry": "医疗器械",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 26.6,
+   "mv_yi": 2.99,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "002847": {
+   "code": "002847",
+   "name": "盐津铺子",
+   "industry": "休闲食品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 80.1,
+   "mv_yi": 2.97,
+   "holders": 2,
+   "researched": true
+  },
+  "002568": {
+   "code": "002568",
+   "name": "百润股份",
+   "industry": "非白酒",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 62.2,
+   "mv_yi": 2.89,
+   "holders": 1,
+   "researched": true
+  },
+  "688183": {
+   "code": "688183",
+   "name": "生益电子",
+   "industry": "元件",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 44.1,
+   "mv_yi": 2.87,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "300257": {
+   "code": "300257",
+   "name": "开山股份",
+   "industry": "通用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 36.4,
+   "mv_yi": 2.81,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "601702": {
+   "code": "601702",
+   "name": "华峰铝业",
+   "industry": "工业金属",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 72.1,
+   "mv_yi": 2.77,
+   "holders": 3,
+   "researched": false,
+   "signal": 2
+  },
+  "002138": {
+   "code": "002138",
+   "name": "顺络电子",
+   "industry": "元件",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 51.5,
+   "mv_yi": 2.76,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "002430": {
+   "code": "002430",
+   "name": "杭氧股份",
+   "industry": "化学制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 54.8,
+   "mv_yi": 2.75,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "301291": {
+   "code": "301291",
+   "name": "明阳电气",
+   "industry": "电网设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 50.2,
+   "mv_yi": 2.74,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "600862": {
+   "code": "600862",
+   "name": "中航高科",
+   "industry": "航空装备Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 58.6,
+   "mv_yi": 2.71,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "603606": {
+   "code": "603606",
+   "name": "东方电缆",
+   "industry": "电网设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 60.5,
+   "mv_yi": 2.71,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "688617": {
+   "code": "688617",
+   "name": "惠泰医疗",
+   "industry": "医疗器械",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 87.0,
+   "mv_yi": 2.7,
+   "holders": 1,
+   "researched": true
+  },
+  "000921": {
+   "code": "000921",
+   "name": "海信家电",
+   "industry": "白色家电",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 65.3,
+   "mv_yi": 2.66,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "002056": {
+   "code": "002056",
+   "name": "横店东磁",
+   "industry": "光伏设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 71.0,
+   "mv_yi": 2.64,
+   "holders": 1,
+   "researched": true
+  },
+  "300979": {
+   "code": "300979",
+   "name": "华利集团",
+   "industry": "纺织制造",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 80.4,
+   "mv_yi": 2.62,
+   "holders": 2,
+   "researched": true
+  },
+  "603596": {
+   "code": "603596",
+   "name": "伯特利",
+   "industry": "汽车零部件",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 56.6,
+   "mv_yi": 2.57,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "000963": {
+   "code": "000963",
+   "name": "华东医药",
+   "industry": "化学制药",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 71.0,
+   "mv_yi": 2.53,
+   "holders": 1,
+   "researched": true
+  },
+  "600009": {
+   "code": "600009",
+   "name": "上海机场",
+   "industry": "航空机场",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 35.8,
+   "mv_yi": 2.53,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "002215": {
+   "code": "002215",
+   "name": "诺 普 信",
+   "industry": "农化制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 56.6,
+   "mv_yi": 2.48,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "688208": {
+   "code": "688208",
+   "name": "道通科技",
+   "industry": "计算机设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 49.8,
+   "mv_yi": 2.47,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "002558": {
+   "code": "002558",
+   "name": "巨人网络",
+   "industry": "游戏Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 58.2,
+   "mv_yi": 2.46,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "300684": {
+   "code": "300684",
+   "name": "中石科技",
+   "industry": "电子化学品Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 77.0,
+   "mv_yi": 2.43,
+   "holders": 1,
+   "researched": true
+  },
+  "688085": {
+   "code": "688085",
+   "name": "三友医疗",
+   "industry": "医疗器械",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 39.0,
+   "mv_yi": 2.43,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "600415": {
+   "code": "600415",
+   "name": "小商品城",
+   "industry": "一般零售",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 70.0,
+   "mv_yi": 2.42,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "688385": {
+   "code": "688385",
+   "name": "复旦微电",
+   "industry": "半导体",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 39.8,
+   "mv_yi": 2.39,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "688389": {
+   "code": "688389",
+   "name": "普门科技",
+   "industry": "医疗器械",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 70.0,
+   "mv_yi": 2.39,
+   "holders": 1,
+   "researched": true
+  },
+  "688122": {
+   "code": "688122",
+   "name": "西部超导",
+   "industry": "航空装备Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 41.9,
+   "mv_yi": 2.37,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "600315": {
+   "code": "600315",
+   "name": "上海家化",
+   "industry": "化妆品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 41.2,
+   "mv_yi": 2.29,
+   "holders": 2,
+   "researched": false,
+   "signal": -2
+  },
+  "688376": {
+   "code": "688376",
+   "name": "美埃科技",
+   "industry": "环保设备Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 52.3,
+   "mv_yi": 2.27,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "002850": {
+   "code": "002850",
+   "name": "科达利",
+   "industry": "电池",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 53.3,
+   "mv_yi": 2.22,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "600968": {
+   "code": "600968",
+   "name": "海油发展",
+   "industry": "油服工程",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 56.6,
+   "mv_yi": 2.2,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "603379": {
+   "code": "603379",
+   "name": "三美股份",
+   "industry": "化学制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 79.8,
+   "mv_yi": 2.18,
+   "holders": 1,
+   "researched": true
+  },
+  "603871": {
+   "code": "603871",
+   "name": "嘉友国际",
+   "industry": "物流",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 71.5,
+   "mv_yi": 2.16,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "600132": {
+   "code": "600132",
+   "name": "重庆啤酒",
+   "industry": "非白酒",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 82.6,
+   "mv_yi": 2.15,
+   "holders": 1,
+   "researched": true
+  },
+  "603833": {
+   "code": "603833",
+   "name": "欧派家居",
+   "industry": "家居用品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 65.0,
+   "mv_yi": 2.15,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "688677": {
+   "code": "688677",
+   "name": "海泰新光",
+   "industry": "医疗器械",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 60.0,
+   "mv_yi": 2.09,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "300260": {
+   "code": "300260",
+   "name": "新莱应材",
+   "industry": "包装印刷",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 41.5,
+   "mv_yi": 2.07,
+   "holders": 2,
+   "researched": false,
+   "signal": 6
+  },
+  "603067": {
+   "code": "603067",
+   "name": "振华股份",
+   "industry": "化学原料",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 71.0,
+   "mv_yi": 2.04,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "603583": {
+   "code": "603583",
+   "name": "捷昌驱动",
+   "industry": "自动化设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 44.5,
+   "mv_yi": 2.04,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "002895": {
+   "code": "002895",
+   "name": "川恒股份",
+   "industry": "农化制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 66.9,
+   "mv_yi": 2.02,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "300470": {
+   "code": "300470",
+   "name": "中密控股",
+   "industry": "通用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 64.3,
+   "mv_yi": 2.01,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "688083": {
+   "code": "688083",
+   "name": "中望软件",
+   "industry": "软件开发",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 33.0,
+   "mv_yi": 1.99,
+   "holders": 2,
+   "researched": false,
+   "signal": 2
+  },
+  "300012": {
+   "code": "300012",
+   "name": "华测检测",
+   "industry": "专业服务",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 66.1,
+   "mv_yi": 1.98,
+   "holders": 1,
+   "researched": true
+  },
+  "688190": {
+   "code": "688190",
+   "name": "云路股份",
+   "industry": "金属新材料",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 45.1,
+   "mv_yi": 1.95,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "002043": {
+   "code": "002043",
+   "name": "兔 宝 宝",
+   "industry": "装修建材",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 91.1,
+   "mv_yi": 1.94,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "002315": {
+   "code": "002315",
+   "name": "焦点科技",
+   "industry": "互联网电商",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 88.3,
+   "mv_yi": 1.93,
+   "holders": 2,
+   "researched": true
+  },
+  "002452": {
+   "code": "002452",
+   "name": "长高电气",
+   "industry": "电网设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 54.5,
+   "mv_yi": 1.89,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "603568": {
+   "code": "603568",
+   "name": "伟明环保",
+   "industry": "环境治理",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 64.7,
+   "mv_yi": 1.86,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "002049": {
+   "code": "002049",
+   "name": "紫光国微",
+   "industry": "半导体",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 58.3,
+   "mv_yi": 1.84,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "300957": {
+   "code": "300957",
+   "name": "贝泰妮",
+   "industry": "化妆品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 57.1,
+   "mv_yi": 1.84,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "600125": {
+   "code": "600125",
+   "name": "铁龙物流",
+   "industry": "铁路公路",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 46.2,
+   "mv_yi": 1.84,
+   "holders": 2,
+   "researched": false,
+   "signal": 4
+  },
+  "002466": {
+   "code": "002466",
+   "name": "天齐锂业",
+   "industry": "能源金属",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 40.5,
+   "mv_yi": 1.82,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "600710": {
+   "code": "600710",
+   "name": "苏美达",
+   "industry": "贸易Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 49.9,
+   "mv_yi": 1.77,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "300969": {
+   "code": "300969",
+   "name": "恒帅股份",
+   "industry": "汽车零部件",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 60.8,
+   "mv_yi": 1.76,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "688486": {
+   "code": "688486",
+   "name": "龙迅股份",
+   "industry": "半导体",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 55.8,
+   "mv_yi": 1.76,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "688768": {
+   "code": "688768",
+   "name": "容知日新",
+   "industry": "通用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 38.6,
+   "mv_yi": 1.72,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "002643": {
+   "code": "002643",
+   "name": "万润股份",
+   "industry": "电子化学品Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 51.4,
+   "mv_yi": 1.63,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "002986": {
+   "code": "002986",
+   "name": "宇新股份",
+   "industry": "炼化及贸易",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 43.8,
+   "mv_yi": 1.62,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "688087": {
+   "code": "688087",
+   "name": "英科再生",
+   "industry": "家居用品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "dir_weight": 0,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 45.5,
+   "mv_yi": 1.61,
+   "holders": 2,
+   "researched": false,
+   "signal": 0
+  },
+  "688568": {
+   "code": "688568",
+   "name": "中科星图",
+   "industry": "IT服务Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 26.9,
+   "mv_yi": 1.61,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "002096": {
+   "code": "002096",
+   "name": "易普力",
+   "industry": "化学制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 62.1,
+   "mv_yi": 1.59,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "688433": {
+   "code": "688433",
+   "name": "华曙高科",
+   "industry": "通用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 33.7,
+   "mv_yi": 1.58,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "688363": {
+   "code": "688363",
+   "name": "华熙生物",
+   "industry": "医疗美容",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 41.9,
+   "mv_yi": 1.54,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "002410": {
+   "code": "002410",
+   "name": "广联达",
+   "industry": "软件开发",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 46.5,
+   "mv_yi": 1.52,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "603393": {
+   "code": "603393",
+   "name": "新天然气",
+   "industry": "油气开采Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 63.2,
+   "mv_yi": 1.5,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "000690": {
+   "code": "000690",
+   "name": "宝新能源",
+   "industry": "电力",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 50.0,
+   "mv_yi": 1.49,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "605183": {
+   "code": "605183",
+   "name": "确成股份",
+   "industry": "橡胶",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 65.2,
+   "mv_yi": 1.48,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "002379": {
+   "code": "002379",
+   "name": "宏桥控股",
+   "industry": "工业金属",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 86.6,
+   "mv_yi": 1.47,
+   "holders": 1,
+   "researched": true
+  },
+  "002884": {
+   "code": "002884",
+   "name": "凌霄泵业",
+   "industry": "通用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 85.9,
+   "mv_yi": 1.42,
+   "holders": 1,
+   "researched": true
+  },
+  "301373": {
+   "code": "301373",
+   "name": "凌玮科技",
+   "industry": "化学制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 61.9,
+   "mv_yi": 1.42,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "000688": {
+   "code": "000688",
+   "name": "国城矿业",
+   "industry": "小金属",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 66.6,
+   "mv_yi": 1.4,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "601975": {
+   "code": "601975",
+   "name": "招商南油",
+   "industry": "航运港口",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 72.9,
+   "mv_yi": 1.4,
+   "holders": 1,
+   "researched": true
+  },
+  "002891": {
+   "code": "002891",
+   "name": "中宠股份",
+   "industry": "饲料",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 49.6,
+   "mv_yi": 1.39,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "002911": {
+   "code": "002911",
+   "name": "佛燃能源",
+   "industry": "燃气Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 68.4,
+   "mv_yi": 1.39,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "301369": {
+   "code": "301369",
+   "name": "联动科技",
+   "industry": "半导体",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 26.1,
+   "mv_yi": 1.38,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "601098": {
+   "code": "601098",
+   "name": "中南传媒",
+   "industry": "出版",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 51.1,
+   "mv_yi": 1.38,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "002003": {
+   "code": "002003",
+   "name": "伟星股份",
+   "industry": "纺织制造",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 66.1,
+   "mv_yi": 1.37,
+   "holders": 1,
+   "researched": true
+  },
+  "301479": {
+   "code": "301479",
+   "name": "弘景光电",
+   "industry": "光学光电子",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 72.2,
+   "mv_yi": 1.36,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "601137": {
+   "code": "601137",
+   "name": "博威合金",
+   "industry": "金属新材料",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 32.1,
+   "mv_yi": 1.36,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "600236": {
+   "code": "600236",
+   "name": "桂冠电力",
+   "industry": "电力",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 67.6,
+   "mv_yi": 1.34,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "601101": {
+   "code": "601101",
+   "name": "昊华能源",
+   "industry": "煤炭开采",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 48.0,
+   "mv_yi": 1.34,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "600861": {
+   "code": "600861",
+   "name": "北京人力",
+   "industry": "专业服务",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 48.8,
+   "mv_yi": 1.33,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "603927": {
+   "code": "603927",
+   "name": "中科软",
+   "industry": "软件开发",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 48.8,
+   "mv_yi": 1.32,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "605016": {
+   "code": "605016",
+   "name": "百龙创园",
+   "industry": "化学制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 81.6,
+   "mv_yi": 1.3,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "000848": {
+   "code": "000848",
+   "name": "承德露露",
+   "industry": "饮料乳品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 88.3,
+   "mv_yi": 1.27,
+   "holders": 1,
+   "researched": true
+  },
+  "603699": {
+   "code": "603699",
+   "name": "纽威股份",
+   "industry": "通用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 77.6,
+   "mv_yi": 1.23,
+   "holders": 1,
+   "researched": true
+  },
+  "000708": {
+   "code": "000708",
+   "name": "中信特钢",
+   "industry": "特钢Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 62.0,
+   "mv_yi": 1.21,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "301489": {
+   "code": "301489",
+   "name": "思泉新材",
+   "industry": "电子化学品Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 50.5,
+   "mv_yi": 1.18,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "688785": {
+   "code": "688785",
+   "name": "恒运昌",
+   "industry": "半导体",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 78.1,
+   "mv_yi": 1.18,
+   "holders": 1,
+   "researched": true
+  },
+  "688543": {
+   "code": "688543",
+   "name": "国科军工",
+   "industry": "地面兵装Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 55.8,
+   "mv_yi": 1.12,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "301165": {
+   "code": "301165",
+   "name": "锐捷网络",
+   "industry": "通信设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 55.2,
+   "mv_yi": 1.1,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "603351": {
+   "code": "603351",
+   "name": "威尔药业",
+   "industry": "化学制药",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 56.2,
+   "mv_yi": 1.07,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "000786": {
+   "code": "000786",
+   "name": "北新建材",
+   "industry": "装修建材",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 72.8,
+   "mv_yi": 1.06,
+   "holders": 1,
+   "researched": true
+  },
+  "001280": {
+   "code": "001280",
+   "name": "中国铀业",
+   "industry": "小金属",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 52.6,
+   "mv_yi": 1.06,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "688563": {
+   "code": "688563",
+   "name": "航材股份",
+   "industry": "航空装备Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 36.0,
+   "mv_yi": 1.05,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "600033": {
+   "code": "600033",
+   "name": "福建高速",
+   "industry": "铁路公路",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 59.0,
+   "mv_yi": 1.04,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "000526": {
+   "code": "000526",
+   "name": "学大教育",
+   "industry": "教育",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 64.8,
+   "mv_yi": 0.99,
+   "holders": 1,
+   "researched": true
+  },
+  "301392": {
+   "code": "301392",
+   "name": "汇成真空",
+   "industry": "专用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 46.5,
+   "mv_yi": 0.99,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "002034": {
+   "code": "002034",
+   "name": "旺能环境",
+   "industry": "环境治理",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 50.2,
+   "mv_yi": 0.96,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "301162": {
+   "code": "301162",
+   "name": "国能日新",
+   "industry": "软件开发",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 43.8,
+   "mv_yi": 0.96,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "601139": {
+   "code": "601139",
+   "name": "深圳燃气",
+   "industry": "燃气Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 44.6,
+   "mv_yi": 0.96,
+   "holders": 2,
+   "researched": false,
+   "signal": 6
+  },
+  "300827": {
+   "code": "300827",
+   "name": "上能电气",
+   "industry": "光伏设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 43.0,
+   "mv_yi": 0.93,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "603619": {
+   "code": "603619",
+   "name": "中曼石油",
+   "industry": "油气开采Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 65.4,
+   "mv_yi": 0.93,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "601958": {
+   "code": "601958",
+   "name": "金钼股份",
+   "industry": "小金属",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 93.1,
+   "mv_yi": 0.92,
+   "holders": 1,
+   "researched": true
+  },
+  "000089": {
+   "code": "000089",
+   "name": "深圳机场",
+   "industry": "航空机场",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 32.4,
+   "mv_yi": 0.9,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "688160": {
+   "code": "688160",
+   "name": "步科股份",
+   "industry": "自动化设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 42.6,
+   "mv_yi": 0.9,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "301717": {
+   "code": "301717",
+   "name": "超纯应材",
+   "industry": "半导体",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 80.1,
+   "mv_yi": 0.89,
+   "holders": 1,
+   "researched": true
+  },
+  "603530": {
+   "code": "603530",
+   "name": "神马电力",
+   "industry": "电网设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 48.7,
+   "mv_yi": 0.88,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "002956": {
+   "code": "002956",
+   "name": "西麦食品",
+   "industry": "休闲食品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 49.6,
+   "mv_yi": 0.87,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "300685": {
+   "code": "300685",
+   "name": "艾德生物",
+   "industry": "医疗器械",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 80.1,
+   "mv_yi": 0.87,
+   "holders": 1,
+   "researched": true
+  },
+  "003010": {
+   "code": "003010",
+   "name": "若羽臣",
+   "industry": "互联网电商",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 61.4,
+   "mv_yi": 0.85,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "605098": {
+   "code": "605098",
+   "name": "行动教育",
+   "industry": "教育",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 86.7,
+   "mv_yi": 0.85,
+   "holders": 1,
+   "researched": true
+  },
+  "002351": {
+   "code": "002351",
+   "name": "漫步者",
+   "industry": "消费电子",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 68.0,
+   "mv_yi": 0.78,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "600559": {
+   "code": "600559",
+   "name": "老白干酒",
+   "industry": "白酒Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 54.8,
+   "mv_yi": 0.77,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "001286": {
+   "code": "001286",
+   "name": "陕西能源",
+   "industry": "电力",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 55.8,
+   "mv_yi": 0.76,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "688283": {
+   "code": "688283",
+   "name": "坤恒顺维",
+   "industry": "通信设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 41.1,
+   "mv_yi": 0.74,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "002697": {
+   "code": "002697",
+   "name": "红旗连锁",
+   "industry": "一般零售",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 62.6,
+   "mv_yi": 0.73,
+   "holders": 1,
+   "researched": true
+  },
+  "603590": {
+   "code": "603590",
+   "name": "康辰药业",
+   "industry": "生物制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 40.4,
+   "mv_yi": 0.71,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "002372": {
+   "code": "002372",
+   "name": "伟星新材",
+   "industry": "装修建材",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 89.1,
+   "mv_yi": 0.66,
+   "holders": 1,
+   "researched": true
+  },
+  "601512": {
+   "code": "601512",
+   "name": "中新集团",
+   "industry": "房地产开发",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 44.9,
+   "mv_yi": 0.66,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "003018": {
+   "code": "003018",
+   "name": "金富科技",
+   "industry": "包装印刷",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 45.5,
+   "mv_yi": 0.65,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "301270": {
+   "code": "301270",
+   "name": "汉仪股份",
+   "industry": "软件开发",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 37.0,
+   "mv_yi": 0.65,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "301078": {
+   "code": "301078",
+   "name": "孩子王",
+   "industry": "专业连锁Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 39.1,
+   "mv_yi": 0.64,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "301603": {
+   "code": "301603",
+   "name": "乔锋智能",
+   "industry": "通用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 43.2,
+   "mv_yi": 0.64,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "301608": {
+   "code": "301608",
+   "name": "博实结",
+   "industry": "计算机设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 61.4,
+   "mv_yi": 0.63,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "603285": {
+   "code": "603285",
+   "name": "键邦股份",
+   "industry": "化学制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 78.1,
+   "mv_yi": 0.63,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "002469": {
+   "code": "002469",
+   "name": "三维化学",
+   "industry": "化学原料",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 60.4,
+   "mv_yi": 0.62,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "600694": {
+   "code": "600694",
+   "name": "大商股份",
+   "industry": "一般零售",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 44.9,
+   "mv_yi": 0.62,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "000869": {
+   "code": "000869",
+   "name": "张  裕Ａ",
+   "industry": "非白酒",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 42.1,
+   "mv_yi": 0.58,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "688628": {
+   "code": "688628",
+   "name": "优利德",
+   "industry": "通用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 52.5,
+   "mv_yi": 0.58,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "000498": {
+   "code": "000498",
+   "name": "山东路桥",
+   "industry": "基础建设",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 28.3,
+   "mv_yi": 0.57,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "300695": {
+   "code": "300695",
+   "name": "兆丰股份",
+   "industry": "汽车零部件",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 46.2,
+   "mv_yi": 0.57,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "600763": {
+   "code": "600763",
+   "name": "通策医疗",
+   "industry": "医疗服务",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 61.5,
+   "mv_yi": 0.57,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "603967": {
+   "code": "603967",
+   "name": "中创物流",
+   "industry": "物流",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 52.0,
+   "mv_yi": 0.57,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "688125": {
+   "code": "688125",
+   "name": "安达智能",
+   "industry": "自动化设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 21.2,
+   "mv_yi": 0.57,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "000027": {
+   "code": "000027",
+   "name": "深圳能源",
+   "industry": "电力",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 25.9,
+   "mv_yi": 0.56,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "600035": {
+   "code": "600035",
+   "name": "楚天高速",
+   "industry": "铁路公路",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 52.7,
+   "mv_yi": 0.56,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "603199": {
+   "code": "603199",
+   "name": "九华旅游",
+   "industry": "旅游及景区",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 57.3,
+   "mv_yi": 0.56,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "688665": {
+   "code": "688665",
+   "name": "四方光电",
+   "industry": "通用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 49.4,
+   "mv_yi": 0.56,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "603889": {
+   "code": "603889",
+   "name": "新澳股份",
+   "industry": "纺织制造",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 48.7,
+   "mv_yi": 0.55,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "600004": {
+   "code": "600004",
+   "name": "白云机场",
+   "industry": "航空机场",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 43.7,
+   "mv_yi": 0.54,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "688550": {
+   "code": "688550",
+   "name": "瑞联新材",
+   "industry": "电子化学品Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 67.9,
+   "mv_yi": 0.53,
+   "holders": 1,
+   "researched": true
+  },
+  "002507": {
+   "code": "002507",
+   "name": "涪陵榨菜",
+   "industry": "调味发酵品Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 59.2,
+   "mv_yi": 0.52,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "002668": {
+   "code": "002668",
+   "name": "TCL智家",
+   "industry": "白色家电",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 66.8,
+   "mv_yi": 0.52,
+   "holders": 1,
+   "researched": true
+  },
+  "601033": {
+   "code": "601033",
+   "name": "永兴股份",
+   "industry": "环境治理",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 46.7,
+   "mv_yi": 0.52,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "603689": {
+   "code": "603689",
+   "name": "皖天然气",
+   "industry": "燃气Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 54.2,
+   "mv_yi": 0.52,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "603970": {
+   "code": "603970",
+   "name": "中农立华",
+   "industry": "农化制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 55.2,
+   "mv_yi": 0.52,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "603983": {
+   "code": "603983",
+   "name": "丸美生物",
+   "industry": "化妆品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 41.5,
+   "mv_yi": 0.51,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "001205": {
+   "code": "001205",
+   "name": "盛航股份",
+   "industry": "航运港口",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 40.5,
+   "mv_yi": 0.5,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "002035": {
+   "code": "002035",
+   "name": "华帝股份",
+   "industry": "厨卫电器",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 54.0,
+   "mv_yi": 0.5,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "603600": {
+   "code": "603600",
+   "name": "永艺股份",
+   "industry": "家居用品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 52.5,
+   "mv_yi": 0.48,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "600729": {
+   "code": "600729",
+   "name": "重百集团",
+   "industry": "一般零售",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 62.6,
+   "mv_yi": 0.47,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "600780": {
+   "code": "600780",
+   "name": "通宝能源",
+   "industry": "电力",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 62.0,
+   "mv_yi": 0.47,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "600987": {
+   "code": "600987",
+   "name": "航民股份",
+   "industry": "纺织制造",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 61.7,
+   "mv_yi": 0.47,
+   "holders": 1,
+   "researched": true
+  },
+  "605050": {
+   "code": "605050",
+   "name": "福然德",
+   "industry": "物流",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 24.5,
+   "mv_yi": 0.47,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "688813": {
+   "code": "688813",
+   "name": "泰金新能",
+   "industry": "专用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 57.2,
+   "mv_yi": 0.47,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "000550": {
+   "code": "000550",
+   "name": "江铃汽车",
+   "industry": "商用车",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 49.2,
+   "mv_yi": 0.46,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "603611": {
+   "code": "603611",
+   "name": "诺力股份",
+   "industry": "工程机械",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 65.0,
+   "mv_yi": 0.46,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "002332": {
+   "code": "002332",
+   "name": "仙琚制药",
+   "industry": "化学制药",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 57.4,
+   "mv_yi": 0.44,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "603992": {
+   "code": "603992",
+   "name": "松霖科技",
+   "industry": "家居用品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 55.7,
+   "mv_yi": 0.41,
+   "holders": 1,
+   "researched": false,
+   "signal": 4
+  },
+  "300547": {
+   "code": "300547",
+   "name": "川环科技",
+   "industry": "汽车零部件",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 59.9,
+   "mv_yi": 0.39,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "601811": {
+   "code": "601811",
+   "name": "新华文轩",
+   "industry": "出版",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 65.5,
+   "mv_yi": 0.39,
+   "holders": 1,
+   "researched": true
+  },
+  "301413": {
+   "code": "301413",
+   "name": "安培龙",
+   "industry": "通用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 39.4,
+   "mv_yi": 0.38,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "000888": {
+   "code": "000888",
+   "name": "峨眉山Ａ",
+   "industry": "旅游及景区",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 52.7,
+   "mv_yi": 0.37,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "000036": {
+   "code": "000036",
+   "name": "华联控股",
+   "industry": "房地产开发",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 38.1,
+   "mv_yi": 0.35,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "002448": {
+   "code": "002448",
+   "name": "中原内配",
+   "industry": "汽车零部件",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 41.2,
+   "mv_yi": 0.35,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "300858": {
+   "code": "300858",
+   "name": "科拓生物",
+   "industry": "化学制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 54.6,
+   "mv_yi": 0.35,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "688698": {
+   "code": "688698",
+   "name": "伟创电气",
+   "industry": "自动化设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 46.8,
+   "mv_yi": 0.34,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "301158": {
+   "code": "301158",
+   "name": "德石股份",
+   "industry": "专用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 46.6,
+   "mv_yi": 0.33,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "601228": {
+   "code": "601228",
+   "name": "广州港",
+   "industry": "航运港口",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 33.0,
+   "mv_yi": 0.33,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "603279": {
+   "code": "603279",
+   "name": "景津装备",
+   "industry": "通用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 69.6,
+   "mv_yi": 0.32,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "002033": {
+   "code": "002033",
+   "name": "丽江股份",
+   "industry": "旅游及景区",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 51.1,
+   "mv_yi": 0.31,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "603027": {
+   "code": "603027",
+   "name": "千禾味业",
+   "industry": "调味发酵品Ⅱ",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 59.8,
+   "mv_yi": 0.29,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "300636": {
+   "code": "300636",
+   "name": "同和药业",
+   "industry": "化学制药",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 46.3,
+   "mv_yi": 0.27,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "600814": {
+   "code": "600814",
+   "name": "杭州解百",
+   "industry": "一般零售",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 52.4,
+   "mv_yi": 0.27,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "603587": {
+   "code": "603587",
+   "name": "地素时尚",
+   "industry": "服装家纺",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 61.8,
+   "mv_yi": 0.26,
+   "holders": 1,
+   "researched": true
+  },
+  "603868": {
+   "code": "603868",
+   "name": "飞科电器",
+   "industry": "小家电",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "dir_weight": 2,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 78.3,
+   "mv_yi": 0.26,
+   "holders": 1,
+   "researched": true
+  },
+  "300416": {
+   "code": "300416",
+   "name": "苏试试验",
+   "industry": "专业服务",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 52.1,
+   "mv_yi": 0.25,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "001221": {
+   "code": "001221",
+   "name": "悍高集团",
+   "industry": "家居用品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 86.9,
+   "mv_yi": 0.24,
+   "holders": 1,
+   "researched": true
+  },
+  "605166": {
+   "code": "605166",
+   "name": "聚合顺",
+   "industry": "化学纤维",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 55.5,
+   "mv_yi": 0.24,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "001248": {
+   "code": "001248",
+   "name": "华润新能源",
+   "industry": "电力",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 44.5,
+   "mv_yi": 0.23,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "300824": {
+   "code": "300824",
+   "name": "北鼎股份",
+   "industry": "小家电",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 61.6,
+   "mv_yi": 0.18,
+   "holders": 1,
+   "researched": true
+  },
+  "603808": {
+   "code": "603808",
+   "name": "歌力思",
+   "industry": "服装家纺",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 45.4,
+   "mv_yi": 0.18,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "300861": {
+   "code": "300861",
+   "name": "美畅股份",
+   "industry": "通用设备",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 49.1,
+   "mv_yi": 0.17,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "301535": {
+   "code": "301535",
+   "name": "浙江华远",
+   "industry": "汽车零部件",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 46.8,
+   "mv_yi": 0.17,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "001396": {
+   "code": "001396",
+   "name": "誉帆科技",
+   "industry": "专业服务",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 47.2,
+   "mv_yi": 0.16,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "301207": {
+   "code": "301207",
+   "name": "华兰疫苗",
+   "industry": "生物制品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 45.3,
+   "mv_yi": 0.15,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "002763": {
+   "code": "002763",
+   "name": "汇洁股份",
+   "industry": "服装家纺",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 49.4,
+   "mv_yi": 0.13,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "301276": {
+   "code": "301276",
+   "name": "嘉曼服饰",
+   "industry": "服装家纺",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 47.2,
+   "mv_yi": 0.13,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "603136": {
+   "code": "603136",
+   "name": "天目湖",
+   "industry": "旅游及景区",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 54.1,
+   "mv_yi": 0.13,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "603848": {
+   "code": "603848",
+   "name": "好太太",
+   "industry": "家居用品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 52.0,
+   "mv_yi": 0.13,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "603193": {
+   "code": "603193",
+   "name": "润本股份",
+   "industry": "个护用品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 73.5,
+   "mv_yi": 0.12,
+   "holders": 1,
+   "researched": true
+  },
+  "603013": {
+   "code": "603013",
+   "name": "亚普股份",
+   "industry": "汽车零部件",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 60.2,
+   "mv_yi": 0.1,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "301371": {
+   "code": "301371",
+   "name": "敷尔佳",
+   "industry": "化妆品",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "dir_weight": -1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 62.0,
+   "mv_yi": 0.09,
+   "holders": 1,
+   "researched": false,
+   "signal": -2
+  },
+  "603230": {
+   "code": "603230",
+   "name": "内蒙新华",
+   "industry": "出版",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "dir_weight": 3,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 55.5,
+   "mv_yi": 0.06,
+   "holders": 1,
+   "researched": false,
+   "signal": 6
+  },
+  "601088": {
+   "code": "601088",
+   "name": "中国神华",
+   "industry": "煤炭开采",
+   "entities": [
+    "证金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 66.0,
+   "mv_yi": 208.74,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "600795": {
+   "code": "600795",
+   "name": "国电电力",
+   "industry": "电力",
+   "entities": [
+    "证金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 40.2,
+   "mv_yi": 47.9,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "601601": {
+   "code": "601601",
+   "name": "中国太保",
+   "industry": "保险Ⅱ",
+   "entities": [
+    "证金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 80.6,
+   "mv_yi": 43.82,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "000858": {
+   "code": "000858",
+   "name": "五 粮 液",
+   "industry": "白酒Ⅱ",
+   "entities": [
+    "证金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 80.9,
+   "mv_yi": 43.76,
+   "holders": 1,
+   "researched": true
+  },
+  "601898": {
+   "code": "601898",
+   "name": "中煤能源",
+   "industry": "煤炭开采",
+   "entities": [
+    "证金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 61.8,
+   "mv_yi": 28.19,
+   "holders": 1,
+   "researched": false,
+   "signal": 2
+  },
+  "000651": {
+   "code": "000651",
+   "name": "格力电器",
+   "industry": "白色家电",
+   "entities": [
+    "证金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 79.1,
+   "mv_yi": 27.47,
+   "holders": 1,
+   "researched": true
+  },
+  "000568": {
+   "code": "000568",
+   "name": "泸州老窖",
+   "industry": "白酒Ⅱ",
+   "entities": [
+    "证金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "dir_weight": 1,
+   "tier": 1,
+   "stage": "潜在优质",
+   "quality_score": 89.7,
+   "mv_yi": 16.06,
+   "holders": 1,
+   "researched": true
+  }
+ },
+ "low_priority": [
+  {
+   "code": "601939",
+   "name": "建设银行",
+   "stage": "初筛观察",
+   "entities": [
+    "汇金",
+    "证金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 59.4,
+   "mv_yi": 16097.14
+  },
+  {
+   "code": "601988",
+   "name": "中国银行",
+   "stage": "初筛观察",
+   "entities": [
+    "汇金",
+    "证金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 55.0,
+   "mv_yi": 13361.95
+  },
+  {
+   "code": "601288",
+   "name": "农业银行",
+   "stage": "初筛观察",
+   "entities": [
+    "汇金",
+    "社保",
+    "证金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 57.9,
+   "mv_yi": 11647.42
+  },
+  {
+   "code": "601398",
+   "name": "工商银行",
+   "stage": "初筛观察",
+   "entities": [
+    "汇金",
+    "社保",
+    "证金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 56.7,
+   "mv_yi": 11572.66
+  },
+  {
+   "code": "601328",
+   "name": "交通银行",
+   "stage": "初筛观察",
+   "entities": [
+    "社保",
+    "证金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 53.9,
+   "mv_yi": 1040.83
+  },
+  {
+   "code": "601995",
+   "name": "中金公司",
+   "stage": "初筛观察",
+   "entities": [
+    "汇金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 47.1,
+   "mv_yi": 593.04
+  },
+  {
+   "code": "601066",
+   "name": "中信建投",
+   "stage": "初筛观察",
+   "entities": [
+    "汇金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 43.6,
+   "mv_yi": 549.51
+  },
+  {
+   "code": "000166",
+   "name": "申万宏源",
+   "stage": "初筛观察",
+   "entities": [
+    "汇金",
+    "证金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 38.0,
+   "mv_yi": 247.72
+  },
+  {
+   "code": "688981",
+   "name": "中芯国际",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 32.1,
+   "mv_yi": 133.15
+  },
+  {
+   "code": "688702",
+   "name": "盛科通信-U",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 14.0,
+   "mv_yi": 115.35
+  },
+  {
+   "code": "688126",
+   "name": "沪硅产业",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 7.9,
+   "mv_yi": 113.38
+  },
+  {
+   "code": "688347",
+   "name": "华虹宏力",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 30.5,
+   "mv_yi": 100.5
+  },
+  {
+   "code": "688012",
+   "name": "中微公司",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 44.1,
+   "mv_yi": 90.19
+  },
+  {
+   "code": "601998",
+   "name": "中信银行",
+   "stage": "初筛观察",
+   "entities": [
+    "汇金",
+    "证金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 57.0,
+   "mv_yi": 82.97
+  },
+  {
+   "code": "688549",
+   "name": "中巨芯-U",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 35.7,
+   "mv_yi": 81.55
+  },
+  {
+   "code": "601901",
+   "name": "方正证券",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 37.8,
+   "mv_yi": 75.56
+  },
+  {
+   "code": "688525",
+   "name": "佰维存储",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 16.9,
+   "mv_yi": 45.28
+  },
+  {
+   "code": "688521",
+   "name": "芯原股份",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 9.2,
+   "mv_yi": 45.14
+  },
+  {
+   "code": "002736",
+   "name": "国信证券",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 46.5,
+   "mv_yi": 44.76
+  },
+  {
+   "code": "002156",
+   "name": "通富微电",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 29.7,
+   "mv_yi": 42.27
+  },
+  {
+   "code": "688172",
+   "name": "燕东微",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 28.7,
+   "mv_yi": 31.78
+  },
+  {
+   "code": "601857",
+   "name": "中国石油",
+   "stage": "初筛观察",
+   "entities": [
+    "证金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 57.3,
+   "mv_yi": 27.14
+  },
+  {
+   "code": "600460",
+   "name": "士兰微",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 26.2,
+   "mv_yi": 26.75
+  },
+  {
+   "code": "301308",
+   "name": "江波龙",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 16.5,
+   "mv_yi": 26.35
+  },
+  {
+   "code": "601668",
+   "name": "中国建筑",
+   "stage": "初筛观察",
+   "entities": [
+    "汇金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 26.8,
+   "mv_yi": 25.32
+  },
+  {
+   "code": "688213",
+   "name": "思特威-W",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 22.2,
+   "mv_yi": 23.6
+  },
+  {
+   "code": "600584",
+   "name": "长电科技",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 37.6,
+   "mv_yi": 23.0
+  },
+  {
+   "code": "600028",
+   "name": "中国石化",
+   "stage": "初筛观察",
+   "entities": [
+    "证金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 40.6,
+   "mv_yi": 22.51
+  },
+  {
+   "code": "002938",
+   "name": "鹏鼎控股",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 58.8,
+   "mv_yi": 21.48
+  },
+  {
+   "code": "600177",
+   "name": "雅戈尔",
+   "stage": "初筛观察",
+   "entities": [
+    "证金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 34.4,
+   "mv_yi": 21.04
+  },
+  {
+   "code": "300672",
+   "name": "国科微",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金",
+    "社保"
+   ],
+   "directions": [
+    "不变",
+    "减少"
+   ],
+   "quality_score": 27.2,
+   "mv_yi": 16.43
+  },
+  {
+   "code": "000776",
+   "name": "广发证券",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 46.2,
+   "mv_yi": 15.9
+  },
+  {
+   "code": "600060",
+   "name": "海信视像",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 53.0,
+   "mv_yi": 14.76
+  },
+  {
+   "code": "600352",
+   "name": "浙江龙盛",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 42.7,
+   "mv_yi": 13.27
+  },
+  {
+   "code": "002436",
+   "name": "兴森科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 26.7,
+   "mv_yi": 12.54
+  },
+  {
+   "code": "002078",
+   "name": "太阳纸业",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 48.5,
+   "mv_yi": 12.31
+  },
+  {
+   "code": "300136",
+   "name": "信维通信",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 45.8,
+   "mv_yi": 12.3
+  },
+  {
+   "code": "600585",
+   "name": "海螺水泥",
+   "stage": "初筛观察",
+   "entities": [
+    "汇金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 49.9,
+   "mv_yi": 12.04
+  },
+  {
+   "code": "002185",
+   "name": "华天科技",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 29.5,
+   "mv_yi": 11.94
+  },
+  {
+   "code": "688025",
+   "name": "杰普特",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 42.7,
+   "mv_yi": 11.74
+  },
+  {
+   "code": "002180",
+   "name": "奔图科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 17.0,
+   "mv_yi": 11.49
+  },
+  {
+   "code": "603268",
+   "name": "恒力重工",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 8.7,
+   "mv_yi": 11.48
+  },
+  {
+   "code": "601377",
+   "name": "兴业证券",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 36.0,
+   "mv_yi": 10.94
+  },
+  {
+   "code": "688035",
+   "name": "德邦科技",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 34.7,
+   "mv_yi": 10.85
+  },
+  {
+   "code": "600104",
+   "name": "上汽集团",
+   "stage": "初筛观察",
+   "entities": [
+    "汇金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 37.0,
+   "mv_yi": 10.73
+  },
+  {
+   "code": "001979",
+   "name": "招商蛇口",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 32.1,
+   "mv_yi": 10.27
+  },
+  {
+   "code": "600015",
+   "name": "华夏银行",
+   "stage": "初筛观察",
+   "entities": [
+    "汇金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 53.7,
+   "mv_yi": 10.24
+  },
+  {
+   "code": "600048",
+   "name": "保利发展",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 26.1,
+   "mv_yi": 9.98
+  },
+  {
+   "code": "601390",
+   "name": "中国中铁",
+   "stage": "初筛观察",
+   "entities": [
+    "汇金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 34.5,
+   "mv_yi": 9.98
+  },
+  {
+   "code": "600958",
+   "name": "东方证券",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 35.3,
+   "mv_yi": 9.96
+  },
+  {
+   "code": "001287",
+   "name": "中电港",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金",
+    "社保"
+   ],
+   "directions": [
+    "减少",
+    "增加"
+   ],
+   "quality_score": 12.1,
+   "mv_yi": 9.46
+  },
+  {
+   "code": "603345",
+   "name": "安井食品",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 53.7,
+   "mv_yi": 9.33
+  },
+  {
+   "code": "000725",
+   "name": "京东方Ａ",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 38.6,
+   "mv_yi": 8.87
+  },
+  {
+   "code": "605376",
+   "name": "博迁新材",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 40.9,
+   "mv_yi": 8.4
+  },
+  {
+   "code": "601186",
+   "name": "中国铁建",
+   "stage": "初筛观察",
+   "entities": [
+    "汇金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 22.4,
+   "mv_yi": 8.34
+  },
+  {
+   "code": "000415",
+   "name": "渤海租赁",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 26.4,
+   "mv_yi": 8.14
+  },
+  {
+   "code": "601233",
+   "name": "桐昆股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 34.5,
+   "mv_yi": 8.12
+  },
+  {
+   "code": "300814",
+   "name": "中富电路",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 28.2,
+   "mv_yi": 8.06
+  },
+  {
+   "code": "300236",
+   "name": "上海新阳",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 49.5,
+   "mv_yi": 7.83
+  },
+  {
+   "code": "601886",
+   "name": "江河集团",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 36.7,
+   "mv_yi": 7.34
+  },
+  {
+   "code": "002271",
+   "name": "东方雨虹",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 36.6,
+   "mv_yi": 7.16
+  },
+  {
+   "code": "000729",
+   "name": "燕京啤酒",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 46.9,
+   "mv_yi": 6.94
+  },
+  {
+   "code": "600282",
+   "name": "南钢股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 43.5,
+   "mv_yi": 6.45
+  },
+  {
+   "code": "605196",
+   "name": "华通线缆",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 23.7,
+   "mv_yi": 6.36
+  },
+  {
+   "code": "600711",
+   "name": "盛屯矿业",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 48.1,
+   "mv_yi": 6.19
+  },
+  {
+   "code": "002299",
+   "name": "圣农发展",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 50.4,
+   "mv_yi": 5.72
+  },
+  {
+   "code": "601111",
+   "name": "中国国航",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 11.7,
+   "mv_yi": 5.54
+  },
+  {
+   "code": "002281",
+   "name": "光迅科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 44.0,
+   "mv_yi": 5.52
+  },
+  {
+   "code": "300083",
+   "name": "创世纪",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 26.4,
+   "mv_yi": 5.49
+  },
+  {
+   "code": "300207",
+   "name": "欣旺达",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 30.7,
+   "mv_yi": 5.47
+  },
+  {
+   "code": "002541",
+   "name": "鸿路钢构",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 32.8,
+   "mv_yi": 5.38
+  },
+  {
+   "code": "600801",
+   "name": "华新建材",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 49.9,
+   "mv_yi": 5.13
+  },
+  {
+   "code": "601877",
+   "name": "正泰电器",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 42.3,
+   "mv_yi": 5.1
+  },
+  {
+   "code": "000629",
+   "name": "钒钛股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 34.3,
+   "mv_yi": 4.9
+  },
+  {
+   "code": "300277",
+   "name": "汽轮科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 27.1,
+   "mv_yi": 4.84
+  },
+  {
+   "code": "300115",
+   "name": "长盈精密",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 28.9,
+   "mv_yi": 4.76
+  },
+  {
+   "code": "688052",
+   "name": "纳芯微",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 12.5,
+   "mv_yi": 4.73
+  },
+  {
+   "code": "300593",
+   "name": "新雷能",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 11.3,
+   "mv_yi": 4.62
+  },
+  {
+   "code": "002859",
+   "name": "洁美科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 39.9,
+   "mv_yi": 4.61
+  },
+  {
+   "code": "002440",
+   "name": "闰土股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 52.6,
+   "mv_yi": 4.56
+  },
+  {
+   "code": "603599",
+   "name": "广信股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 55.4,
+   "mv_yi": 4.56
+  },
+  {
+   "code": "601187",
+   "name": "厦门银行",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 57.5,
+   "mv_yi": 4.55
+  },
+  {
+   "code": "688396",
+   "name": "华润微",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 39.3,
+   "mv_yi": 4.37
+  },
+  {
+   "code": "603160",
+   "name": "汇顶科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 46.8,
+   "mv_yi": 4.36
+  },
+  {
+   "code": "688107",
+   "name": "安路科技",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 12.9,
+   "mv_yi": 4.36
+  },
+  {
+   "code": "002151",
+   "name": "北斗星通",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 11.5,
+   "mv_yi": 4.13
+  },
+  {
+   "code": "600547",
+   "name": "山东黄金",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 46.7,
+   "mv_yi": 4.13
+  },
+  {
+   "code": "000768",
+   "name": "中航西飞",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 14.7,
+   "mv_yi": 4.05
+  },
+  {
+   "code": "002472",
+   "name": "双环传动",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 48.4,
+   "mv_yi": 4.01
+  },
+  {
+   "code": "600038",
+   "name": "中直股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 13.0,
+   "mv_yi": 3.98
+  },
+  {
+   "code": "301200",
+   "name": "大族数控",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 34.0,
+   "mv_yi": 3.96
+  },
+  {
+   "code": "688028",
+   "name": "沃尔德",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 42.7,
+   "mv_yi": 3.88
+  },
+  {
+   "code": "601012",
+   "name": "隆基绿能",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 24.3,
+   "mv_yi": 3.82
+  },
+  {
+   "code": "688512",
+   "name": "慧智微-U",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 9.9,
+   "mv_yi": 3.8
+  },
+  {
+   "code": "002064",
+   "name": "华峰化学",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 56.6,
+   "mv_yi": 3.78
+  },
+  {
+   "code": "688308",
+   "name": "欧科亿",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 25.4,
+   "mv_yi": 3.78
+  },
+  {
+   "code": "601636",
+   "name": "旗滨集团",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 43.6,
+   "mv_yi": 3.77
+  },
+  {
+   "code": "000876",
+   "name": "新 希 望",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 13.8,
+   "mv_yi": 3.76
+  },
+  {
+   "code": "688661",
+   "name": "和林微纳",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 31.1,
+   "mv_yi": 3.7
+  },
+  {
+   "code": "688591",
+   "name": "泰凌微",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 46.9,
+   "mv_yi": 3.67
+  },
+  {
+   "code": "603009",
+   "name": "北特科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 32.1,
+   "mv_yi": 3.66
+  },
+  {
+   "code": "300687",
+   "name": "赛意信息",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 30.4,
+   "mv_yi": 3.64
+  },
+  {
+   "code": "600998",
+   "name": "九州通",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 41.6,
+   "mv_yi": 3.63
+  },
+  {
+   "code": "603667",
+   "name": "五洲新春",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 32.6,
+   "mv_yi": 3.62
+  },
+  {
+   "code": "603885",
+   "name": "吉祥航空",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 25.8,
+   "mv_yi": 3.38
+  },
+  {
+   "code": "300369",
+   "name": "绿盟科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 11.5,
+   "mv_yi": 3.37
+  },
+  {
+   "code": "002600",
+   "name": "领益智造",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 42.8,
+   "mv_yi": 3.36
+  },
+  {
+   "code": "000061",
+   "name": "农 产 品",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 39.4,
+   "mv_yi": 3.31
+  },
+  {
+   "code": "000581",
+   "name": "威孚高科",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 24.9,
+   "mv_yi": 3.29
+  },
+  {
+   "code": "605167",
+   "name": "利柏特",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 48.4,
+   "mv_yi": 3.24
+  },
+  {
+   "code": "300836",
+   "name": "佰奥智能",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 31.6,
+   "mv_yi": 3.08
+  },
+  {
+   "code": "002244",
+   "name": "滨江集团",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 41.7,
+   "mv_yi": 3.05
+  },
+  {
+   "code": "002409",
+   "name": "雅克科技",
+   "stage": "初筛观察",
+   "entities": [
+    "大基金"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 42.6,
+   "mv_yi": 2.98
+  },
+  {
+   "code": "002245",
+   "name": "蔚蓝锂芯",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 40.0,
+   "mv_yi": 2.9
+  },
+  {
+   "code": "002785",
+   "name": "万里石",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 10.8,
+   "mv_yi": 2.88
+  },
+  {
+   "code": "601231",
+   "name": "环旭电子",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 50.9,
+   "mv_yi": 2.87
+  },
+  {
+   "code": "603678",
+   "name": "火炬电子",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 39.0,
+   "mv_yi": 2.84
+  },
+  {
+   "code": "000528",
+   "name": "柳    工",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 35.4,
+   "mv_yi": 2.82
+  },
+  {
+   "code": "000922",
+   "name": "佳电股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 42.0,
+   "mv_yi": 2.77
+  },
+  {
+   "code": "001288",
+   "name": "运机集团",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 24.0,
+   "mv_yi": 2.76
+  },
+  {
+   "code": "300953",
+   "name": "震裕科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 18.4,
+   "mv_yi": 2.75
+  },
+  {
+   "code": "603225",
+   "name": "新凤鸣",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 39.0,
+   "mv_yi": 2.72
+  },
+  {
+   "code": "002044",
+   "name": "美年健康",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 38.9,
+   "mv_yi": 2.69
+  },
+  {
+   "code": "688531",
+   "name": "日联科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 33.2,
+   "mv_yi": 2.69
+  },
+  {
+   "code": "300677",
+   "name": "英科医疗",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 32.8,
+   "mv_yi": 2.67
+  },
+  {
+   "code": "301306",
+   "name": "西测测试",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 9.3,
+   "mv_yi": 2.65
+  },
+  {
+   "code": "300001",
+   "name": "特锐德",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 42.7,
+   "mv_yi": 2.64
+  },
+  {
+   "code": "000831",
+   "name": "中国稀土",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 47.7,
+   "mv_yi": 2.61
+  },
+  {
+   "code": "002943",
+   "name": "宇晶股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 12.7,
+   "mv_yi": 2.58
+  },
+  {
+   "code": "605589",
+   "name": "圣泉集团",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 34.6,
+   "mv_yi": 2.58
+  },
+  {
+   "code": "002539",
+   "name": "云图控股",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 42.0,
+   "mv_yi": 2.56
+  },
+  {
+   "code": "000028",
+   "name": "国药一致",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 43.5,
+   "mv_yi": 2.53
+  },
+  {
+   "code": "601699",
+   "name": "潞安环能",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 50.9,
+   "mv_yi": 2.53
+  },
+  {
+   "code": "002153",
+   "name": "石基信息",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 12.6,
+   "mv_yi": 2.52
+  },
+  {
+   "code": "600500",
+   "name": "中化国际",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 6.3,
+   "mv_yi": 2.51
+  },
+  {
+   "code": "603806",
+   "name": "福斯特",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 37.7,
+   "mv_yi": 2.51
+  },
+  {
+   "code": "002460",
+   "name": "赣锋锂业",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 26.2,
+   "mv_yi": 2.44
+  },
+  {
+   "code": "600409",
+   "name": "三友化工",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 38.1,
+   "mv_yi": 2.37
+  },
+  {
+   "code": "000703",
+   "name": "恒逸石化",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 27.5,
+   "mv_yi": 2.35
+  },
+  {
+   "code": "688593",
+   "name": "新相微",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 13.5,
+   "mv_yi": 2.34
+  },
+  {
+   "code": "601677",
+   "name": "明泰铝业",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 51.6,
+   "mv_yi": 2.27
+  },
+  {
+   "code": "000060",
+   "name": "中金岭南",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 40.9,
+   "mv_yi": 2.24
+  },
+  {
+   "code": "603186",
+   "name": "华正新材",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 24.1,
+   "mv_yi": 2.23
+  },
+  {
+   "code": "600389",
+   "name": "江山股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 54.0,
+   "mv_yi": 2.15
+  },
+  {
+   "code": "002272",
+   "name": "川润股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 6.6,
+   "mv_yi": 2.12
+  },
+  {
+   "code": "000778",
+   "name": "新兴铸管",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 34.0,
+   "mv_yi": 2.1
+  },
+  {
+   "code": "002152",
+   "name": "广电运通",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 48.1,
+   "mv_yi": 2.09
+  },
+  {
+   "code": "300761",
+   "name": "立华股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 51.8,
+   "mv_yi": 2.07
+  },
+  {
+   "code": "600820",
+   "name": "隧道股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 43.3,
+   "mv_yi": 2.06
+  },
+  {
+   "code": "300483",
+   "name": "首华燃气",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 13.3,
+   "mv_yi": 2.01
+  },
+  {
+   "code": "688210",
+   "name": "统联精密",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 31.9,
+   "mv_yi": 1.98
+  },
+  {
+   "code": "688561",
+   "name": "奇安信-U",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 11.5,
+   "mv_yi": 1.98
+  },
+  {
+   "code": "600528",
+   "name": "中铁工业",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 28.2,
+   "mv_yi": 1.86
+  },
+  {
+   "code": "000962",
+   "name": "东方钽业",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 41.0,
+   "mv_yi": 1.8
+  },
+  {
+   "code": "601117",
+   "name": "中国化学",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 35.2,
+   "mv_yi": 1.79
+  },
+  {
+   "code": "002897",
+   "name": "意华股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 35.7,
+   "mv_yi": 1.76
+  },
+  {
+   "code": "301396",
+   "name": "宏景科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 23.9,
+   "mv_yi": 1.76
+  },
+  {
+   "code": "603683",
+   "name": "晶华新材",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 43.3,
+   "mv_yi": 1.74
+  },
+  {
+   "code": "300263",
+   "name": "隆华科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 27.2,
+   "mv_yi": 1.73
+  },
+  {
+   "code": "688610",
+   "name": "埃科光电",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 21.3,
+   "mv_yi": 1.73
+  },
+  {
+   "code": "002461",
+   "name": "珠江啤酒",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 50.0,
+   "mv_yi": 1.71
+  },
+  {
+   "code": "688233",
+   "name": "神工股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 39.9,
+   "mv_yi": 1.71
+  },
+  {
+   "code": "688225",
+   "name": "亚信集团",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 12.4,
+   "mv_yi": 1.7
+  },
+  {
+   "code": "000935",
+   "name": "四川双马",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 42.1,
+   "mv_yi": 1.68
+  },
+  {
+   "code": "600435",
+   "name": "北方导航",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 22.1,
+   "mv_yi": 1.66
+  },
+  {
+   "code": "600259",
+   "name": "中稀有色",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 41.6,
+   "mv_yi": 1.65
+  },
+  {
+   "code": "002213",
+   "name": "大为股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 8.5,
+   "mv_yi": 1.63
+  },
+  {
+   "code": "000400",
+   "name": "许继电气",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 50.9,
+   "mv_yi": 1.62
+  },
+  {
+   "code": "300438",
+   "name": "鹏辉能源",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 24.1,
+   "mv_yi": 1.62
+  },
+  {
+   "code": "300602",
+   "name": "飞荣达",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 32.6,
+   "mv_yi": 1.62
+  },
+  {
+   "code": "601808",
+   "name": "中海油服",
+   "stage": "初筛观察",
+   "entities": [
+    "证金"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 42.4,
+   "mv_yi": 1.62
+  },
+  {
+   "code": "688023",
+   "name": "安恒信息",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 11.3,
+   "mv_yi": 1.62
+  },
+  {
+   "code": "603358",
+   "name": "华达科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 35.9,
+   "mv_yi": 1.61
+  },
+  {
+   "code": "002706",
+   "name": "良信股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 44.0,
+   "mv_yi": 1.57
+  },
+  {
+   "code": "002779",
+   "name": "中坚科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 28.1,
+   "mv_yi": 1.57
+  },
+  {
+   "code": "002250",
+   "name": "联化科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 40.1,
+   "mv_yi": 1.56
+  },
+  {
+   "code": "002266",
+   "name": "浙富控股",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 32.6,
+   "mv_yi": 1.48
+  },
+  {
+   "code": "600054",
+   "name": "黄山旅游",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 44.4,
+   "mv_yi": 1.47
+  },
+  {
+   "code": "600623",
+   "name": "华谊集团",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 36.0,
+   "mv_yi": 1.47
+  },
+  {
+   "code": "603093",
+   "name": "南华期货",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 48.8,
+   "mv_yi": 1.46
+  },
+  {
+   "code": "002746",
+   "name": "仙坛股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 47.5,
+   "mv_yi": 1.45
+  },
+  {
+   "code": "601966",
+   "name": "玲珑轮胎",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 31.5,
+   "mv_yi": 1.44
+  },
+  {
+   "code": "688372",
+   "name": "伟测科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 40.0,
+   "mv_yi": 1.44
+  },
+  {
+   "code": "002345",
+   "name": "潮宏基",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 43.0,
+   "mv_yi": 1.43
+  },
+  {
+   "code": "300327",
+   "name": "中颖电子",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 32.8,
+   "mv_yi": 1.43
+  },
+  {
+   "code": "300731",
+   "name": "科创新源",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 30.4,
+   "mv_yi": 1.43
+  },
+  {
+   "code": "601952",
+   "name": "苏垦农发",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 54.7,
+   "mv_yi": 1.43
+  },
+  {
+   "code": "000951",
+   "name": "中国重汽",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 41.0,
+   "mv_yi": 1.42
+  },
+  {
+   "code": "600737",
+   "name": "中粮糖业",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 38.7,
+   "mv_yi": 1.41
+  },
+  {
+   "code": "688508",
+   "name": "芯朋微",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 33.5,
+   "mv_yi": 1.4
+  },
+  {
+   "code": "000830",
+   "name": "鲁西化工",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 47.2,
+   "mv_yi": 1.37
+  },
+  {
+   "code": "600395",
+   "name": "盘江股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 33.3,
+   "mv_yi": 1.37
+  },
+  {
+   "code": "600258",
+   "name": "首旅酒店",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 46.2,
+   "mv_yi": 1.36
+  },
+  {
+   "code": "601519",
+   "name": "大智慧",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 13.1,
+   "mv_yi": 1.31
+  },
+  {
+   "code": "603303",
+   "name": "得邦照明",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 51.7,
+   "mv_yi": 1.3
+  },
+  {
+   "code": "688020",
+   "name": "方邦股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 15.4,
+   "mv_yi": 1.3
+  },
+  {
+   "code": "000731",
+   "name": "四川美丰",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 48.0,
+   "mv_yi": 1.29
+  },
+  {
+   "code": "600597",
+   "name": "光明乳业",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 31.3,
+   "mv_yi": 1.28
+  },
+  {
+   "code": "000510",
+   "name": "新金路",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 9.6,
+   "mv_yi": 1.26
+  },
+  {
+   "code": "002597",
+   "name": "金禾实业",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 54.7,
+   "mv_yi": 1.25
+  },
+  {
+   "code": "001267",
+   "name": "汇绿生态",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 21.6,
+   "mv_yi": 1.2
+  },
+  {
+   "code": "300577",
+   "name": "开润股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 43.6,
+   "mv_yi": 1.2
+  },
+  {
+   "code": "301529",
+   "name": "福赛科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 48.0,
+   "mv_yi": 1.2
+  },
+  {
+   "code": "000069",
+   "name": "华侨城Ａ",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 14.2,
+   "mv_yi": 1.19
+  },
+  {
+   "code": "603612",
+   "name": "索通发展",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 28.7,
+   "mv_yi": 1.19
+  },
+  {
+   "code": "002459",
+   "name": "晶澳科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 24.2,
+   "mv_yi": 1.17
+  },
+  {
+   "code": "600208",
+   "name": "衢州发展",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 34.1,
+   "mv_yi": 1.16
+  },
+  {
+   "code": "301257",
+   "name": "普蕊斯",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 44.7,
+   "mv_yi": 1.14
+  },
+  {
+   "code": "002135",
+   "name": "东南网架",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 9.7,
+   "mv_yi": 1.13
+  },
+  {
+   "code": "002283",
+   "name": "天润工业",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 44.3,
+   "mv_yi": 1.13
+  },
+  {
+   "code": "301155",
+   "name": "海力风电",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 19.2,
+   "mv_yi": 1.13
+  },
+  {
+   "code": "301327",
+   "name": "华宝新能",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 20.2,
+   "mv_yi": 1.12
+  },
+  {
+   "code": "300057",
+   "name": "万顺新材",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 9.6,
+   "mv_yi": 1.11
+  },
+  {
+   "code": "688518",
+   "name": "联赢激光",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 21.8,
+   "mv_yi": 1.1
+  },
+  {
+   "code": "002164",
+   "name": "宁波东力",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 35.8,
+   "mv_yi": 1.08
+  },
+  {
+   "code": "600391",
+   "name": "航发科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 28.8,
+   "mv_yi": 1.08
+  },
+  {
+   "code": "603005",
+   "name": "晶方科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 49.8,
+   "mv_yi": 1.08
+  },
+  {
+   "code": "600429",
+   "name": "三元股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 28.2,
+   "mv_yi": 1.04
+  },
+  {
+   "code": "002636",
+   "name": "金安国纪",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 28.8,
+   "mv_yi": 1.03
+  },
+  {
+   "code": "300575",
+   "name": "中旗股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 35.9,
+   "mv_yi": 1.03
+  },
+  {
+   "code": "603290",
+   "name": "斯达半导",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 44.3,
+   "mv_yi": 1.03
+  },
+  {
+   "code": "301525",
+   "name": "儒竞科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 41.4,
+   "mv_yi": 1.02
+  },
+  {
+   "code": "600699",
+   "name": "均胜电子",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 32.0,
+   "mv_yi": 1.02
+  },
+  {
+   "code": "688733",
+   "name": "壹石通",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 10.1,
+   "mv_yi": 1.02
+  },
+  {
+   "code": "301188",
+   "name": "力诺药包",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 25.0,
+   "mv_yi": 1.01
+  },
+  {
+   "code": "603517",
+   "name": "绝味食品",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 40.1,
+   "mv_yi": 1.01
+  },
+  {
+   "code": "000726",
+   "name": "鲁  泰Ａ",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 48.8,
+   "mv_yi": 1.0
+  },
+  {
+   "code": "002487",
+   "name": "大金重工",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 45.7,
+   "mv_yi": 1.0
+  },
+  {
+   "code": "300121",
+   "name": "阳谷华泰",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 41.7,
+   "mv_yi": 1.0
+  },
+  {
+   "code": "301239",
+   "name": "普瑞眼科",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 25.5,
+   "mv_yi": 0.99
+  },
+  {
+   "code": "688696",
+   "name": "极米科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 31.1,
+   "mv_yi": 0.94
+  },
+  {
+   "code": "000949",
+   "name": "新乡化纤",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 35.1,
+   "mv_yi": 0.93
+  },
+  {
+   "code": "000404",
+   "name": "长虹华意",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 51.1,
+   "mv_yi": 0.92
+  },
+  {
+   "code": "300174",
+   "name": "元力股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 56.3,
+   "mv_yi": 0.91
+  },
+  {
+   "code": "300133",
+   "name": "华策影视",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 36.5,
+   "mv_yi": 0.9
+  },
+  {
+   "code": "301367",
+   "name": "瑞迈特",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 49.2,
+   "mv_yi": 0.9
+  },
+  {
+   "code": "301518",
+   "name": "长华化学",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 50.6,
+   "mv_yi": 0.9
+  },
+  {
+   "code": "600754",
+   "name": "锦江酒店",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 39.3,
+   "mv_yi": 0.88
+  },
+  {
+   "code": "688559",
+   "name": "海目星",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 11.3,
+   "mv_yi": 0.88
+  },
+  {
+   "code": "603187",
+   "name": "海容冷链",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 51.9,
+   "mv_yi": 0.87
+  },
+  {
+   "code": "688586",
+   "name": "江航装备",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 28.1,
+   "mv_yi": 0.86
+  },
+  {
+   "code": "605369",
+   "name": "拱东医疗",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 44.9,
+   "mv_yi": 0.85
+  },
+  {
+   "code": "300131",
+   "name": "英唐智控",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 28.6,
+   "mv_yi": 0.83
+  },
+  {
+   "code": "300868",
+   "name": "杰美特",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 9.5,
+   "mv_yi": 0.83
+  },
+  {
+   "code": "688820",
+   "name": "盛合晶微",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 31.4,
+   "mv_yi": 0.83
+  },
+  {
+   "code": "688456",
+   "name": "有研粉材",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 18.8,
+   "mv_yi": 0.8
+  },
+  {
+   "code": "300382",
+   "name": "斯莱克",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 23.5,
+   "mv_yi": 0.78
+  },
+  {
+   "code": "301307",
+   "name": "美利信",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 5.1,
+   "mv_yi": 0.77
+  },
+  {
+   "code": "300702",
+   "name": "天宇股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 36.5,
+   "mv_yi": 0.76
+  },
+  {
+   "code": "603286",
+   "name": "日盈电子",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 6.6,
+   "mv_yi": 0.75
+  },
+  {
+   "code": "603926",
+   "name": "铁流股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 37.3,
+   "mv_yi": 0.75
+  },
+  {
+   "code": "301068",
+   "name": "大地海洋",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 34.5,
+   "mv_yi": 0.73
+  },
+  {
+   "code": "688006",
+   "name": "杭可科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 47.3,
+   "mv_yi": 0.73
+  },
+  {
+   "code": "688196",
+   "name": "卓越新能",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 36.8,
+   "mv_yi": 0.7
+  },
+  {
+   "code": "603969",
+   "name": "银龙股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 29.0,
+   "mv_yi": 0.69
+  },
+  {
+   "code": "301220",
+   "name": "亚香股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 43.3,
+   "mv_yi": 0.67
+  },
+  {
+   "code": "688269",
+   "name": "凯立新材",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 45.4,
+   "mv_yi": 0.65
+  },
+  {
+   "code": "688071",
+   "name": "华依科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 9.2,
+   "mv_yi": 0.64
+  },
+  {
+   "code": "002626",
+   "name": "金达威",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 48.3,
+   "mv_yi": 0.63
+  },
+  {
+   "code": "688680",
+   "name": "海优新材",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 4.8,
+   "mv_yi": 0.6
+  },
+  {
+   "code": "601798",
+   "name": "蓝科高新",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 8.8,
+   "mv_yi": 0.59
+  },
+  {
+   "code": "300088",
+   "name": "长信科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 28.8,
+   "mv_yi": 0.58
+  },
+  {
+   "code": "600419",
+   "name": "天润乳业",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 28.7,
+   "mv_yi": 0.58
+  },
+  {
+   "code": "603866",
+   "name": "桃李面包",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 47.8,
+   "mv_yi": 0.58
+  },
+  {
+   "code": "300772",
+   "name": "运达股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 35.0,
+   "mv_yi": 0.57
+  },
+  {
+   "code": "600325",
+   "name": "华发股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 16.7,
+   "mv_yi": 0.56
+  },
+  {
+   "code": "601133",
+   "name": "柏诚股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 39.4,
+   "mv_yi": 0.56
+  },
+  {
+   "code": "600390",
+   "name": "五矿资本",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 28.6,
+   "mv_yi": 0.54
+  },
+  {
+   "code": "688786",
+   "name": "悦安新材",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 55.7,
+   "mv_yi": 0.54
+  },
+  {
+   "code": "300055",
+   "name": "万邦达",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 12.1,
+   "mv_yi": 0.52
+  },
+  {
+   "code": "600558",
+   "name": "大西洋",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 43.8,
+   "mv_yi": 0.52
+  },
+  {
+   "code": "603685",
+   "name": "晨丰科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 25.1,
+   "mv_yi": 0.52
+  },
+  {
+   "code": "603989",
+   "name": "艾华集团",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 31.1,
+   "mv_yi": 0.52
+  },
+  {
+   "code": "001218",
+   "name": "丽臣实业",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 54.8,
+   "mv_yi": 0.51
+  },
+  {
+   "code": "002301",
+   "name": "齐心集团",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 15.0,
+   "mv_yi": 0.51
+  },
+  {
+   "code": "002441",
+   "name": "众业达",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 42.5,
+   "mv_yi": 0.51
+  },
+  {
+   "code": "301013",
+   "name": "利和兴",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 6.8,
+   "mv_yi": 0.51
+  },
+  {
+   "code": "603662",
+   "name": "柯力传感",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 49.3,
+   "mv_yi": 0.51
+  },
+  {
+   "code": "000411",
+   "name": "英特集团",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 43.7,
+   "mv_yi": 0.49
+  },
+  {
+   "code": "000589",
+   "name": "贵州轮胎",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 38.4,
+   "mv_yi": 0.49
+  },
+  {
+   "code": "600273",
+   "name": "嘉化能源",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 59.0,
+   "mv_yi": 0.49
+  },
+  {
+   "code": "600894",
+   "name": "广日股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 32.3,
+   "mv_yi": 0.49
+  },
+  {
+   "code": "300783",
+   "name": "三只松鼠",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 41.2,
+   "mv_yi": 0.48
+  },
+  {
+   "code": "600551",
+   "name": "时代出版",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 53.2,
+   "mv_yi": 0.48
+  },
+  {
+   "code": "603048",
+   "name": "浙江黎明",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 33.9,
+   "mv_yi": 0.48
+  },
+  {
+   "code": "002758",
+   "name": "浙农股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 49.4,
+   "mv_yi": 0.47
+  },
+  {
+   "code": "300428",
+   "name": "立中集团",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 26.6,
+   "mv_yi": 0.47
+  },
+  {
+   "code": "603368",
+   "name": "柳药集团",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 44.8,
+   "mv_yi": 0.47
+  },
+  {
+   "code": "002701",
+   "name": "奥瑞金",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 48.0,
+   "mv_yi": 0.46
+  },
+  {
+   "code": "002950",
+   "name": "奥美医疗",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 52.0,
+   "mv_yi": 0.46
+  },
+  {
+   "code": "002869",
+   "name": "金溢科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 14.0,
+   "mv_yi": 0.45
+  },
+  {
+   "code": "601199",
+   "name": "江南水务",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 50.6,
+   "mv_yi": 0.41
+  },
+  {
+   "code": "000655",
+   "name": "金岭矿业",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 51.5,
+   "mv_yi": 0.4
+  },
+  {
+   "code": "603901",
+   "name": "永创智能",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 29.3,
+   "mv_yi": 0.38
+  },
+  {
+   "code": "688108",
+   "name": "赛诺医疗",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 17.1,
+   "mv_yi": 0.37
+  },
+  {
+   "code": "301175",
+   "name": "中科环保",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "混合"
+   ],
+   "quality_score": 45.4,
+   "mv_yi": 0.36
+  },
+  {
+   "code": "000880",
+   "name": "潍柴重机",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 37.1,
+   "mv_yi": 0.35
+  },
+  {
+   "code": "300258",
+   "name": "精锻科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 35.4,
+   "mv_yi": 0.33
+  },
+  {
+   "code": "600230",
+   "name": "沧州大化",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 39.7,
+   "mv_yi": 0.32
+  },
+  {
+   "code": "603459",
+   "name": "红板科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 49.5,
+   "mv_yi": 0.32
+  },
+  {
+   "code": "300729",
+   "name": "乐歌股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 42.9,
+   "mv_yi": 0.31
+  },
+  {
+   "code": "000898",
+   "name": "鞍钢股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 4.7,
+   "mv_yi": 0.29
+  },
+  {
+   "code": "002567",
+   "name": "唐人神",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 4.0,
+   "mv_yi": 0.29
+  },
+  {
+   "code": "300239",
+   "name": "东宝生物",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 37.5,
+   "mv_yi": 0.27
+  },
+  {
+   "code": "300908",
+   "name": "仲景食品",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "增加"
+   ],
+   "quality_score": 54.9,
+   "mv_yi": 0.27
+  },
+  {
+   "code": "603305",
+   "name": "旭升集团",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 42.3,
+   "mv_yi": 0.27
+  },
+  {
+   "code": "300421",
+   "name": "力星股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 31.0,
+   "mv_yi": 0.26
+  },
+  {
+   "code": "301073",
+   "name": "君亭酒店",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 32.5,
+   "mv_yi": 0.24
+  },
+  {
+   "code": "300098",
+   "name": "高新兴",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 9.2,
+   "mv_yi": 0.22
+  },
+  {
+   "code": "002163",
+   "name": "海南发展",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 2.5,
+   "mv_yi": 0.19
+  },
+  {
+   "code": "300837",
+   "name": "浙矿股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 32.1,
+   "mv_yi": 0.19
+  },
+  {
+   "code": "002442",
+   "name": "龙星科技",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 25.5,
+   "mv_yi": 0.18
+  },
+  {
+   "code": "605598",
+   "name": "上海港湾",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 37.0,
+   "mv_yi": 0.17
+  },
+  {
+   "code": "300918",
+   "name": "南山智尚",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 41.9,
+   "mv_yi": 0.16
+  },
+  {
+   "code": "603211",
+   "name": "晋拓股份",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 25.0,
+   "mv_yi": 0.16
+  },
+  {
+   "code": "001222",
+   "name": "源飞宠物",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 46.7,
+   "mv_yi": 0.15
+  },
+  {
+   "code": "002949",
+   "name": "华阳国际",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "新进"
+   ],
+   "quality_score": 46.1,
+   "mv_yi": 0.11
+  },
+  {
+   "code": "600335",
+   "name": "国机汽车",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 34.9,
+   "mv_yi": 0.11
+  },
+  {
+   "code": "603059",
+   "name": "倍加洁",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "不变"
+   ],
+   "quality_score": 41.2,
+   "mv_yi": 0.11
+  },
+  {
+   "code": "601068",
+   "name": "中铝国际",
+   "stage": "初筛观察",
+   "entities": [
+    "社保"
+   ],
+   "directions": [
+    "减少"
+   ],
+   "quality_score": 5.6,
+   "mv_yi": 0.08
+  }
+ ]
+}

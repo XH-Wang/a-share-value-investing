@@ -1,0 +1,109 @@
+{
+  "scan_date": "2026-12-24",
+  "market_as_of": "2026-12-24",
+  "quotes_fetched_at": "2026-12-24 17:02:36",
+  "rule_version": "V3.4-FCFE",
+  "new_deep": 16,
+  "screened": 5518,
+  "deep_researched": 295,
+  "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p",
+  "release_id": "7722800180068748223",
+  "generated_at": "2026-12-25T00:03:11+08:00",
+  "files": [
+    {
+      "path": "report.md",
+      "bytes": 7090,
+      "sha256": "a271d8ba66f842cee78b4381ae257badef3fa11663ec49f462d23dcfe4ade65a"
+    },
+    {
+      "path": "data/research_db.json",
+      "bytes": 3310592,
+      "sha256": "3c35bb4cfa089b23df38ad8ef78c58945df35152f0330a450d2619ba060cc5ab"
+    },
+    {
+      "path": "data/records.json",
+      "bytes": 1480870,
+      "sha256": "c6862dfea06c39d0a64ed99def323c4ad7a13767cebf306ce2e5921048eaf61d"
+    },
+    {
+      "path": "data/screen_result.csv",
+      "bytes": 4495728,
+      "sha256": "22eac6e60d7a3d13474fd2ceb047e46f97f5597ec184c6e0ae272e4de3341ed0"
+    },
+    {
+      "path": "data/dcf_result.csv",
+      "bytes": 6064955,
+      "sha256": "ee8f294eeeca4979e6ba332d98d023ea46b9d467e529821152d319d349c833ed"
+    },
+    {
+      "path": "data/operating_health.json",
+      "bytes": 9453596,
+      "sha256": "7a280e8ade5350b0e3541f2bdd4db55494988ca7a493324626d7c5108eb6d737"
+    },
+    {
+      "path": "data/research_queue.json",
+      "bytes": 11408,
+      "sha256": "fceac103eccb8f1ece045b571f68147d8d524d7bc8673abd6ce5d0303775a166"
+    },
+    {
+      "path": "data/funnel.json",
+      "bytes": 12049,
+      "sha256": "54d74ad4892e8d14417bd244370e8447117c4f6fd3cec60cc8edad529458f8a1"
+    },
+    {
+      "path": "data/publish.json",
+      "bytes": 14553,
+      "sha256": "b367fc1b2ced26831e18b3d9f9a562cbab5feea2209b5b81400f5b493118a252"
+    },
+    {
+      "path": "data/not_scanned.json",
+      "bytes": 13848,
+      "sha256": "7b1f79df94160fe576aa77ae36dd632a3ef5e31e055c57ad0cb9cf9eff1e5f9a"
+    },
+    {
+      "path": "data/rating_policy.json",
+      "bytes": 706,
+      "sha256": "9c76e39337c31e14ffac8c5137feba60c375bc1ab06934c18587337b88212873"
+    },
+    {
+      "path": "data/announcements.json",
+      "bytes": 3753079,
+      "sha256": "0d4f873645c1c9e089580923556bcfc1a6558d35bf63938b04e68d8242be244a"
+    },
+    {
+      "path": "data/gate1_evidence.json",
+      "bytes": 127400,
+      "sha256": "00c42433975130808e85a3d415a2f4cc46e552c866266b77d0b01580d439d77b"
+    },
+    {
+      "path": "data/concessions.json",
+      "bytes": 987,
+      "sha256": "c495891ae6ae15668cdeea9cfb01720675f41b762640b7b4c0d5029eeb27f2b7"
+    },
+    {
+      "path": "data/raw/quotes.csv",
+      "bytes": 364288,
+      "sha256": "73330da64fb5990312eb3f32be06b93009d3618c1be3dc93f5c1e70b38f99cec"
+    },
+    {
+      "path": "data/raw/quotes_meta.json",
+      "bytes": 244,
+      "sha256": "2a205ed4f16309bd4ea89c8114acc491c94a8f9188495b7999af9f3d7527fe93"
+    },
+    {
+      "path": "data/national_team/report_data.json",
+      "bytes": 18385,
+      "sha256": "676f2d0fe3ca4c3c93f0d7792b2ea39c721837fd83a9ad29299a5fc7939d299a"
+    },
+    {
+      "path": "data/national_team/priority_codes.json",
+      "bytes": 179692,
+      "sha256": "4b81183dd5deb23d04ed4d018f19bd622ba8befe71f509dadd3dc0895b34f601"
+    },
+    {
+      "path": "data/national_team/holdings_agg_20260930.csv",
+      "bytes": 96036,
+      "sha256": "c9503c6998f525994e9c84fc9bc91abac9860381acf0634e0b7b1911dd7329e3"
+    }
+  ]
+}
