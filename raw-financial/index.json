@@ -1,6 +1,7 @@
 {
   "schema_version": "raw-financial-v1",
   "status": "valid",
+  "version_id": "raw-financial-v1:15597136d3efb9bfe02fef4074ace754e69a1d3a25605c1bb2d1aeff63da1ade",
   "data_date": "2026-12-25",
   "as_of_latest_report": "2026-09-30",
   "annual_years": [
@@ -16,10 +17,10 @@
     "2025"
   ],
   "manifest_path": "raw-financial/manifest.json",
-  "manifest_sha256": "0b3a54243cf500c08e483f6c2e3aba767ad3090301b43afabeb0cf03ed3aae92",
+  "manifest_sha256": "15597136d3efb9bfe02fef4074ace754e69a1d3a25605c1bb2d1aeff63da1ade",
   "dictionary_path": "raw-financial/data_dictionary.md",
   "dictionary_sha256": "ea24f377be99fbbe20190d8eb9ff9af18d6310e97bd5d46e57bf0f826c1fe9ac",
   "file_count": 62,
-  "total_bytes": 51101123,
-  "updated_at": "2026-12-25 00:47:56"
+  "total_bytes": 51101348,
+  "updated_at": "2026-12-25 00:33:45"
 }

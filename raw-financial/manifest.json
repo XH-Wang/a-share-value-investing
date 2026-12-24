@@ -1,6 +1,6 @@
 {
   "schema_version": "raw-financial-v1",
-  "generated_at": "2026-12-25 00:47:56",
+  "generated_at": "2026-12-25 00:33:45",
   "data_date": "2026-12-25",
   "as_of_latest_report": "2026-09-30",
   "annual_years": [
@@ -88,8 +88,8 @@
   "files": [
     {
       "path": "README.md",
-      "bytes": 971,
-      "sha256": "69ed203933afad26c19bfbfd1652cea23be937ca2376cc27bcffe9b3298a6c11"
+      "bytes": 1196,
+      "sha256": "9d8626bcff2f7cfc351169bedbe567ec6f928da1618be86748f711964bdc5b89"
     },
     {
       "path": "bank_metrics.json.gz",
@@ -398,7 +398,7 @@
     }
   ],
   "file_count": 62,
-  "total_bytes": 51101123,
-  "sha256_policy": "files[].sha256 为各自文件内容 SHA256；index.json 记录本 manifest 的 SHA256。",
+  "total_bytes": 51101348,
+  "sha256_policy": "files[].sha256 为各自文件内容 SHA256；manifest_sha256 与 version_id 见 index.json 与每日归档 manifest.json。",
   "sensitive_policy": "仅同步公开市场与原始财务数据，不包含账号、密钥、Token 或个人持仓。"
 }
