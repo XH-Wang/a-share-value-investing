@@ -1,13 +1,13 @@
 {
   "scan_date": "2026-12-25",
-  "market_as_of": "2026-12-24",
-  "quotes_fetched_at": "2026-12-25 00:27:47",
-  "rule_version": "V3.4-FCFE",
+  "market_as_of": "2026-12-25",
+  "quotes_fetched_at": "2026-12-25 17:14:58",
+  "rule_version": "V3.5.1-FCFE",
   "new_deep": 0,
   "screened": 5517,
   "deep_researched": 295,
   "online_url": "https://4mmgzqrqvqw9r.doubao.link/app/app_17k1pmcyf4p",
-  "release_id": "7722922279810190310",
+  "release_id": "7723169463877766112",
   "data_quality": {
     "coverage": {
       "a_share_quote_coverage_pct": 100.0,
@@ -22,8 +22,8 @@
       "scan_scope": 5757,
       "screened": 5517,
       "screen_coverage_pct": 95.83,
-      "valued": 3408,
-      "valuation_coverage_pct": 59.2,
+      "valued": 3409,
+      "valuation_coverage_pct": 59.21,
       "deep_researched": 295,
       "deep_coverage_pct": 5.12,
       "note": "行情覆盖率分母为 A 股名册 5,582；原有扫描/估值/深度覆盖率分母为旧混合口径扫描范围 5,757（全A 5,825 − 不看级别 68，其中含 3 家非 A 隔离）；纯 A 股漏斗见 a_share_funnel（分母 5,514），两者并存。"
@@ -45,8 +45,8 @@
       "a_share_data_missing": 0
     },
     "a_share_funnel": {
-      "generated_at": "2026-12-25 01:21:18",
-      "market_as_of": "2026-12-24",
+      "generated_at": "2026-12-25 17:17:27",
+      "market_as_of": "2026-12-25",
       "version": "V3.5.1-pure-a-funnel",
       "scope_definition": {
         "included": "上交所、深交所、北交所 A 股（securities_master.is_a_share=1）",
@@ -101,10 +101,10 @@
         "potential": {
           "key": "potential",
           "label": "潜在优质",
-          "numerator": 689,
+          "numerator": 688,
           "denominator": 5514,
           "denominator_label": "已初筛 A 股",
-          "coverage_pct": 12.5,
+          "coverage_pct": 12.48,
           "note": ""
         },
         "observe": {
@@ -119,10 +119,10 @@
         "misfire": {
           "key": "misfire",
           "label": "误杀复查",
-          "numerator": 1260,
+          "numerator": 1261,
           "denominator": 5514,
           "denominator_label": "已初筛 A 股",
-          "coverage_pct": 22.85,
+          "coverage_pct": 22.87,
           "note": ""
         },
         "isolated": {
@@ -137,10 +137,10 @@
         "valued": {
           "key": "valued",
           "label": "估值覆盖",
-          "numerator": 3408,
+          "numerator": 3409,
           "denominator": 5514,
           "denominator_label": "可扫描 A 股范围",
-          "coverage_pct": 61.81,
+          "coverage_pct": 61.82,
           "note": ""
         },
         "deep_researched": {
@@ -194,18 +194,18 @@
           "excluded_from_previous": 0,
           "stage_breakdown": {
             "初筛观察": 3371,
-            "潜在优质": 689,
+            "潜在优质": 688,
             "隔离": 194,
-            "误杀复查": 1260
+            "误杀复查": 1261
           }
         },
         {
           "key": "valued",
           "label": "估值计算",
-          "numerator": 3408,
+          "numerator": 3409,
           "denominator": 5514,
-          "coverage_pct": 61.81,
-          "excluded_from_previous": 2106,
+          "coverage_pct": 61.82,
+          "excluded_from_previous": 2105,
           "note": "其余为估值输入不足、未通过质量门/健康度暂停或未满足估值条件，不等同于企业不合格"
         },
         {
@@ -245,7 +245,7 @@
         "not_scanned": 68,
         "scan_scope": 5757,
         "screened": 5517,
-        "valued": 3408,
+        "valued": 3409,
         "deep_researched": 295,
         "has_quote_legacy": 5514
       }
@@ -265,28 +265,28 @@
   "files": [
     {
       "path": "report.md",
-      "bytes": 7060,
-      "sha256": "3851df8f3c117a0086bc0a6a3aa7d8bf61448547b368816520707700f4e4ee8a"
+      "bytes": 5259,
+      "sha256": "916c8b24a4f0bd5b874484039fdbdb0e0631d09b691b50813ab7e0afab8daec4"
     },
     {
       "path": "data/research_db.json",
-      "bytes": 4538937,
-      "sha256": "e77bbe8ff335e7a12ee1bcac93cd217300d02aff0f64aedc676e06d113ab47ba"
+      "bytes": 4522949,
+      "sha256": "ec072702991651468cfe2f94e5f4614e05aedaa00bfd4ffe8b2266a844db507c"
     },
     {
       "path": "data/records.json",
-      "bytes": 2603076,
-      "sha256": "7f2e6a6e0afdf22e510cf2e49b633f0d8eb59690fc7776a75ad4b34265c77791"
+      "bytes": 2603274,
+      "sha256": "c1e22b08ca416af16d45eb5b755214ce2c2617c1ca261db857a69d184296462d"
     },
     {
       "path": "data/screen_result.csv",
-      "bytes": 4495685,
-      "sha256": "3c246f08892ef1ceafc71f1f983d5a9a97c32cd65ebcf280083ce48a06ed03b0"
+      "bytes": 4495475,
+      "sha256": "24dea2e1df71f3ac14f31a14d58a8f6019a6726b7f2f297b4add3c17e543af9a"
     },
     {
       "path": "data/dcf_result.csv",
-      "bytes": 6064958,
-      "sha256": "77a42b05d90a978cd8dd80cea03bd997198ea050dde59b4f51c44b1044a6f7e3"
+      "bytes": 6066982,
+      "sha256": "34b4a7496516a9f3a35bac0beace2882f449d57f851ae1e9b5654d4b50175842"
     },
     {
       "path": "data/operating_health.json",
@@ -295,23 +295,23 @@
     },
     {
       "path": "data/research_queue.json",
-      "bytes": 11452,
-      "sha256": "87c0949a7b1e3e9b250225a0fecfe48cd249eb3ccac607f2e11129286c9019a8"
+      "bytes": 11442,
+      "sha256": "a727a32ad1095eac606156368f0da55bcac74aaf2362cb6d9ae2dbd3919d5e3d"
     },
     {
       "path": "data/funnel.json",
-      "bytes": 12049,
-      "sha256": "ae3a3c6f3d7b6b0f360e3274be4e9a5c9cfefba9ebd9a7427c522dc38ec21d3e"
+      "bytes": 12051,
+      "sha256": "09884f69dd13d34da9e081e225f9714637eac549bb89b5aa24e71723b1021e56"
     },
     {
       "path": "data/publish.json",
-      "bytes": 14911,
-      "sha256": "43d9afa06eb252a3223fec875cce80b223560807671884fbac0f11d43bec306c"
+      "bytes": 15090,
+      "sha256": "42763ea6b71a155fc2676a97203df0d9335dda205721a7955ed92049e09b8d43"
     },
     {
       "path": "data/not_scanned.json",
       "bytes": 13848,
-      "sha256": "0fc243864a49ac7a45294dc6b577b6efe6dea97f1816b7ae0e84c328a3a014d1"
+      "sha256": "bba8a9a4d28f07363bf65b57c2e6c618285c5f9c803faf8fc7065c19728d83d7"
     },
     {
       "path": "data/rating_policy.json",
@@ -335,13 +335,13 @@
     },
     {
       "path": "data/raw/quotes.csv",
-      "bytes": 364289,
-      "sha256": "4794fe0a8c805c7adc1e327c21530903bd974c700c452f8b33661df5fc52af51"
+      "bytes": 366785,
+      "sha256": "16e4946f6e9be042f2e7966d6acb44638ac655b9ce970c61a0d0073748eabe43"
     },
     {
       "path": "data/raw/quotes_meta.json",
       "bytes": 298,
-      "sha256": "6f5541d057e1b8164dc257d9a6a8d4e818ddfc5fc84e89a295884348c58eec54"
+      "sha256": "d19e596a095169b0c345afe56827eb8fa62843ad0427fa3e55bc34c0ffe7dcdf"
     },
     {
       "path": "data/national_team/report_data.json",
@@ -350,38 +350,38 @@
     },
     {
       "path": "data/national_team/priority_codes.json",
-      "bytes": 179692,
-      "sha256": "4b81183dd5deb23d04ed4d018f19bd622ba8befe71f509dadd3dc0895b34f601"
+      "bytes": 179632,
+      "sha256": "41536b8005344a43cf4c5d80a0453f49d81c608737fdfd2964dd5d9bb31ec702"
     },
     {
       "path": "data/national_team/holdings_agg_20260930.csv",
       "bytes": 96036,
-      "sha256": "c9503c6998f525994e9c84fc9bc91abac9860381acf0634e0b7b1911dd7329e3"
+      "sha256": "9669c3f34abbd5989433deedb9e3518a73f9e79c1d8893ab687b82cc194370a8"
     },
     {
       "path": "data/data_quality.json",
-      "bytes": 22766,
-      "sha256": "42b723256ef49375587ec5aedc6a933a07861b2bcbbde769d4740fef20e943a4"
+      "bytes": 22768,
+      "sha256": "2bfe6e120a8ab328fda37064a5b93c9300ba554fe0c3bb059e7aed7549d1ccdc"
     },
     {
       "path": "data/data_quality_report.md",
-      "bytes": 1313,
-      "sha256": "cd6a12d986b9bf27e7b548bb67ed4f974942e25c0bc69936cf6a703c88fc258a"
+      "bytes": 1314,
+      "sha256": "3d2eec8ea1030768da3795e7007ec1051bf99aef28838750cca2f04210835a39"
     },
     {
       "path": "data/securities_master.csv",
-      "bytes": 733929,
-      "sha256": "099a61005541278e647eee31772af121ff7f955a08d617922701eda35b81ed8d"
+      "bytes": 733746,
+      "sha256": "4ab27685d791c9f7ab96f757bd7cd6918e68a7c72ad0ed73a3f3ee19baa07574"
     },
     {
       "path": "data/valuation_audit.json",
-      "bytes": 442706,
-      "sha256": "8e4148e5052be1c8160161277e83605c2e21a0c7f37ac13a9b193abffac6772e"
+      "bytes": 442664,
+      "sha256": "b26766903ddad8b194f664b02db3dd9ea7847c528f33ef016953e786701b66cd"
     },
     {
       "path": "data/conclusion_changes_summary.json",
-      "bytes": 15551,
-      "sha256": "43bd12c07129afc7e1c11271fc0d1442ac45096bddc6c192ece2794b4284868b"
+      "bytes": 264,
+      "sha256": "6e35a82748cdf7537d8296828670992964e77d617d4521d8a4462e848ddf1a67"
     },
     {
       "path": "data/model_change_log.jsonl",
@@ -405,18 +405,18 @@
     },
     {
       "path": "data/a_share_funnel.json",
-      "bytes": 5134,
-      "sha256": "28a8cf2e8b6afc7d15ec0f609828c29f1ac7ab14f529a65b552b6c60cf4f41ce"
+      "bytes": 5135,
+      "sha256": "66231bc412784ce3fa923372d1d41690fca4742bc9f3905b4243c0686e0d3c60"
     },
     {
       "path": "data/a_share_funnel.md",
-      "bytes": 1977,
-      "sha256": "bdc34cfeadc877e7e8dfd830f66a3f137d93b3e2ea13f102da2a42026acbb3e7"
+      "bytes": 1978,
+      "sha256": "8695f56730affbee28492592e683f8a454010c8a9a08fbedd8919990c27c026f"
     },
     {
       "path": "data/a_share_roster.csv",
-      "bytes": 736103,
-      "sha256": "eb606fd7287efae912b9ebdac96fe0a5939b8158fe2381e003b4a7048fe41618"
+      "bytes": 735920,
+      "sha256": "fb788c6c999e0e8a79eef6077de0b4b4eec3294ce19f83b03cfaa2edef00755c"
     },
     {
       "path": "data/a_share_exclusions.csv",
@@ -426,7 +426,7 @@
     {
       "path": "data/backfill_queue.json",
       "bytes": 115043,
-      "sha256": "79e43327c56d6badcce76e8eac5014294eee4f68872fdf16454bc382c2913fa6"
+      "sha256": "f90b985e969ca18620b234d36188dcc13ff4b9e30d11b7173ac09a3683d925d2"
     },
     {
       "path": "data/backfill_queue.csv",
@@ -436,12 +436,12 @@
     {
       "path": "data/backfill_queue.md",
       "bytes": 1116,
-      "sha256": "fe02102d2473186687d1a09d45f5962dc1f725534fc8ece87b16184f1f6585d0"
+      "sha256": "149a72ceee5e4b0e8f8123f041528434cbc705a2329eb17785ccd3d8427facf1"
     },
     {
       "path": "data/independent_test_result.json",
       "bytes": 2084,
-      "sha256": "0f725e50ed7b0afe70bc96a869b888157dfac8038354fb61f862aa58816f6b0f"
+      "sha256": "0704708e88092a32b55232e9ced429be00bb32991fc87c8a134f5e30242c8e53"
     }
   ],
   "archive_compat": "保留原 daily-monitor/YYYY-MM-DD/ 路径与核心文件名；新增文件为向后兼容扩展。"

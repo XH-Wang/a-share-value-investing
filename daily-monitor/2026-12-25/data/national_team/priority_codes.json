@@ -1,11 +1,11 @@
 {
  "period": "20260930",
  "period_end": "2026-09-30",
- "generated_at": "2026-12-24T17:02:53",
+ "generated_at": "2026-12-25T17:16:06",
  "held_total": 661,
  "researchable": 337,
- "queue_total": 267,
- "researched_held": 70,
+ "queue_total": 265,
+ "researched_held": 72,
  "skipped": {
   "初筛_初筛观察": 320,
   "不看级别": 4
@@ -18,11 +18,10 @@
   "601168",
   "000688",
   "002050",
-  "000921",
   "603298",
+  "000921",
   "603611",
   "603568",
-  "002422",
   "000708",
   "600780",
   "301373",
@@ -30,7 +29,6 @@
   "002028",
   "600863",
   "603606",
-  "603013",
   "300547",
   "603119",
   "605016",
@@ -57,7 +55,6 @@
   "002142",
   "002463",
   "603279",
-  "002911",
   "601319",
   "600486",
   "601318",
@@ -97,16 +94,17 @@
   "600188",
   "603927",
   "603027",
+  "603013",
   "600549",
   "002049",
   "002332",
   "688813",
   "688475",
   "603230",
+  "301165",
   "600256",
   "688835",
   "688789",
-  "301165",
   "603970",
   "603136",
   "002850",
@@ -264,8 +262,8 @@
   "000690",
   "002763",
   "000550",
-  "001396",
   "301276",
+  "001396",
   "002410",
   "300695",
   "003018",
@@ -409,7 +407,7 @@
    "dir_weight": 1,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 77.6,
+   "quality_score": 77.3,
    "mv_yi": 574.12,
    "holders": 3,
    "researched": false,
@@ -448,7 +446,7 @@
    "dir_weight": 1,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 70.0,
+   "quality_score": 69.9,
    "mv_yi": 184.19,
    "holders": 2,
    "researched": false,
@@ -470,7 +468,7 @@
    "dir_weight": 3,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 75.0,
+   "quality_score": 74.9,
    "mv_yi": 233.46,
    "holders": 3,
    "researched": false,
@@ -527,7 +525,7 @@
    "dir_weight": 1,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 48.3,
+   "quality_score": 48.4,
    "mv_yi": 1.17,
    "holders": 1,
    "researched": false,
@@ -565,7 +563,7 @@
    "dir_weight": 1,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 47.4,
+   "quality_score": 47.2,
    "mv_yi": 145.76,
    "holders": 1,
    "researched": false,
@@ -753,7 +751,7 @@
    "dir_weight": 0,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 60.7,
+   "quality_score": 60.8,
    "mv_yi": 15.56,
    "holders": 4,
    "researched": false,
@@ -809,7 +807,7 @@
    "dir_weight": 0,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 87.9,
+   "quality_score": 87.8,
    "mv_yi": 14.38,
    "holders": 2,
    "researched": true
@@ -1277,7 +1275,7 @@
    "dir_weight": 0,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 69.3,
+   "quality_score": 69.4,
    "mv_yi": 9.04,
    "holders": 4,
    "researched": false,
@@ -1447,7 +1445,7 @@
    "dir_weight": 2,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 50.9,
+   "quality_score": 51.2,
    "mv_yi": 8.26,
    "holders": 1,
    "researched": false,
@@ -1937,7 +1935,7 @@
    "dir_weight": 3,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 53.1,
+   "quality_score": 53.2,
    "mv_yi": 5.61,
    "holders": 1,
    "researched": false,
@@ -2090,8 +2088,7 @@
    "quality_score": 62.0,
    "mv_yi": 5.19,
    "holders": 1,
-   "researched": false,
-   "signal": 6
+   "researched": true
   },
   "600549": {
    "code": "600549",
@@ -2125,7 +2122,7 @@
    "dir_weight": -1,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 70.9,
+   "quality_score": 70.8,
    "mv_yi": 5.07,
    "holders": 1,
    "researched": true
@@ -2143,7 +2140,7 @@
    "dir_weight": 0,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 48.7,
+   "quality_score": 48.6,
    "mv_yi": 4.95,
    "holders": 3,
    "researched": false,
@@ -2180,7 +2177,7 @@
    "dir_weight": 1,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 41.8,
+   "quality_score": 41.9,
    "mv_yi": 4.92,
    "holders": 1,
    "researched": false,
@@ -2237,7 +2234,7 @@
    "dir_weight": 3,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 80.3,
+   "quality_score": 80.2,
    "mv_yi": 4.62,
    "holders": 1,
    "researched": true
@@ -2255,7 +2252,7 @@
    "dir_weight": 1,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 42.7,
+   "quality_score": 42.8,
    "mv_yi": 4.44,
    "holders": 2,
    "researched": false,
@@ -2312,7 +2309,7 @@
    "dir_weight": 3,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 35.0,
+   "quality_score": 34.9,
    "mv_yi": 4.3,
    "holders": 1,
    "researched": false,
@@ -2387,7 +2384,7 @@
    "dir_weight": 3,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 65.2,
+   "quality_score": 65.3,
    "mv_yi": 4.06,
    "holders": 2,
    "researched": false,
@@ -2452,7 +2449,7 @@
   },
   "600256": {
    "code": "600256",
-   "name": "广汇能源",
+   "name": "XD广汇能",
    "industry": "煤炭开采",
    "entities": [
     "社保"
@@ -2500,7 +2497,7 @@
    "dir_weight": 0,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 54.0,
+   "quality_score": 54.1,
    "mv_yi": 3.73,
    "holders": 3,
    "researched": false,
@@ -2519,7 +2516,7 @@
    "dir_weight": 2,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 65.8,
+   "quality_score": 65.9,
    "mv_yi": 3.72,
    "holders": 1,
    "researched": false,
@@ -2669,7 +2666,7 @@
    "dir_weight": -1,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 73.1,
+   "quality_score": 73.2,
    "mv_yi": 3.21,
    "holders": 1,
    "researched": true
@@ -2687,7 +2684,7 @@
    "dir_weight": 1,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 58.0,
+   "quality_score": 58.1,
    "mv_yi": 3.19,
    "holders": 1,
    "researched": false,
@@ -2706,7 +2703,7 @@
    "dir_weight": 2,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 75.4,
+   "quality_score": 75.5,
    "mv_yi": 3.13,
    "holders": 1,
    "researched": true
@@ -2987,7 +2984,7 @@
    "dir_weight": 0,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 50.2,
+   "quality_score": 50.3,
    "mv_yi": 2.74,
    "holders": 2,
    "researched": false,
@@ -3081,7 +3078,7 @@
    "dir_weight": 2,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 71.0,
+   "quality_score": 70.9,
    "mv_yi": 2.64,
    "holders": 1,
    "researched": true
@@ -3099,7 +3096,7 @@
    "dir_weight": 0,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 80.4,
+   "quality_score": 80.3,
    "mv_yi": 2.62,
    "holders": 2,
    "researched": true
@@ -3192,7 +3189,7 @@
    "dir_weight": 2,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 49.8,
+   "quality_score": 49.9,
    "mv_yi": 2.47,
    "holders": 1,
    "researched": false,
@@ -3211,7 +3208,7 @@
    "dir_weight": -1,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 58.2,
+   "quality_score": 58.3,
    "mv_yi": 2.46,
    "holders": 1,
    "researched": false,
@@ -3248,7 +3245,7 @@
    "dir_weight": 0,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 39.0,
+   "quality_score": 39.1,
    "mv_yi": 2.43,
    "holders": 2,
    "researched": false,
@@ -3286,7 +3283,7 @@
    "dir_weight": 1,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 39.8,
+   "quality_score": 39.7,
    "mv_yi": 2.39,
    "holders": 1,
    "researched": false,
@@ -3342,7 +3339,7 @@
    "dir_weight": -1,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 41.2,
+   "quality_score": 41.3,
    "mv_yi": 2.29,
    "holders": 2,
    "researched": false,
@@ -3399,7 +3396,7 @@
    "dir_weight": 1,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 56.6,
+   "quality_score": 56.5,
    "mv_yi": 2.2,
    "holders": 1,
    "researched": false,
@@ -3436,7 +3433,7 @@
    "dir_weight": 2,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 71.5,
+   "quality_score": 71.4,
    "mv_yi": 2.16,
    "holders": 1,
    "researched": false,
@@ -3775,7 +3772,7 @@
    "dir_weight": 2,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 46.2,
+   "quality_score": 46.1,
    "mv_yi": 1.84,
    "holders": 2,
    "researched": false,
@@ -3832,7 +3829,7 @@
    "dir_weight": 0,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 60.8,
+   "quality_score": 60.9,
    "mv_yi": 1.76,
    "holders": 2,
    "researched": false,
@@ -3851,7 +3848,7 @@
    "dir_weight": 2,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 55.8,
+   "quality_score": 55.9,
    "mv_yi": 1.76,
    "holders": 1,
    "researched": false,
@@ -3870,7 +3867,7 @@
    "dir_weight": 2,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 38.6,
+   "quality_score": 38.7,
    "mv_yi": 1.72,
    "holders": 1,
    "researched": false,
@@ -4022,7 +4019,7 @@
    "dir_weight": -1,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 46.5,
+   "quality_score": 46.6,
    "mv_yi": 1.52,
    "holders": 1,
    "researched": false,
@@ -4079,7 +4076,7 @@
    "dir_weight": -1,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 65.2,
+   "quality_score": 65.3,
    "mv_yi": 1.48,
    "holders": 1,
    "researched": false,
@@ -4212,8 +4209,7 @@
    "quality_score": 68.4,
    "mv_yi": 1.39,
    "holders": 1,
-   "researched": false,
-   "signal": 2
+   "researched": true
   },
   "301369": {
    "code": "301369",
@@ -4360,7 +4356,7 @@
    "dir_weight": 1,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 48.8,
+   "quality_score": 48.9,
    "mv_yi": 1.33,
    "holders": 1,
    "researched": false,
@@ -4387,7 +4383,7 @@
   },
   "605016": {
    "code": "605016",
-   "name": "百龙创园",
+   "name": "XD百龙创",
    "industry": "化学制品",
    "entities": [
     "社保"
@@ -4528,7 +4524,7 @@
    "dir_weight": 3,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 55.2,
+   "quality_score": 55.3,
    "mv_yi": 1.1,
    "holders": 1,
    "researched": false,
@@ -4885,7 +4881,7 @@
    "dir_weight": 1,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 80.1,
+   "quality_score": 80.2,
    "mv_yi": 0.87,
    "holders": 1,
    "researched": true
@@ -4940,7 +4936,7 @@
    "dir_weight": 2,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 68.0,
+   "quality_score": 68.1,
    "mv_yi": 0.78,
    "holders": 1,
    "researched": false,
@@ -5090,7 +5086,7 @@
    "dir_weight": -1,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 45.5,
+   "quality_score": 45.6,
    "mv_yi": 0.65,
    "holders": 1,
    "researched": false,
@@ -5128,7 +5124,7 @@
    "dir_weight": -1,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 39.1,
+   "quality_score": 39.3,
    "mv_yi": 0.64,
    "holders": 1,
    "researched": false,
@@ -5166,7 +5162,7 @@
    "dir_weight": 2,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 61.4,
+   "quality_score": 61.3,
    "mv_yi": 0.63,
    "holders": 1,
    "researched": false,
@@ -5242,7 +5238,7 @@
    "dir_weight": 1,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 42.1,
+   "quality_score": 42.2,
    "mv_yi": 0.58,
    "holders": 1,
    "researched": false,
@@ -5299,7 +5295,7 @@
    "dir_weight": -1,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 46.2,
+   "quality_score": 46.3,
    "mv_yi": 0.57,
    "holders": 1,
    "researched": false,
@@ -5413,7 +5409,7 @@
    "dir_weight": 1,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 57.3,
+   "quality_score": 57.2,
    "mv_yi": 0.56,
    "holders": 1,
    "researched": false,
@@ -5639,7 +5635,7 @@
    "dir_weight": 2,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 54.0,
+   "quality_score": 54.2,
    "mv_yi": 0.5,
    "holders": 1,
    "researched": false,
@@ -5715,7 +5711,7 @@
    "dir_weight": -1,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 61.7,
+   "quality_score": 61.8,
    "mv_yi": 0.47,
    "holders": 1,
    "researched": true
@@ -5828,7 +5824,7 @@
    "dir_weight": 2,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 55.7,
+   "quality_score": 55.8,
    "mv_yi": 0.41,
    "holders": 1,
    "researched": false,
@@ -5847,7 +5843,7 @@
    "dir_weight": 3,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 59.9,
+   "quality_score": 60.0,
    "mv_yi": 0.39,
    "holders": 1,
    "researched": false,
@@ -5903,7 +5899,7 @@
    "dir_weight": -1,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 52.7,
+   "quality_score": 52.5,
    "mv_yi": 0.37,
    "holders": 1,
    "researched": false,
@@ -5998,7 +5994,7 @@
    "dir_weight": 1,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 46.6,
+   "quality_score": 46.7,
    "mv_yi": 0.33,
    "holders": 1,
    "researched": false,
@@ -6036,7 +6032,7 @@
    "dir_weight": 1,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 69.6,
+   "quality_score": 69.5,
    "mv_yi": 0.32,
    "holders": 1,
    "researched": false,
@@ -6186,7 +6182,7 @@
    "dir_weight": 3,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 86.9,
+   "quality_score": 87.0,
    "mv_yi": 0.24,
    "holders": 1,
    "researched": true
@@ -6242,7 +6238,7 @@
    "dir_weight": 1,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 61.6,
+   "quality_score": 62.0,
    "mv_yi": 0.18,
    "holders": 1,
    "researched": true
@@ -6279,7 +6275,7 @@
    "dir_weight": 3,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 49.1,
+   "quality_score": 49.2,
    "mv_yi": 0.17,
    "holders": 1,
    "researched": false,
@@ -6336,7 +6332,7 @@
    "dir_weight": 3,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 45.3,
+   "quality_score": 45.4,
    "mv_yi": 0.15,
    "holders": 1,
    "researched": false,
@@ -6355,7 +6351,7 @@
    "dir_weight": -1,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 49.4,
+   "quality_score": 49.5,
    "mv_yi": 0.13,
    "holders": 1,
    "researched": false,
@@ -6374,7 +6370,7 @@
    "dir_weight": -1,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 47.2,
+   "quality_score": 47.3,
    "mv_yi": 0.13,
    "holders": 1,
    "researched": false,
@@ -6393,7 +6389,7 @@
    "dir_weight": 3,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 54.1,
+   "quality_score": 54.3,
    "mv_yi": 0.13,
    "holders": 1,
    "researched": false,
@@ -6412,7 +6408,7 @@
    "dir_weight": -1,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 52.0,
+   "quality_score": 52.1,
    "mv_yi": 0.13,
    "holders": 1,
    "researched": false,
@@ -6447,9 +6443,9 @@
     "新进"
    ],
    "dir_weight": 3,
-   "tier": 1,
-   "stage": "潜在优质",
-   "quality_score": 60.2,
+   "tier": 2,
+   "stage": "误杀复查",
+   "quality_score": 59.8,
    "mv_yi": 0.1,
    "holders": 1,
    "researched": false,
@@ -6468,7 +6464,7 @@
    "dir_weight": -1,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 62.0,
+   "quality_score": 62.1,
    "mv_yi": 0.09,
    "holders": 1,
    "researched": false,
@@ -6487,7 +6483,7 @@
    "dir_weight": 3,
    "tier": 2,
    "stage": "误杀复查",
-   "quality_score": 55.5,
+   "quality_score": 55.8,
    "mv_yi": 0.06,
    "holders": 1,
    "researched": false,
@@ -6563,7 +6559,7 @@
    "dir_weight": 1,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 80.9,
+   "quality_score": 81.0,
    "mv_yi": 43.76,
    "holders": 1,
    "researched": true
@@ -6618,7 +6614,7 @@
    "dir_weight": 1,
    "tier": 1,
    "stage": "潜在优质",
-   "quality_score": 89.7,
+   "quality_score": 89.6,
    "mv_yi": 16.06,
    "holders": 1,
    "researched": true
@@ -6650,7 +6646,7 @@
    "directions": [
     "不变"
    ],
-   "quality_score": 55.0,
+   "quality_score": 54.9,
    "mv_yi": 13361.95
   },
   {
@@ -6680,7 +6676,7 @@
    "directions": [
     "不变"
    ],
-   "quality_score": 56.7,
+   "quality_score": 56.6,
    "mv_yi": 11572.66
   },
   {
@@ -6694,7 +6690,7 @@
    "directions": [
     "不变"
    ],
-   "quality_score": 53.9,
+   "quality_score": 53.8,
    "mv_yi": 1040.83
   },
   {
@@ -6720,7 +6716,7 @@
    "directions": [
     "不变"
    ],
-   "quality_score": 43.6,
+   "quality_score": 43.5,
    "mv_yi": 549.51
   },
   {
@@ -6734,7 +6730,7 @@
    "directions": [
     "不变"
    ],
-   "quality_score": 38.0,
+   "quality_score": 37.9,
    "mv_yi": 247.72
   },
   {
@@ -6839,7 +6835,7 @@
    "directions": [
     "混合"
    ],
-   "quality_score": 37.8,
+   "quality_score": 37.6,
    "mv_yi": 75.56
   },
   {
@@ -6878,7 +6874,7 @@
    "directions": [
     "不变"
    ],
-   "quality_score": 46.5,
+   "quality_score": 46.4,
    "mv_yi": 44.76
   },
   {
@@ -6982,7 +6978,7 @@
    "directions": [
     "不变"
    ],
-   "quality_score": 37.6,
+   "quality_score": 37.7,
    "mv_yi": 23.0
   },
   {
@@ -7008,7 +7004,7 @@
    "directions": [
     "增加"
    ],
-   "quality_score": 58.8,
+   "quality_score": 58.9,
    "mv_yi": 21.48
   },
   {
@@ -7049,7 +7045,7 @@
    "directions": [
     "减少"
    ],
-   "quality_score": 46.2,
+   "quality_score": 46.0,
    "mv_yi": 15.9
   },
   {
@@ -7114,7 +7110,7 @@
    "directions": [
     "增加"
    ],
-   "quality_score": 45.8,
+   "quality_score": 45.9,
    "mv_yi": 12.3
   },
   {
@@ -7166,7 +7162,7 @@
    "directions": [
     "增加"
    ],
-   "quality_score": 17.0,
+   "quality_score": 17.2,
    "mv_yi": 11.49
   },
   {
@@ -7244,7 +7240,7 @@
    "directions": [
     "不变"
    ],
-   "quality_score": 53.7,
+   "quality_score": 53.6,
    "mv_yi": 10.24
   },
   {
@@ -7324,7 +7320,7 @@
    "directions": [
     "新进"
    ],
-   "quality_score": 38.6,
+   "quality_score": 38.9,
    "mv_yi": 8.87
   },
   {
@@ -7415,7 +7411,7 @@
    "directions": [
     "不变"
    ],
-   "quality_score": 36.7,
+   "quality_score": 36.8,
    "mv_yi": 7.34
   },
   {
@@ -7727,7 +7723,7 @@
    "directions": [
     "减少"
    ],
-   "quality_score": 46.8,
+   "quality_score": 47.1,
    "mv_yi": 4.36
   },
   {
@@ -8065,7 +8061,7 @@
    "directions": [
     "混合"
    ],
-   "quality_score": 48.4,
+   "quality_score": 48.5,
    "mv_yi": 3.24
   },
   {
@@ -8143,7 +8139,7 @@
    "directions": [
     "新进"
    ],
-   "quality_score": 50.9,
+   "quality_score": 51.1,
    "mv_yi": 2.87
   },
   {
@@ -8156,7 +8152,7 @@
    "directions": [
     "新进"
    ],
-   "quality_score": 39.0,
+   "quality_score": 39.1,
    "mv_yi": 2.84
   },
   {
@@ -8169,7 +8165,7 @@
    "directions": [
     "混合"
    ],
-   "quality_score": 35.4,
+   "quality_score": 35.3,
    "mv_yi": 2.82
   },
   {
@@ -8182,7 +8178,7 @@
    "directions": [
     "不变"
    ],
-   "quality_score": 42.0,
+   "quality_score": 42.1,
    "mv_yi": 2.77
   },
   {
@@ -8234,7 +8230,7 @@
    "directions": [
     "增加"
    ],
-   "quality_score": 38.9,
+   "quality_score": 39.1,
    "mv_yi": 2.69
   },
   {
@@ -8546,7 +8542,7 @@
    "directions": [
     "增加"
    ],
-   "quality_score": 48.1,
+   "quality_score": 48.2,
    "mv_yi": 2.09
   },
   {
@@ -8754,7 +8750,7 @@
    "directions": [
     "新进"
    ],
-   "quality_score": 12.4,
+   "quality_score": 12.3,
    "mv_yi": 1.7
   },
   {
@@ -8767,7 +8763,7 @@
    "directions": [
     "新进"
    ],
-   "quality_score": 42.1,
+   "quality_score": 42.4,
    "mv_yi": 1.68
   },
   {
@@ -9079,7 +9075,7 @@
    "directions": [
     "减少"
    ],
-   "quality_score": 41.0,
+   "quality_score": 40.9,
    "mv_yi": 1.42
   },
   {
@@ -9092,7 +9088,7 @@
    "directions": [
     "新进"
    ],
-   "quality_score": 38.7,
+   "quality_score": 38.8,
    "mv_yi": 1.41
   },
   {
@@ -9170,7 +9166,7 @@
    "directions": [
     "增加"
    ],
-   "quality_score": 51.7,
+   "quality_score": 51.9,
    "mv_yi": 1.3
   },
   {
@@ -9339,7 +9335,7 @@
    "directions": [
     "不变"
    ],
-   "quality_score": 44.7,
+   "quality_score": 44.8,
    "mv_yi": 1.14
   },
   {
@@ -9365,7 +9361,7 @@
    "directions": [
     "新进"
    ],
-   "quality_score": 44.3,
+   "quality_score": 44.5,
    "mv_yi": 1.13
   },
   {
@@ -9456,7 +9452,7 @@
    "directions": [
     "新进"
    ],
-   "quality_score": 49.8,
+   "quality_score": 49.9,
    "mv_yi": 1.08
   },
   {
@@ -9534,7 +9530,7 @@
    "directions": [
     "新进"
    ],
-   "quality_score": 32.0,
+   "quality_score": 32.1,
    "mv_yi": 1.02
   },
   {
@@ -9573,7 +9569,7 @@
    "directions": [
     "减少"
    ],
-   "quality_score": 40.1,
+   "quality_score": 40.6,
    "mv_yi": 1.01
   },
   {
@@ -9690,7 +9686,7 @@
    "directions": [
     "新进"
    ],
-   "quality_score": 36.5,
+   "quality_score": 36.7,
    "mv_yi": 0.9
   },
   {
@@ -9703,7 +9699,7 @@
    "directions": [
     "减少"
    ],
-   "quality_score": 49.2,
+   "quality_score": 49.3,
    "mv_yi": 0.9
   },
   {
@@ -9729,7 +9725,7 @@
    "directions": [
     "不变"
    ],
-   "quality_score": 39.3,
+   "quality_score": 39.2,
    "mv_yi": 0.88
   },
   {
@@ -9781,7 +9777,7 @@
    "directions": [
     "增加"
    ],
-   "quality_score": 44.9,
+   "quality_score": 45.0,
    "mv_yi": 0.85
   },
   {
@@ -9794,7 +9790,7 @@
    "directions": [
     "减少"
    ],
-   "quality_score": 28.6,
+   "quality_score": 28.7,
    "mv_yi": 0.83
   },
   {
@@ -9898,7 +9894,7 @@
    "directions": [
     "增加"
    ],
-   "quality_score": 37.3,
+   "quality_score": 37.4,
    "mv_yi": 0.75
   },
   {
@@ -10028,7 +10024,7 @@
    "directions": [
     "不变"
    ],
-   "quality_score": 8.8,
+   "quality_score": 8.9,
    "mv_yi": 0.59
   },
   {
@@ -10080,7 +10076,7 @@
    "directions": [
     "增加"
    ],
-   "quality_score": 35.0,
+   "quality_score": 35.1,
    "mv_yi": 0.57
   },
   {
@@ -10106,7 +10102,7 @@
    "directions": [
     "新进"
    ],
-   "quality_score": 39.4,
+   "quality_score": 39.5,
    "mv_yi": 0.56
   },
   {
@@ -10132,7 +10128,7 @@
    "directions": [
     "不变"
    ],
-   "quality_score": 55.7,
+   "quality_score": 55.8,
    "mv_yi": 0.54
   },
   {
@@ -10158,7 +10154,7 @@
    "directions": [
     "不变"
    ],
-   "quality_score": 43.8,
+   "quality_score": 43.9,
    "mv_yi": 0.52
   },
   {
@@ -10210,7 +10206,7 @@
    "directions": [
     "不变"
    ],
-   "quality_score": 15.0,
+   "quality_score": 15.2,
    "mv_yi": 0.51
   },
   {
@@ -10223,7 +10219,7 @@
    "directions": [
     "增加"
    ],
-   "quality_score": 42.5,
+   "quality_score": 42.6,
    "mv_yi": 0.51
   },
   {
@@ -10405,7 +10401,7 @@
    "directions": [
     "不变"
    ],
-   "quality_score": 52.0,
+   "quality_score": 52.3,
    "mv_yi": 0.46
   },
   {
@@ -10444,7 +10440,7 @@
    "directions": [
     "减少"
    ],
-   "quality_score": 51.5,
+   "quality_score": 51.6,
    "mv_yi": 0.4
   },
   {
@@ -10496,7 +10492,7 @@
    "directions": [
     "新进"
    ],
-   "quality_score": 37.1,
+   "quality_score": 37.2,
    "mv_yi": 0.35
   },
   {
@@ -10639,7 +10635,7 @@
    "directions": [
     "新进"
    ],
-   "quality_score": 32.5,
+   "quality_score": 32.7,
    "mv_yi": 0.24
   },
   {
@@ -10743,7 +10739,7 @@
    "directions": [
     "减少"
    ],
-   "quality_score": 46.7,
+   "quality_score": 46.8,
    "mv_yi": 0.15
   },
   {
@@ -10756,7 +10752,7 @@
    "directions": [
     "新进"
    ],
-   "quality_score": 46.1,
+   "quality_score": 46.3,
    "mv_yi": 0.11
   },
   {
@@ -10782,7 +10778,7 @@
    "directions": [
     "不变"
    ],
-   "quality_score": 41.2,
+   "quality_score": 41.4,
    "mv_yi": 0.11
   },
   {

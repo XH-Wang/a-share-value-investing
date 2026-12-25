@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25 01:21:18",
- "market_as_of": "2026-12-24",
+ "generated_at": "2026-12-25 17:17:27",
+ "market_as_of": "2026-12-25",
  "version": "V3.5.1-pure-a-funnel",
  "scope_definition": {
   "included": "上交所、深交所、北交所 A 股（securities_master.is_a_share=1）",
@@ -55,10 +55,10 @@
   "potential": {
    "key": "potential",
    "label": "潜在优质",
-   "numerator": 689,
+   "numerator": 688,
    "denominator": 5514,
    "denominator_label": "已初筛 A 股",
-   "coverage_pct": 12.5,
+   "coverage_pct": 12.48,
    "note": ""
   },
   "observe": {
@@ -73,10 +73,10 @@
   "misfire": {
    "key": "misfire",
    "label": "误杀复查",
-   "numerator": 1260,
+   "numerator": 1261,
    "denominator": 5514,
    "denominator_label": "已初筛 A 股",
-   "coverage_pct": 22.85,
+   "coverage_pct": 22.87,
    "note": ""
   },
   "isolated": {
@@ -91,10 +91,10 @@
   "valued": {
    "key": "valued",
    "label": "估值覆盖",
-   "numerator": 3408,
+   "numerator": 3409,
    "denominator": 5514,
    "denominator_label": "可扫描 A 股范围",
-   "coverage_pct": 61.81,
+   "coverage_pct": 61.82,
    "note": ""
   },
   "deep_researched": {
@@ -148,18 +148,18 @@
    "excluded_from_previous": 0,
    "stage_breakdown": {
     "初筛观察": 3371,
-    "潜在优质": 689,
+    "潜在优质": 688,
     "隔离": 194,
-    "误杀复查": 1260
+    "误杀复查": 1261
    }
   },
   {
    "key": "valued",
    "label": "估值计算",
-   "numerator": 3408,
+   "numerator": 3409,
    "denominator": 5514,
-   "coverage_pct": 61.81,
-   "excluded_from_previous": 2106,
+   "coverage_pct": 61.82,
+   "excluded_from_previous": 2105,
    "note": "其余为估值输入不足、未通过质量门/健康度暂停或未满足估值条件，不等同于企业不合格"
   },
   {
@@ -199,7 +199,7 @@
   "not_scanned": 68,
   "scan_scope": 5757,
   "screened": 5517,
-  "valued": 3408,
+  "valued": 3409,
   "deep_researched": 295,
   "has_quote_legacy": 5514
  }

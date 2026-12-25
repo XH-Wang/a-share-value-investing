@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-25 01:21:04",
+ "checked_at": "2026-12-25 17:15:11",
  "test_version": "V3.5.1-FCFE",
  "model_version": "V3.1-FCFE",
  "tolerance_pct": 3.0,
@@ -11,7 +11,7 @@
    "name": "jl_fcfe_manual",
    "ok": true,
    "code": "601518",
-   "detail": "OE 5.73 亿 × annuity(12, 10%)=39.04 亿 + 富余现金 18.00 亿 ÷ 18.9039 亿股 = 3.0175 元；引擎 3.0187 元；差 0.04%"
+   "detail": "OE 5.73 亿 × annuity(12, 10%)=39.04 亿 + 富余现金 18.00 亿 ÷ 18.9046 亿股 = 3.0174 元；引擎 3.0186 元；差 0.04%"
   },
   {
    "name": "jl_discount_rate_is_10pct",
@@ -29,7 +29,7 @@
    "name": "jl_fractional_year_reference",
    "ok": true,
    "code": "601518",
-   "detail": "按连续 11.6 年折现 = 2.9800 元（仅参考，引擎按整数期 12 年）"
+   "detail": "按连续 11.6 年折现 = 2.9799 元（仅参考，引擎按整数期 12 年）"
   },
   {
    "name": "chengde_static_known",
@@ -41,13 +41,13 @@
    "name": "chengde_daily_mos",
    "ok": true,
    "code": "000848",
-   "detail": "1 − 8.04 / 10.0996 = 20.39%（记录 20.4%）"
+   "detail": "1 − 8.03 / 10.0994 = 20.49%（记录 20.5%）"
   }
  ],
  "reconciliation_601518": {
   "legacy_v22_manual_yuan": 2.78,
-  "engine_v31_fcfe_yuan": 3.0187,
-  "independent_v31_fcfe_manual_yuan": "3.0175",
+  "engine_v31_fcfe_yuan": 3.0186,
+  "independent_v31_fcfe_manual_yuan": "3.0174",
   "main_causes": [
    "旧脚本使用 9% 折现率（V2.2 FCFF 口径）；现行 V3.1-FCFE 使用 10% 股权要求回报率",
    "旧脚本用 5 年归母净利中位 4.91 亿作 OE；现行 OE = 正常化净利 4.41 亿 × 现金转化率 1.30 = 5.73 亿",

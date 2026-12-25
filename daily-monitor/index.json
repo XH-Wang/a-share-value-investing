@@ -2,10 +2,10 @@
   "days": [
     {
       "scan_date": "2026-12-25",
-      "market_as_of": "2026-12-24",
+      "market_as_of": "2026-12-25",
       "new_deep": 0,
       "deep_researched": 295,
-      "rule_version": "V3.4-FCFE",
+      "rule_version": "V3.5.1-FCFE",
       "path": "daily-monitor/2026-12-25/",
       "raw_financial_path": "raw-financial/",
       "raw_financial_data_date": "2026-12-25",
